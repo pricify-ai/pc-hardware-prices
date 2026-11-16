@@ -77,6 +77,33 @@ released once confirmed; some are a reading error, corrected at the source first
 A correction to a released week is listed in [CHANGELOG.md](CHANGELOG.md), and the week is re-released with a new
 `generated` time; nothing is rewritten silently.
 
+## Coverage, freshness and completeness
+
+Each release also measures the data behind it, per store, per kind of product and in all, and adds the week to
+[quality/coverage.csv](quality/README.md): how many products each store priced itself during the week, and how many
+of them a second store priced too (a price two stores state can be checked against the other; a price one store
+states cannot); the days on which a store's or a kind's products fell under 70% of its usual day, the median of the
+28 days to the week's end (a reader that broke, or a store that stopped answering, shows here); how long since a read
+last confirmed each store's price for each product shown in stock, measured when the week is released (the median,
+and the share older than 24 and 48 hours; a price no read confirms for about three days is taken down); and the
+share of the week's products whose key facts are known (the model or size class, the form, the interface, a part
+number and a UPC: the fields a row is compared and joined by). A week's figures are kept as measured, never revised.
+
+## Price checks
+
+Once a month a random sample of each store's prices on the latest day is read again on the store's own product page, by
+another route than the one that collected it, and only the product's own price counts: on a maker's page that shows a
+whole series, the price beside the product's part number; on a store with marketplace sellers, the store's own offer,
+never a seller's; at a chain, the page of the shop that held the price. Pages behind a bot wall are read in a browser,
+each store in its own collector's lane. Each result, and each month's rate, is in [quality/](quality/README.md), which
+also names the stores a month left unchecked. A mismatch is listed by product and store, and looked into.
+
+## Indices kept before they are published
+
+Some indices are kept from their first day but not published yet. Each week's release carries the seal of each one, a
+SHA-256 of every day it has (`indices/sealed-indices.csv`), and git keeps every week's. The day such an index is
+published, anyone can rebuild its seal for any past week from the published days and find it in that week's commit.
+
 ## Not included
 
 No product photos, no text written by stores or makers, and no seller or customer information. Prices change within

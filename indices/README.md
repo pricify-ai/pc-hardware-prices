@@ -17,3 +17,5 @@ Chained: 100 on the first day, then moved each day by the geometric mean of the 
 | `hdd` | Hard drives (desktop and NAS) | $/TB | Desktop and NAS hard drives. |
 
 `pricify-indices.csv`: one row per index and day. `value` is the chained index (100 on its first day; empty for an index with a level only), `level` the day's middle figure in its unit, `measured` the products (or, for `gpu-launch`, models) it was read from. A published day is not revised; a restatement, if one is ever needed, is listed in CHANGELOG.md.
+
+`sealed-indices.csv`: indices Pricify keeps but does not publish yet, by their seal only: the SHA-256 of every day of the index to `through`, one line a day written `<day>|<value>|<level>|<products>|<matched>` (empty for none). The day an index is published, its seal for any past week can be rebuilt from the published rows and found in that week's commit: no day was changed after it was sealed.

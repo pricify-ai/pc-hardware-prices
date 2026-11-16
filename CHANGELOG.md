@@ -2,6 +2,7 @@
 
 One line per weekly release, newest first. Corrections to a released week are listed below the releases.
 
+- **2026-W46** (2026-11-09 to 2026-11-15): 10 sites, 1000 products, 377 models, chipsets, case types and size classes.
 - **2026-W45** (2026-11-02 to 2026-11-08): 7 sites, 698 products, 265 models, chipsets, case types and size classes.
 - **2026-W44** (2026-10-26 to 2026-11-01): 7 sites, 700 products, 291 models, chipsets, case types and size classes.
 - **2026-W43** (2026-10-19 to 2026-10-25): 7 sites, 700 products, 291 models, chipsets, case types and size classes.
@@ -9,6 +10,8 @@ One line per weekly release, newest first. Corrections to a released week are li
 - **2026-W41** (2026-10-05 to 2026-10-11): 7 sites, 700 products, 294 models, chipsets, case types and size classes.
 
 The indices (`indices/`) and the forecast record (`forecasts/`) are updated with each release from 2026-W43 on.
+
+The quality record (`quality/coverage.csv`) has a week's rows with each release from 2026-W46 on.
 
 ## Corrections
 

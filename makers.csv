@@ -1,0 +1,28 @@
+maker,company,listing,note
+NVIDIA,NVIDIA Corporation,NASDAQ: NVDA,graphics processors (the `model` of a graphics card)
+AMD,"Advanced Micro Devices, Inc.",NASDAQ: AMD,processors and graphics processors
+Intel,Intel Corporation,NASDAQ: INTC,processors; its older SSDs
+Micron,Micron Technology,NASDAQ: MU,memory and SSDs
+Crucial,Micron Technology,NASDAQ: MU,Micron's brand
+Samsung,Samsung Electronics,KRX: 005930,memory and SSDs
+SK hynix,SK hynix,KRX: 000660,memory and SSDs
+Solidigm,SK hynix,KRX: 000660,SK hynix's SSD maker
+Western Digital,Western Digital Corporation,NASDAQ: WDC,hard drives
+HGST,Western Digital Corporation,NASDAQ: WDC,Western Digital's brand
+SanDisk,SanDisk Corporation,NASDAQ: SNDK,SSDs (apart from Western Digital since 2025)
+Seagate,Seagate Technology,NASDAQ: STX,hard drives and SSDs
+Kioxia,Kioxia Holdings,TSE: 285A,SSDs
+Toshiba,Toshiba Corporation,,hard drives; not listed since 2023
+Kingston,Kingston Technology,,memory and SSDs; privately held
+Phison,Phison Electronics,TPEx: 8299,SSD controllers and its own SSDs
+ADATA,ADATA Technology,TPEx: 3260,memory and SSDs
+XPG,ADATA Technology,TPEx: 3260,ADATA's brand
+Corsair,Corsair Gaming,NASDAQ: CRSR,memory and power supplies
+Supermicro,Super Micro Computer,NASDAQ: SMCI,server parts
+HPE,Hewlett Packard Enterprise,NYSE: HPE,server parts (its own part numbers)
+Dell,Dell Technologies,NYSE: DELL,server parts (its own part numbers)
+Lenovo,Lenovo Group,HKEX: 0992,server parts (its own part numbers)
+ASUS,ASUSTeK Computer,TWSE: 2357,boards and graphics cards
+MSI,Micro-Star International,TWSE: 2377,boards and graphics cards
+Gigabyte,Giga-Byte Technology,TWSE: 2376,boards and graphics cards
+ZOTAC,PC Partner Group,SGX: PCT,graphics cards; its Hong Kong listing ended in January 2026
