@@ -1,0 +1,7535 @@
+{
+ "dataset": "Pricify weekly PC hardware prices",
+ "site": "ssd.live",
+ "week": "2026-W47",
+ "from": "2026-11-16",
+ "to": "2026-11-22",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "license": "CC BY 4.0",
+ "attribution": "Pricify (pricify.ai)",
+ "generated": "2026-11-23T06:32:50Z",
+ "products": [
+  {
+   "rank": 1,
+   "product_id": 2007,
+   "name": "KLEVV CRAS C925G 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "KLEVV",
+   "model": "CRAS C925G",
+   "category": "ssd",
+   "part_number": "K01TBM2SP0-25G",
+   "upc": "4895194901839",
+   "launch_price": null,
+   "week_low": 184.99,
+   "week_high": 189.99,
+   "week_open": 189.99,
+   "week_close": 184.99,
+   "typical_price_end": 192.49,
+   "prev_week_close": 189.99,
+   "change_vs_prev_week_pct": -2.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/klevv-cras-c925g-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 189.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 189.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 189.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-19",
+     "low": 184.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 184.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 184.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 184.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "product_id": 9335,
+   "name": "Corsair MP700 MICRO 4TB M.2 2242 NVMe PCIe 5.0 (CSSD-F4000GBMP700MCR)",
+   "maker": "Corsair",
+   "model": "MP700 MICRO",
+   "category": "ssd",
+   "part_number": "CSSD-F4000GBMP700MCR",
+   "upc": "840440416388",
+   "launch_price": null,
+   "week_low": 699.99,
+   "week_high": 699.99,
+   "week_open": 699.99,
+   "week_close": 699.99,
+   "typical_price_end": 699.99,
+   "prev_week_close": 699.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/corsair-mp700-micro-4tb-m2-2242-nvme-pcie-50",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "product_id": 5387,
+   "name": "Samsung 990 PRO 2TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Samsung",
+   "model": "990 PRO",
+   "category": "ssd",
+   "part_number": "MZ-V9P2T0B/AM",
+   "upc": "887276657011",
+   "launch_price": null,
+   "week_low": 387.95,
+   "week_high": 389.99,
+   "week_open": 389.99,
+   "week_close": 387.95,
+   "typical_price_end": 409.99,
+   "prev_week_close": 389.99,
+   "change_vs_prev_week_pct": -0.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-990-pro-2tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 389.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-17",
+     "low": 389.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-18",
+     "low": 389.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 389.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 389.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 389.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-22",
+     "low": 387.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "product_id": 8383,
+   "name": "Crucial X10 Pro 4TB Portable SSD Black",
+   "maker": "Crucial",
+   "model": "X10 Pro",
+   "category": "ssd",
+   "part_number": "CT4000X10PROSSD9",
+   "upc": "649528938411",
+   "launch_price": null,
+   "week_low": 524.99,
+   "week_high": 599.99,
+   "week_open": 599.99,
+   "week_close": 524.99,
+   "typical_price_end": 562.49,
+   "prev_week_close": 444.89,
+   "change_vs_prev_week_pct": 18.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/crucial-x10-pro-4tb-portable-ssd-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-17",
+     "low": 599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-18",
+     "low": 599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-19",
+     "low": 599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-20",
+     "low": 599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-21",
+     "low": 524.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-22",
+     "low": 524.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "product_id": 2703,
+   "name": "Western Digital WD Blue SN5100 4TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Western Digital",
+   "model": "WD Blue SN5100",
+   "category": "ssd",
+   "part_number": "WDS400T5B0E-00CPE0",
+   "upc": "718037906270",
+   "launch_price": null,
+   "week_low": 499.99,
+   "week_high": 529.99,
+   "week_open": 529.99,
+   "week_close": 499.99,
+   "typical_price_end": 514.99,
+   "prev_week_close": 529.99,
+   "change_vs_prev_week_pct": -5.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-wd-blue-sn5100-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 529.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 529.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-18",
+     "low": 529.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-19",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "product_id": 2091,
+   "name": "Seagate FireCuda X1070 2TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Seagate",
+   "model": "FireCuda X1070",
+   "category": "ssd",
+   "part_number": "ZP2000GS3A001",
+   "upc": "763649187487",
+   "launch_price": null,
+   "week_low": 299.99,
+   "week_high": 309.99,
+   "week_open": 299.99,
+   "week_close": 309.99,
+   "typical_price_end": 399.99,
+   "prev_week_close": 299.99,
+   "change_vs_prev_week_pct": 3.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 11,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/seagate-firecuda-x1070-2tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-11-17",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-11-18",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-11-19",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-11-20",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-11-21",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-22",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "product_id": 2933,
+   "name": "SanDisk Optimus GX PRO 850X 2TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO 850X",
+   "category": "ssd",
+   "part_number": "SDSP81200TAN-000E0",
+   "upc": "619659231965",
+   "launch_price": null,
+   "week_low": 399.99,
+   "week_high": 419.99,
+   "week_open": 419.99,
+   "week_close": 399.99,
+   "typical_price_end": 399.99,
+   "prev_week_close": 399.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-2tb-m2-2280-nvme-pcie-40-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "product_id": 4442,
+   "name": "Samsung T9 1TB Portable SSD",
+   "maker": "Samsung",
+   "model": "T9",
+   "category": "ssd",
+   "part_number": "MU-PG1T0B/AM",
+   "upc": "887276664545",
+   "launch_price": null,
+   "week_low": 239.99,
+   "week_high": 259.99,
+   "week_open": 239.99,
+   "week_close": 259.99,
+   "typical_price_end": 259.99,
+   "prev_week_close": 239.99,
+   "change_vs_prev_week_pct": 8.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-t9-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-17",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-18",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-19",
+     "low": 252.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-20",
+     "low": 259.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-21",
+     "low": 254.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-22",
+     "low": 259.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "product_id": 4180,
+   "name": "Samsung 9100 PRO 2TB M.2 2280 NVMe PCIe 5.0 with Heatsink",
+   "maker": "Samsung",
+   "model": "9100 PRO",
+   "category": "ssd",
+   "part_number": "MZ-VAP2T0CW",
+   "upc": "887276904948",
+   "launch_price": null,
+   "week_low": 495.99,
+   "week_high": 496.99,
+   "week_open": 496.99,
+   "week_close": 495.99,
+   "typical_price_end": 709.99,
+   "prev_week_close": 496.99,
+   "change_vs_prev_week_pct": -0.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-9100-pro-2tb-m2-2280-nvme-pcie-50-with-heatsink",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 496.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 496.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 496.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 496.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 496.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 496.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 495.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "product_id": 7342,
+   "name": "Samsung P9 2TB Portable SSD",
+   "maker": "Samsung",
+   "model": "P9",
+   "category": "ssd",
+   "part_number": "MU-PJ2T0G/AM",
+   "upc": "198957272806",
+   "launch_price": null,
+   "week_low": 649.99,
+   "week_high": 649.99,
+   "week_open": 649.99,
+   "week_close": 649.99,
+   "typical_price_end": 649.99,
+   "prev_week_close": 649.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ssd.live/ssds/samsung-p9-2tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 649.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 649.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 649.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 649.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 649.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 649.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 649.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "product_id": 6925,
+   "name": "Western Digital WD_BLACK SN850X 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Western Digital",
+   "model": "WD_BLACK SN850X",
+   "category": "ssd",
+   "part_number": "WDS100T2X0E",
+   "upc": "718037891392",
+   "launch_price": null,
+   "week_low": 239.99,
+   "week_high": 239.99,
+   "week_open": 239.99,
+   "week_close": 239.99,
+   "typical_price_end": 239.99,
+   "prev_week_close": 239.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ssd.live/ssds/western-digital-wd_black-sn850x-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "product_id": 9364,
+   "name": "Kingston NV3 2TB M.2 2280 NVMe PCIe 4.0 (SNV3S/2000G)",
+   "maker": "Kingston",
+   "model": "NV3",
+   "category": "ssd",
+   "part_number": "SNV3S/2000G",
+   "upc": "740617344783",
+   "launch_price": null,
+   "week_low": 249.99,
+   "week_high": 279.99,
+   "week_open": 249.99,
+   "week_close": 279.95,
+   "typical_price_end": 345.97,
+   "prev_week_close": 294.99,
+   "change_vs_prev_week_pct": -5.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/kingston-nv3-2tb-m2-2280-nvme",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 249.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 279.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 279.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 279.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 279.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 279.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 279.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "product_id": 6934,
+   "name": "Western Digital WD_BLACK SN850P 4TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Western Digital",
+   "model": "WD_BLACK SN850P",
+   "category": "ssd",
+   "part_number": "WDBBYV0040BNC-JRSN",
+   "upc": "4523052026935",
+   "launch_price": null,
+   "week_low": 449.99,
+   "week_high": 449.99,
+   "week_open": 449.99,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": 449.99,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 3,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null,
+   "url": "https://ssd.live/ssds/western-digital-wd_black-sn850p-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "product_id": 6947,
+   "name": "Western Digital WD_BLACK C50 Expansion Card 1TB Portable SSD",
+   "maker": "Western Digital",
+   "model": "WD_BLACK C50 Expansion Card",
+   "category": "ssd",
+   "part_number": "WDBMPH0010BNC-WCSN",
+   "upc": "619659196356",
+   "launch_price": null,
+   "week_low": 149.99,
+   "week_high": 149.99,
+   "week_open": 149.99,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": 149.99,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 2,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null,
+   "url": "https://ssd.live/ssds/western-digital-wd_black-c50-expansion-card-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 149.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 149.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "product_id": 7335,
+   "name": "Samsung P7 1TB Portable SSD",
+   "maker": "Samsung",
+   "model": "P7",
+   "category": "ssd",
+   "part_number": "MU-PF1T0G/AM",
+   "upc": "198957395055",
+   "launch_price": null,
+   "week_low": 227.72,
+   "week_high": 269.99,
+   "week_open": 269.99,
+   "week_close": 227.72,
+   "typical_price_end": 239.99,
+   "prev_week_close": 269.99,
+   "change_vs_prev_week_pct": -15.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-p7-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 269.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 269.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 269.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 239.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 239.73,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 227.72,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 227.72,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "product_id": 7340,
+   "name": "Samsung P9 1TB Portable SSD",
+   "maker": "Samsung",
+   "model": "P9",
+   "category": "ssd",
+   "part_number": "MU-PJ1T0G/AM",
+   "upc": "198957272790",
+   "launch_price": null,
+   "week_low": 339.99,
+   "week_high": 339.99,
+   "week_open": 339.99,
+   "week_close": 339.99,
+   "typical_price_end": 339.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-p9-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 339.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 339.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 339.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 339.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 339.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 339.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 339.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "product_id": 6917,
+   "name": "Western Digital WD_BLACK SN8100 2TB M.2 2280 NVMe PCIe 5.0",
+   "maker": "Western Digital",
+   "model": "WD_BLACK SN8100",
+   "category": "ssd",
+   "part_number": "WDS200T1X0M-00CMT0",
+   "upc": "619659221096",
+   "launch_price": null,
+   "week_low": 449.99,
+   "week_high": 449.99,
+   "week_open": 449.99,
+   "week_close": 449.99,
+   "typical_price_end": 449.99,
+   "prev_week_close": 449.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/western-digital-wd_black-sn8100-bare-drive-2tb-m2-2280",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-17",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-18",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-11-19",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-11-20",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-11-21",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-11-22",
+     "low": 449.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "product_id": 9367,
+   "name": "Kingston A400 960GB 2.5\" SATA",
+   "maker": "Kingston",
+   "model": "A400",
+   "category": "ssd",
+   "part_number": "SA400S37/960G",
+   "upc": "740617277357",
+   "launch_price": null,
+   "week_low": 129.99,
+   "week_high": 188.99,
+   "week_open": 172.9,
+   "week_close": 129.99,
+   "typical_price_end": 159.99,
+   "prev_week_close": 172.9,
+   "change_vs_prev_week_pct": -24.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/kingston-a400-960gb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 172.9,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 188.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 188.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "product_id": 1933,
+   "name": "SanDisk Extreme 2TB Portable SSD Black",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE70-2T00-G25",
+   "upc": "619659223199",
+   "launch_price": null,
+   "week_low": 354.48,
+   "week_high": 359.99,
+   "week_open": 359.99,
+   "week_close": 354.48,
+   "typical_price_end": 359.99,
+   "prev_week_close": 359.99,
+   "change_vs_prev_week_pct": -1.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/sandisk-extreme-2tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-17",
+     "low": 359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-18",
+     "low": 359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-19",
+     "low": 355.03,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-20",
+     "low": 357.55,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-21",
+     "low": 354.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-22",
+     "low": 354.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "product_id": 1949,
+   "name": "SanDisk Portable Drive 1TB SSD",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSSDE10-1T00-G25",
+   "upc": "619659224530",
+   "launch_price": null,
+   "week_low": 118.99,
+   "week_high": 128.99,
+   "week_open": 128.99,
+   "week_close": 128.99,
+   "typical_price_end": 129.99,
+   "prev_week_close": 119.99,
+   "change_vs_prev_week_pct": 7.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Best Buy",
+   "url": "https://ssd.live/ssds/sandisk-drive-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 128.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-11-17",
+     "low": 128.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-11-18",
+     "low": 128.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-19",
+     "low": 118.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-20",
+     "low": 128.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 128.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 128.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "product_id": 1997,
+   "name": "SanDisk Optimus GX 7100M 2TB M.2 2230 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX 7100M",
+   "category": "ssd",
+   "part_number": "SDSP71200TAT-000E0",
+   "upc": "619659232245",
+   "launch_price": null,
+   "week_low": 369.99,
+   "week_high": 399.99,
+   "week_open": 399.99,
+   "week_close": 369.99,
+   "typical_price_end": 369.99,
+   "prev_week_close": 399.99,
+   "change_vs_prev_week_pct": -7.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-7100m-2tb-m2-2230-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-17",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-18",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-19",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-20",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-21",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-22",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "product_id": 2029,
+   "name": "SanDisk Optimus GX 7100 4TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX 7100",
+   "category": "ssd",
+   "part_number": "SDSP71400TAN-000E0",
+   "upc": "619659232108",
+   "launch_price": null,
+   "week_low": 749.99,
+   "week_high": 799.99,
+   "week_open": 799.99,
+   "week_close": 749.99,
+   "typical_price_end": 749.99,
+   "prev_week_close": 799.99,
+   "change_vs_prev_week_pct": -6.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 749.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 749.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 749.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 749.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "product_id": 2039,
+   "name": "SanDisk Optimus GX PRO 850X 1TB M.2 2280 NVMe PCIe 4.0 with Heatsink",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO 850X",
+   "category": "ssd",
+   "part_number": "SDSP81100TAH-000E0",
+   "upc": "619659232016",
+   "launch_price": null,
+   "week_low": 269.99,
+   "week_high": 279.99,
+   "week_open": 279.99,
+   "week_close": 269.99,
+   "typical_price_end": 269.99,
+   "prev_week_close": 279.99,
+   "change_vs_prev_week_pct": -3.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 18,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-17",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-18",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-11-19",
+     "low": 269.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-11-20",
+     "low": 269.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-11-21",
+     "low": 269.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-11-22",
+     "low": 269.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 18
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "product_id": 2049,
+   "name": "SanDisk Optimus GX PRO 850X 8TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO 850X",
+   "category": "ssd",
+   "part_number": "SDSP81800TAN-000E0",
+   "upc": "619659231941",
+   "launch_price": null,
+   "week_low": 1599.99,
+   "week_high": 1699.99,
+   "week_open": 1699.99,
+   "week_close": 1599.99,
+   "typical_price_end": 1599.99,
+   "prev_week_close": 1699.99,
+   "change_vs_prev_week_pct": -5.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 19,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-8tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1699.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1699.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1699.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1599.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1599.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1599.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1599.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "product_id": 2070,
+   "name": "SanDisk Portable Drive 500GB SSD",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSSDE10-500G-G25",
+   "upc": "619659224417",
+   "launch_price": null,
+   "week_low": 76.49,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 89.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-drive-500gb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 76.49,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "product_id": 2133,
+   "name": "Samsung T7 1TB Portable SSD Gray",
+   "maker": "Samsung",
+   "model": "T7",
+   "category": "ssd",
+   "part_number": "MU-PC1T0T/AM",
+   "upc": "887276410791",
+   "launch_price": null,
+   "week_low": 229.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 229.99,
+   "typical_price_end": 245.0,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-t7-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-17",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-18",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-19",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-20",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-21",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-22",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "product_id": 2186,
+   "name": "SanDisk Optimus GX PRO 850X 4TB M.2 2280 NVMe PCIe 4.0 with Heatsink",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO 850X",
+   "category": "ssd",
+   "part_number": "SDSP81400TAH-000E0",
+   "upc": "619659231996",
+   "launch_price": null,
+   "week_low": 829.99,
+   "week_high": 979.99,
+   "week_open": 979.97,
+   "week_close": 829.99,
+   "typical_price_end": 829.99,
+   "prev_week_close": 979.97,
+   "change_vs_prev_week_pct": -15.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 979.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 979.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-18",
+     "low": 979.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-19",
+     "low": 829.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 829.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 829.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 829.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "product_id": 2639,
+   "name": "Samsung 9100 PRO 1TB M.2 2280 NVMe PCIe 5.0",
+   "maker": "Samsung",
+   "model": "9100 PRO",
+   "category": "ssd",
+   "part_number": "MZ-VAP1T0B/AM",
+   "upc": "887276904917",
+   "launch_price": null,
+   "week_low": 209.99,
+   "week_high": 249.99,
+   "week_open": 249.99,
+   "week_close": 209.99,
+   "typical_price_end": 209.99,
+   "prev_week_close": 249.99,
+   "change_vs_prev_week_pct": -16.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/samsung-9100-pro-1tb-m2-2280-nvme-pcie-50",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-18",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 209.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 209.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 209.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-22",
+     "low": 209.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "product_id": 2794,
+   "name": "Samsung 990 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ssd",
+   "part_number": "MZ-V9V1T0B/AM",
+   "upc": "198957280818",
+   "launch_price": null,
+   "week_low": 179.99,
+   "week_high": 189.99,
+   "week_open": 189.99,
+   "week_close": 179.99,
+   "typical_price_end": 179.99,
+   "prev_week_close": 189.99,
+   "change_vs_prev_week_pct": -5.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/samsung-990-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 189.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-18",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 179.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 179.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 179.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-22",
+     "low": 179.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "product_id": 2851,
+   "name": "SanDisk Optimus GX 7100M 1TB M.2 2230 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX 7100M",
+   "category": "ssd",
+   "part_number": "SDSP71100TAT-000E0",
+   "upc": "619659232252",
+   "launch_price": null,
+   "week_low": 199.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 199.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": -13.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-7100m-1tb-m2-2230-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 229.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-17",
+     "low": 229.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 229.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-19",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-20",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-21",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-22",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "product_id": 3282,
+   "name": "SanDisk Extreme 1TB Portable SSD Black (SDSSDE70-1T00-G25)",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE70-1T00-G25",
+   "upc": "619659223151",
+   "launch_price": null,
+   "week_low": 198.55,
+   "week_high": 247.28,
+   "week_open": 247.28,
+   "week_close": 198.55,
+   "typical_price_end": 199.99,
+   "prev_week_close": 245.55,
+   "change_vs_prev_week_pct": -19.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/sandisk-extreme-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 247.28,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 244.74,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 244.74,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 198.55,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 198.55,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 198.55,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 198.55,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "product_id": 3297,
+   "name": "SanDisk Optimus GX 7100 500GB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX 7100",
+   "category": "ssd",
+   "part_number": "SDSP71500GAN-000E0",
+   "upc": "619659232139",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 119.99,
+   "week_open": 119.99,
+   "week_close": 99.99,
+   "typical_price_end": 109.99,
+   "prev_week_close": 119.99,
+   "change_vs_prev_week_pct": -16.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Best Buy",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-500gb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-11-17",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-18",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-19",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 99.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 99.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-22",
+     "low": 99.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "product_id": 4158,
+   "name": "Samsung 990 PRO 4TB M.2 2280 NVMe PCIe 4.0 with Heatsink",
+   "maker": "Samsung",
+   "model": "990 PRO",
+   "category": "ssd",
+   "part_number": "MZ-V9P4T0CW",
+   "upc": "887276750309",
+   "launch_price": null,
+   "week_low": 699.99,
+   "week_high": 1139.99,
+   "week_open": 849.99,
+   "week_close": 699.99,
+   "typical_price_end": 1139.99,
+   "prev_week_close": 849.99,
+   "change_vs_prev_week_pct": -17.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-990-pro-4tb-m2-2280-nvme-pcie-40-with-heatsink",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 849.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-17",
+     "low": 849.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-18",
+     "low": 849.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-21",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-22",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "product_id": 4188,
+   "name": "SanDisk 2TB Portable SSD (SDSSDE31-2T00-G25)",
+   "maker": "SanDisk",
+   "model": "V3",
+   "category": "ssd",
+   "part_number": "SDSSDE31-2T00-G25",
+   "upc": "619659232504",
+   "launch_price": null,
+   "week_low": 269.99,
+   "week_high": 299.99,
+   "week_open": 299.99,
+   "week_close": 269.99,
+   "typical_price_end": 269.99,
+   "prev_week_close": 299.99,
+   "change_vs_prev_week_pct": -10.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-2tb-portable-ssd-sdssde31-2t00-g25",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-17",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-18",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-19",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-20",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-21",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-11-22",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "product_id": 4344,
+   "name": "Samsung T7 2TB Portable SSD Gray",
+   "maker": "Samsung",
+   "model": "T7",
+   "category": "ssd",
+   "part_number": "MU-PC2T0T/AM",
+   "upc": "887276410807",
+   "launch_price": null,
+   "week_low": 409.68,
+   "week_high": 434.99,
+   "week_open": 429.99,
+   "week_close": 434.99,
+   "typical_price_end": 459.99,
+   "prev_week_close": 429.99,
+   "change_vs_prev_week_pct": 1.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-t7-2tb-portable-ssd-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 429.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-17",
+     "low": 413.03,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-18",
+     "low": 413.03,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-19",
+     "low": 434.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-20",
+     "low": 409.68,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-21",
+     "low": 434.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-22",
+     "low": 434.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "product_id": 4419,
+   "name": "Samsung T7 Shield 1TB Portable SSD Black",
+   "maker": "Samsung",
+   "model": "T7 Shield",
+   "category": "ssd",
+   "part_number": "MU-PE1T0S/AM",
+   "upc": "887276543901",
+   "launch_price": null,
+   "week_low": 271.3,
+   "week_high": 271.99,
+   "week_open": 271.3,
+   "week_close": 271.99,
+   "typical_price_end": 287.99,
+   "prev_week_close": 271.3,
+   "change_vs_prev_week_pct": 0.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-t7-shield-1tb-portable-ssd-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-17",
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-18",
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-19",
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-20",
+     "low": 271.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-21",
+     "low": 271.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-22",
+     "low": 271.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "product_id": 4437,
+   "name": "Samsung 9100 PRO 2TB M.2 2280 NVMe PCIe 5.0 (MZ-VAP2T0B/AM)",
+   "maker": "Samsung",
+   "model": "9100 PRO",
+   "category": "ssd",
+   "part_number": "MZ-VAP2T0B/AM",
+   "upc": "887276904900",
+   "launch_price": null,
+   "week_low": 349.99,
+   "week_high": 399.97,
+   "week_open": 399.95,
+   "week_close": 349.99,
+   "typical_price_end": 349.99,
+   "prev_week_close": 399.95,
+   "change_vs_prev_week_pct": -12.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-9100-pro-2tb-m2-2280-nvme-pcie-50-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 399.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 399.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-18",
+     "low": 399.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-22",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "product_id": 4444,
+   "name": "Samsung 870 EVO 1TB 2.5\" SATA (MZ-77E1T0B/AM)",
+   "maker": "Samsung",
+   "model": "870 EVO",
+   "category": "ssd",
+   "part_number": "MZ-77E1T0B/AM",
+   "upc": "887276431970",
+   "launch_price": null,
+   "week_low": 315.87,
+   "week_high": 324.99,
+   "week_open": 317.76,
+   "week_close": 315.87,
+   "typical_price_end": 349.99,
+   "prev_week_close": 329.99,
+   "change_vs_prev_week_pct": -4.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-870-evo-1tb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 317.76,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 318.39,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-18",
+     "low": 324.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-19",
+     "low": 323.43,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-20",
+     "low": 323.77,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-21",
+     "low": 316.21,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-22",
+     "low": 315.87,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "product_id": 4453,
+   "name": "Samsung T7 Shield 2TB Portable SSD Black",
+   "maker": "Samsung",
+   "model": "T7 Shield",
+   "category": "ssd",
+   "part_number": "MU-PE2T0S/AM",
+   "upc": "887276545530",
+   "launch_price": null,
+   "week_low": 517.47,
+   "week_high": 517.47,
+   "week_open": 517.47,
+   "week_close": 517.47,
+   "typical_price_end": 574.99,
+   "prev_week_close": 517.47,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-t7-shield-2tb-portable-ssd-3",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 517.47,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-17",
+     "low": 517.47,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-18",
+     "low": 517.47,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-19",
+     "low": 517.47,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-20",
+     "low": 517.47,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-21",
+     "low": 517.47,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-22",
+     "low": 517.47,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "product_id": 4456,
+   "name": "Samsung T9 4TB Portable SSD",
+   "maker": "Samsung",
+   "model": "T9",
+   "category": "ssd",
+   "part_number": "MU-PG4T0B/AM",
+   "upc": "887276664521",
+   "launch_price": null,
+   "week_low": 719.99,
+   "week_high": 933.8,
+   "week_open": 931.28,
+   "week_close": 719.99,
+   "typical_price_end": 719.99,
+   "prev_week_close": 932.0,
+   "change_vs_prev_week_pct": -22.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 23,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-t9-4tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 931.28,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-17",
+     "low": 933.8,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-18",
+     "low": 933.8,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-19",
+     "low": 719.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-20",
+     "low": 719.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-21",
+     "low": 719.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-22",
+     "low": 719.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 23
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "product_id": 4462,
+   "name": "Samsung 870 EVO 500GB 2.5\" SATA (MZ-77E500B/AM)",
+   "maker": "Samsung",
+   "model": "870 EVO",
+   "category": "ssd",
+   "part_number": "MZ-77E500B/AM",
+   "upc": "887276431987",
+   "launch_price": null,
+   "week_low": 225.66,
+   "week_high": 249.99,
+   "week_open": 249.99,
+   "week_close": 225.99,
+   "typical_price_end": 249.99,
+   "prev_week_close": 249.99,
+   "change_vs_prev_week_pct": -9.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-870-evo-500gb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-17",
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-18",
+     "low": 225.66,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-19",
+     "low": 225.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-20",
+     "low": 225.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-21",
+     "low": 225.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-22",
+     "low": 225.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "product_id": 4470,
+   "name": "Samsung 990 EVO Plus 2TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Samsung",
+   "model": "990 EVO Plus",
+   "category": "ssd",
+   "part_number": "MZ-V9S2T0B/AM",
+   "upc": "887276843674",
+   "launch_price": null,
+   "week_low": 349.99,
+   "week_high": 349.99,
+   "week_open": 349.99,
+   "week_close": 349.99,
+   "typical_price_end": 579.99,
+   "prev_week_close": 349.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-990-evo-plus-2tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 349.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 349.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-18",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-22",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "product_id": 4630,
+   "name": "Samsung T7 4TB Portable SSD",
+   "maker": "Samsung",
+   "model": "T7",
+   "category": "ssd",
+   "part_number": "MU-PC4T0T/AM",
+   "upc": "887276821740",
+   "launch_price": null,
+   "week_low": 799.99,
+   "week_high": 939.9,
+   "week_open": 799.99,
+   "week_close": 939.9,
+   "typical_price_end": 999.99,
+   "prev_week_close": 799.99,
+   "change_vs_prev_week_pct": 17.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-t7-4tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-11-17",
+     "low": 799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-18",
+     "low": 799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-19",
+     "low": 939.9,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-20",
+     "low": 939.9,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-21",
+     "low": 939.9,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-22",
+     "low": 939.9,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "product_id": 4640,
+   "name": "Samsung T9 2TB Portable SSD",
+   "maker": "Samsung",
+   "model": "T9",
+   "category": "ssd",
+   "part_number": "MU-PG2T0B/AM",
+   "upc": "887276664538",
+   "launch_price": null,
+   "week_low": 349.99,
+   "week_high": 439.99,
+   "week_open": 439.97,
+   "week_close": 349.99,
+   "typical_price_end": 349.99,
+   "prev_week_close": 439.99,
+   "change_vs_prev_week_pct": -20.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-t9-2tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 439.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-17",
+     "low": 439.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-18",
+     "low": 439.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-19",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-20",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-21",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-11-22",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "product_id": 5360,
+   "name": "Samsung 9100 PRO 1TB M.2 2280 NVMe PCIe 5.0 with Heatsink",
+   "maker": "Samsung",
+   "model": "9100 PRO",
+   "category": "ssd",
+   "part_number": "MZ-VAP1T0CW",
+   "upc": "887276904955",
+   "launch_price": null,
+   "week_low": 343.25,
+   "week_high": 359.99,
+   "week_open": 359.97,
+   "week_close": 359.54,
+   "typical_price_end": 359.99,
+   "prev_week_close": 359.97,
+   "change_vs_prev_week_pct": -0.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-9100-pro-1tb-m2-2280-nvme-pcie-50-with-heatsink",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 359.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 357.59,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-18",
+     "low": 359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-19",
+     "low": 359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-20",
+     "low": 359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-21",
+     "low": 343.25,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-22",
+     "low": 359.54,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "product_id": 5361,
+   "name": "SanDisk 1TB Portable SSD (SDSSDE31-1T00-G25)",
+   "maker": "SanDisk",
+   "model": "V3",
+   "category": "ssd",
+   "part_number": "SDSSDE31-1T00-G25",
+   "upc": "619659232498",
+   "launch_price": null,
+   "week_low": 135.99,
+   "week_high": 159.99,
+   "week_open": 159.99,
+   "week_close": 159.99,
+   "typical_price_end": 159.99,
+   "prev_week_close": 159.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 10,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-1tb-portable-ssd-sdssde31-1t00-g25",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-11-17",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-11-18",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-11-19",
+     "low": 135.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-11-20",
+     "low": 135.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-21",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-22",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 10
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "product_id": 5382,
+   "name": "Samsung 990 PRO 4TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Samsung",
+   "model": "990 PRO",
+   "category": "ssd",
+   "part_number": "MZ-V9P4T0B/AM",
+   "upc": "887276795195",
+   "launch_price": null,
+   "week_low": 699.99,
+   "week_high": 799.99,
+   "week_open": 799.99,
+   "week_close": 699.99,
+   "typical_price_end": 699.99,
+   "prev_week_close": 799.99,
+   "change_vs_prev_week_pct": -12.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-990-pro-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 799.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 799.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-18",
+     "low": 799.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-22",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "product_id": 5391,
+   "name": "Samsung 870 EVO 2TB 2.5\" SATA (MZ-77E2T0B/AM)",
+   "maker": "Samsung",
+   "model": "870 EVO",
+   "category": "ssd",
+   "part_number": "MZ-77E2T0B/AM",
+   "upc": "887276431963",
+   "launch_price": null,
+   "week_low": 484.99,
+   "week_high": 499.99,
+   "week_open": 499.99,
+   "week_close": 489.71,
+   "typical_price_end": 499.99,
+   "prev_week_close": 497.17,
+   "change_vs_prev_week_pct": -1.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-870-evo-2tb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-17",
+     "low": 484.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-18",
+     "low": 487.19,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-19",
+     "low": 484.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-20",
+     "low": 484.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-21",
+     "low": 489.71,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-22",
+     "low": 489.71,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 49,
+   "product_id": 5394,
+   "name": "Samsung 9100 PRO 4TB M.2 2280 NVMe PCIe 5.0 with Heatsink",
+   "maker": "Samsung",
+   "model": "9100 PRO",
+   "category": "ssd",
+   "part_number": "MZ-VAP4T0CW",
+   "upc": "887276904931",
+   "launch_price": null,
+   "week_low": 1326.75,
+   "week_high": 1359.99,
+   "week_open": 1326.75,
+   "week_close": 1359.99,
+   "typical_price_end": 1399.99,
+   "prev_week_close": 1326.75,
+   "change_vs_prev_week_pct": 2.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-9100-pro-4tb-m2-2280-nvme-pcie-50-with-heatsink",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1326.75,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1359.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1359.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 50,
+   "product_id": 26476,
+   "name": "SanDisk Extreme 4TB Portable SSD Black (SDSSDE61-4T00-G25)",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE61-4T00-G25",
+   "upc": "619659184704",
+   "launch_price": null,
+   "week_low": 429.99,
+   "week_high": 429.99,
+   "week_open": 429.99,
+   "week_close": 429.99,
+   "typical_price_end": 692.49,
+   "prev_week_close": 429.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 2,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-extreme-4tb-portable-ssd-black",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-17",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-18",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-19",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-20",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-21",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-22",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 2
+    }
+   ]
+  },
+  {
+   "rank": 51,
+   "product_id": 7125,
+   "name": "SanDisk Creator Phone 2TB Portable SSD",
+   "maker": "SanDisk",
+   "model": "Creator Phone",
+   "category": "ssd",
+   "part_number": "SDSSDE62C-2T00-G25",
+   "upc": "619659216160",
+   "launch_price": null,
+   "week_low": 299.99,
+   "week_high": 299.99,
+   "week_open": 299.99,
+   "week_close": 299.99,
+   "typical_price_end": 319.99,
+   "prev_week_close": 299.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 8,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-creator-phone-2tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 8,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-17",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-18",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-11-19",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-11-20",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-11-21",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-11-22",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 8
+    }
+   ]
+  },
+  {
+   "rank": 52,
+   "product_id": 2071,
+   "name": "SanDisk Optimus GX PRO 850X 2TB M.2 2280 NVMe PCIe 4.0 with Heatsink",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO 850X",
+   "category": "ssd",
+   "part_number": "SDSP81200TAH-000E0",
+   "upc": "619659232009",
+   "launch_price": null,
+   "week_low": 429.99,
+   "week_high": 509.99,
+   "week_open": 509.99,
+   "week_close": 429.99,
+   "typical_price_end": 429.99,
+   "prev_week_close": 509.99,
+   "change_vs_prev_week_pct": -15.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 13,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-2tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 509.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-17",
+     "low": 509.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-18",
+     "low": 509.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-19",
+     "low": 429.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-11-20",
+     "low": 429.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-11-21",
+     "low": 429.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-11-22",
+     "low": 429.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    }
+   ]
+  },
+  {
+   "rank": 53,
+   "product_id": 2090,
+   "name": "SanDisk Extreme 4TB Portable SSD Black (SDSSDE70-4T00-G25)",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE70-4T00-G25",
+   "upc": "619659223236",
+   "launch_price": null,
+   "week_low": 699.99,
+   "week_high": 829.75,
+   "week_open": 829.75,
+   "week_close": 699.99,
+   "typical_price_end": 699.99,
+   "prev_week_close": 786.91,
+   "change_vs_prev_week_pct": -11.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-extreme-4tb-portable-ssd-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 829.75,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 822.22,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-18",
+     "low": 824.87,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-19",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-20",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-21",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-22",
+     "low": 699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 54,
+   "product_id": 2204,
+   "name": "SanDisk Optimus GX PRO 8100 4TB M.2 2280 NVMe PCIe 5.0 with Heatsink",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO 8100",
+   "category": "ssd",
+   "part_number": "SDSP82400TAH-000E0",
+   "upc": "619659231019",
+   "launch_price": null,
+   "week_low": 959.99,
+   "week_high": 999.99,
+   "week_open": 999.99,
+   "week_close": 959.99,
+   "typical_price_end": 959.99,
+   "prev_week_close": 999.99,
+   "change_vs_prev_week_pct": -4.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-4tb-m2-2280-nvme-pcie-50-with-heatsink",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 999.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 999.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 999.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 959.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 959.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 959.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 959.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 55,
+   "product_id": 2354,
+   "name": "SanDisk Optimus GX 7100 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX 7100",
+   "category": "ssd",
+   "part_number": "SDSP71100TAN-000E0",
+   "upc": "619659232122",
+   "launch_price": null,
+   "week_low": 179.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 179.99,
+   "typical_price_end": 179.99,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": -21.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 18,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 229.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 229.51,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 229.52,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 179.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-21",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-22",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 18
+    }
+   ]
+  },
+  {
+   "rank": 56,
+   "product_id": 2376,
+   "name": "SanDisk Optimus GX 7100 2TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX 7100",
+   "category": "ssd",
+   "part_number": "SDSP71200TAN-000E0",
+   "upc": "619659232115",
+   "launch_price": null,
+   "week_low": 329.99,
+   "week_high": 369.99,
+   "week_open": 369.99,
+   "week_close": 329.99,
+   "typical_price_end": 329.99,
+   "prev_week_close": 369.99,
+   "change_vs_prev_week_pct": -10.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-2tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 329.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 329.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 329.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 329.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 57,
+   "product_id": 2649,
+   "name": "Samsung 990 PRO 1TB M.2 2280 NVMe PCIe 4.0 (MZ-V9P1T0B/AM)",
+   "maker": "Samsung",
+   "model": "990 PRO",
+   "category": "ssd",
+   "part_number": "MZ-V9P1T0B/AM",
+   "upc": "887276657004",
+   "launch_price": null,
+   "week_low": 239.99,
+   "week_high": 259.99,
+   "week_open": 239.99,
+   "week_close": 249.0,
+   "typical_price_end": 269.99,
+   "prev_week_close": 239.99,
+   "change_vs_prev_week_pct": 3.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-990-pro-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 239.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 239.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-18",
+     "low": 259.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 259.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 259.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 259.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-22",
+     "low": 249.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 35
+    }
+   ]
+  },
+  {
+   "rank": 58,
+   "product_id": 2964,
+   "name": "SanDisk Optimus GX PRO 8100 2TB M.2 2280 NVMe PCIe 5.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO 8100",
+   "category": "ssd",
+   "part_number": "SDSP82200TAN-000E0",
+   "upc": "619659230982",
+   "launch_price": null,
+   "week_low": 349.99,
+   "week_high": 459.99,
+   "week_open": 459.99,
+   "week_close": 349.99,
+   "typical_price_end": 349.99,
+   "prev_week_close": 459.99,
+   "change_vs_prev_week_pct": -23.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-2tb-m2-2280-nvme-pcie-50",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 459.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-17",
+     "low": 459.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-18",
+     "low": 459.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 349.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-11-22",
+     "low": 349.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 59,
+   "product_id": 3296,
+   "name": "SanDisk Optimus GX 850X BiCS 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSP81100TAN-000E0",
+   "upc": "619659231972",
+   "launch_price": null,
+   "week_low": 219.99,
+   "week_high": 249.99,
+   "week_open": 249.99,
+   "week_close": 219.99,
+   "typical_price_end": 219.99,
+   "prev_week_close": 249.99,
+   "change_vs_prev_week_pct": -12.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-optimus-gx-850x-bics-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 246.73,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 60,
+   "product_id": 4075,
+   "name": "SanDisk Desk Drive 4TB Portable SSD",
+   "maker": "SanDisk",
+   "model": "Desk Drive",
+   "category": "ssd",
+   "part_number": "SDSSDT40-4T00-NA25",
+   "upc": "619659205812",
+   "launch_price": null,
+   "week_low": 429.99,
+   "week_high": 429.99,
+   "week_open": 429.99,
+   "week_close": 429.99,
+   "typical_price_end": 799.99,
+   "prev_week_close": 429.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 11,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-desk-drive-4tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-11-17",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-11-18",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-11-19",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-11-20",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-11-21",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-11-22",
+     "low": 429.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 11
+    }
+   ]
+  },
+  {
+   "rank": 61,
+   "product_id": 4175,
+   "name": "SanDisk EXTREME PORT 500GB Portable SSD",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE70-500G-G25",
+   "upc": "619659235291",
+   "launch_price": null,
+   "week_low": 139.99,
+   "week_high": 159.99,
+   "week_open": 159.99,
+   "week_close": 139.99,
+   "typical_price_end": 139.99,
+   "prev_week_close": 159.99,
+   "change_vs_prev_week_pct": -12.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-extreme-port-500gb-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 62,
+   "product_id": 4436,
+   "name": "Lexar NM790 2TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Lexar",
+   "model": "NM790",
+   "category": "ssd",
+   "part_number": "LNM790X002TRNNN",
+   "upc": "843367131358",
+   "launch_price": null,
+   "week_low": 314.99,
+   "week_high": 323.42,
+   "week_open": 319.99,
+   "week_close": 314.99,
+   "typical_price_end": 314.99,
+   "prev_week_close": 319.99,
+   "change_vs_prev_week_pct": -1.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-nm790-2tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 319.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 319.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 323.42,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 314.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 314.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 314.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 314.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 63,
+   "product_id": 4465,
+   "name": "Samsung 990 PRO 2TB M.2 2280 NVMe PCIe 4.0 with Heatsink",
+   "maker": "Samsung",
+   "model": "990 PRO",
+   "category": "ssd",
+   "part_number": "MZ-V9P2T0CW",
+   "upc": "887276656991",
+   "launch_price": null,
+   "week_low": 513.66,
+   "week_high": 528.2,
+   "week_open": 528.2,
+   "week_close": 525.99,
+   "typical_price_end": 579.0,
+   "prev_week_close": 520.64,
+   "change_vs_prev_week_pct": 1.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/samsung-990-pro-2tb-m2-2280-nvme-pcie-40-with-heatsink",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 528.2,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-17",
+     "low": 525.73,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-18",
+     "low": 513.66,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-19",
+     "low": 518.7,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-20",
+     "low": 525.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-21",
+     "low": 525.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-22",
+     "low": 525.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 64,
+   "product_id": 4472,
+   "name": "SanDisk Extreme 1TB Portable SSD (SDSSDE62P-1T00-G25)",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE62P-1T00-G25",
+   "upc": "619659211929",
+   "launch_price": null,
+   "week_low": 159.99,
+   "week_high": 249.99,
+   "week_open": 249.97,
+   "week_close": 199.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 249.99,
+   "change_vs_prev_week_pct": -20.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-extreme-1tb-portable-ssd-3",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 249.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 249.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 249.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 199.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 199.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 159.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 199.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 65,
+   "product_id": 5374,
+   "name": "Lexar NM790 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Lexar",
+   "model": "NM790",
+   "category": "ssd",
+   "part_number": "LNM790X001TRNNN",
+   "upc": "843367131365",
+   "launch_price": null,
+   "week_low": 179.49,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 179.49,
+   "typical_price_end": 179.49,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": -10.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ssd.live/ssds/lexar-nm790-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 179.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 179.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 179.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 179.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 66,
+   "product_id": 6991,
+   "name": "SanDisk 1TB 2.5\" SATA (SDSS51100TAB-000G0)",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSS51100TAB-000G0",
+   "upc": "619659231774",
+   "launch_price": null,
+   "week_low": 169.99,
+   "week_high": 179.99,
+   "week_open": 179.97,
+   "week_close": 169.99,
+   "typical_price_end": 169.99,
+   "prev_week_close": 179.97,
+   "change_vs_prev_week_pct": -5.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-1tb-25-sata-sdss51100tab-000g0",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 179.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 179.24,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 179.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 169.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 169.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 169.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 169.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 67,
+   "product_id": 7124,
+   "name": "SanDisk Creator Phone 1TB Portable SSD",
+   "maker": "SanDisk",
+   "model": "Creator Phone",
+   "category": "ssd",
+   "part_number": "SDSSDE62C-1T00-G25",
+   "upc": "619659216177",
+   "launch_price": null,
+   "week_low": 199.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 199.99,
+   "typical_price_end": 224.99,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 8,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-creator-phone-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-17",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-18",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-11-19",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-11-20",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-11-21",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-11-22",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 8
+    }
+   ]
+  },
+  {
+   "rank": 68,
+   "product_id": 10398,
+   "name": "PNY CS900 1TB 2.5\" SATA (SSD7CS900-1TB-RB)",
+   "maker": "PNY",
+   "model": "CS900",
+   "category": "ssd",
+   "part_number": "SSD7CS900-1TB-RB",
+   "upc": "751492629964",
+   "launch_price": null,
+   "week_low": 106.95,
+   "week_high": 129.63,
+   "week_open": 116.11,
+   "week_close": 106.95,
+   "typical_price_end": 119.99,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": -17.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/pny-cs900-1tb-25-sata-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 116.11,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 129.63,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 129.27,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 119.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 119.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 119.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 106.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 69,
+   "product_id": 2382,
+   "name": "SanDisk Optimus 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSP51100TAN-000E0",
+   "upc": "619659232290",
+   "launch_price": null,
+   "week_low": 171.49,
+   "week_high": 189.0,
+   "week_open": 189.0,
+   "week_close": 171.49,
+   "typical_price_end": 179.99,
+   "prev_week_close": 189.0,
+   "change_vs_prev_week_pct": -9.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/sandisk-optimus-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 189.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 189.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 189.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 179.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 179.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 171.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 171.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 70,
+   "product_id": 2539,
+   "name": "Kingston NV3 1TB M.2 2280 NVMe PCIe 4.0 (SNV3S/1000G)",
+   "maker": "Kingston",
+   "model": "NV3",
+   "category": "ssd",
+   "part_number": "SNV3S/1000G",
+   "upc": "740617344790",
+   "launch_price": null,
+   "week_low": 139.99,
+   "week_high": 179.0,
+   "week_open": 149.99,
+   "week_close": 139.99,
+   "typical_price_end": 177.99,
+   "prev_week_close": 179.0,
+   "change_vs_prev_week_pct": -21.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/kingston-nv3-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 149.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 179.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 179.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 139.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 139.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 139.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 139.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 71,
+   "product_id": 5407,
+   "name": "Western Digital WD_BLACK SN7100 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Western Digital",
+   "model": "WD_BLACK SN7100",
+   "category": "ssd",
+   "part_number": "WDS100T4X0E-00CJA0",
+   "upc": "718037893204",
+   "launch_price": null,
+   "week_low": 189.99,
+   "week_high": 189.99,
+   "week_open": 189.99,
+   "week_close": 189.99,
+   "typical_price_end": 189.99,
+   "prev_week_close": 189.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ssd.live/ssds/sandisk-wd_black-sn7100-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 72,
+   "product_id": 5867,
+   "name": "SanDisk 2TB 2.5\" SATA (SDSS51200TAB-000G0)",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSS51200TAB-000G0",
+   "upc": "619659231767",
+   "launch_price": null,
+   "week_low": 329.99,
+   "week_high": 359.99,
+   "week_open": 359.99,
+   "week_close": 329.99,
+   "typical_price_end": 329.99,
+   "prev_week_close": 359.99,
+   "change_vs_prev_week_pct": -8.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/western-digital-sandisk-sandisk-2tb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 359.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 359.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 359.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 329.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 329.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 329.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 329.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 73,
+   "product_id": 3276,
+   "name": "Samsung 870 EVO 8TB 2.5\" SATA (MZ-77E8T0B/AM)",
+   "maker": "Samsung",
+   "model": "870 EVO",
+   "category": "ssd",
+   "part_number": "MZ-77E8T0B/AM",
+   "upc": "198957214547",
+   "launch_price": null,
+   "week_low": 2749.99,
+   "week_high": 2749.99,
+   "week_open": 2749.99,
+   "week_close": 2749.99,
+   "typical_price_end": 2749.99,
+   "prev_week_close": 2749.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ssd.live/ssds/samsung-870-evo-8tb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2749.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2749.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2749.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2749.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2749.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2749.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2749.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 74,
+   "product_id": 3277,
+   "name": "Lexar Air Elite Legends 512GB Portable SSD",
+   "maker": "Lexar",
+   "model": null,
+   "category": "ssd",
+   "part_number": "LSL260X512G-BNXNU",
+   "upc": "843367145287",
+   "launch_price": null,
+   "week_low": 87.32,
+   "week_high": 109.99,
+   "week_open": 109.99,
+   "week_close": 87.32,
+   "typical_price_end": 89.99,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": -20.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/lexar-air-elite-legends-512gb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 87.32,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 75,
+   "product_id": 4044,
+   "name": "Lexar SL500 1TB Portable SSD Black (LSL500M001T-RNBNG)",
+   "maker": "Lexar",
+   "model": "SL500",
+   "category": "ssd",
+   "part_number": "LSL500M001T-RNBNG",
+   "upc": "843367134595",
+   "launch_price": null,
+   "week_low": 269.99,
+   "week_high": 349.99,
+   "week_open": 349.99,
+   "week_close": 269.99,
+   "typical_price_end": 269.99,
+   "prev_week_close": 349.99,
+   "change_vs_prev_week_pct": -22.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-sl500-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 76,
+   "product_id": 4460,
+   "name": "Lexar NM1090 1TB M.2 2280 NVMe PCIe 5.0",
+   "maker": "Lexar",
+   "model": "NM1090",
+   "category": "ssd",
+   "part_number": "LNM109P001T-RNNNU",
+   "upc": "843367136810",
+   "launch_price": null,
+   "week_low": 204.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 204.99,
+   "typical_price_end": 204.99,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": -10.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-nm1090-1tb-m2-2280-nvme-pcie-50",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-17",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-18",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-19",
+     "low": 204.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-20",
+     "low": 204.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-21",
+     "low": 204.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-22",
+     "low": 204.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 77,
+   "product_id": 5364,
+   "name": "Lexar SL300 2TB Portable SSD",
+   "maker": "Lexar",
+   "model": "SL300",
+   "category": "ssd",
+   "part_number": "LSL300002T-RNBNG",
+   "upc": "843367137985",
+   "launch_price": null,
+   "week_low": 269.99,
+   "week_high": 310.99,
+   "week_open": 310.99,
+   "week_close": 269.99,
+   "typical_price_end": 269.99,
+   "prev_week_close": 310.99,
+   "change_vs_prev_week_pct": -13.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-sl300-2tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 310.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 310.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 310.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-19",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-22",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 78,
+   "product_id": 5370,
+   "name": "Lexar NM1090 2TB M.2 2280 NVMe PCIe 5.0",
+   "maker": "Lexar",
+   "model": "NM1090",
+   "category": "ssd",
+   "part_number": "LNM109P002T-RNNNU",
+   "upc": "843367136827",
+   "launch_price": null,
+   "week_low": 349.99,
+   "week_high": 369.99,
+   "week_open": 369.99,
+   "week_close": 349.99,
+   "typical_price_end": 349.99,
+   "prev_week_close": 369.99,
+   "change_vs_prev_week_pct": -5.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-nm1090-2tb-m2-2280-nvme-pcie-50",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 369.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 369.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 369.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 79,
+   "product_id": 5375,
+   "name": "Lexar NQ780 2TB M.2 2280 NVMe PCIe 4.0 (LNQ780X002TRNNN)",
+   "maker": "Lexar",
+   "model": "NQ780",
+   "category": "ssd",
+   "part_number": "LNQ780X002TRNNN",
+   "upc": "843367137046",
+   "launch_price": null,
+   "week_low": 294.99,
+   "week_high": 309.99,
+   "week_open": 309.99,
+   "week_close": 294.99,
+   "typical_price_end": 294.99,
+   "prev_week_close": 309.99,
+   "change_vs_prev_week_pct": -4.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-nq780-2tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 306.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 305.67,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 294.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 294.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 294.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 294.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 80,
+   "product_id": 7152,
+   "name": "SanDisk GX PRO 4TB M.2 2280 NVMe PCIe 5.0",
+   "maker": "SanDisk",
+   "model": "Optimus GX PRO",
+   "category": "ssd",
+   "part_number": "SDSP82400TAN-000E0",
+   "upc": "619659230975",
+   "launch_price": null,
+   "week_low": 864.99,
+   "week_high": 949.99,
+   "week_open": 949.97,
+   "week_close": 864.99,
+   "typical_price_end": 864.99,
+   "prev_week_close": 949.97,
+   "change_vs_prev_week_pct": -8.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-gx-pro-4tb-m2-2280-nvme-pcie-50",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 949.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 949.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 949.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 864.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 864.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 864.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 864.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 81,
+   "product_id": 7415,
+   "name": "SanDisk Extreme PRO 4TB Portable SSD Black (SDSSDE83-4T00-G25)",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSSDE83-4T00-G25",
+   "upc": "619659223090",
+   "launch_price": null,
+   "week_low": 979.99,
+   "week_high": 979.99,
+   "week_open": 979.99,
+   "week_close": 979.99,
+   "typical_price_end": 979.99,
+   "prev_week_close": 979.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-extreme-pro-4tb-portable-ssd-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 979.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-17",
+     "low": 979.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-18",
+     "low": 979.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-19",
+     "low": 979.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-20",
+     "low": 979.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-21",
+     "low": 979.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-22",
+     "low": 979.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 82,
+   "product_id": 23810,
+   "name": "Verbatim 1TB Portable SSD (32190)",
+   "maker": "Verbatim",
+   "model": null,
+   "category": "ssd",
+   "part_number": "32190",
+   "upc": "023942321903",
+   "launch_price": null,
+   "week_low": 134.99,
+   "week_high": 134.99,
+   "week_open": 134.99,
+   "week_close": 134.99,
+   "typical_price_end": 149.99,
+   "prev_week_close": 134.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/verbatim-1tb-portable-ssd-32190",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 134.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 134.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 134.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 134.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 134.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 134.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 134.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 83,
+   "product_id": 1958,
+   "name": "SanDisk Extreme 4TB Portable SSD Blue",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE61-4T00-G25B",
+   "upc": "619659204754",
+   "launch_price": null,
+   "week_low": 399.99,
+   "week_high": 399.99,
+   "week_open": 399.99,
+   "week_close": 399.99,
+   "typical_price_end": 599.99,
+   "prev_week_close": 399.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-extreme-4tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-17",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-18",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-19",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-20",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-21",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-22",
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 84,
+   "product_id": 6993,
+   "name": "SanDisk 500GB 2.5\" SATA (SDSS51500GAB-000G0)",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSS51500GAB-000G0",
+   "upc": "619659231781",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 109.99,
+   "week_open": 109.99,
+   "week_close": 99.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": -9.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-500gb-25-sata-sdss51500gab-000g0",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 109.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 109.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 108.44,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 99.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 99.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 99.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 99.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 85,
+   "product_id": 2827,
+   "name": "TEAMGROUP QX 4TB 2.5\" SATA",
+   "maker": "TEAMGROUP",
+   "model": "QX",
+   "category": "ssd",
+   "part_number": "T253X7004T0C101",
+   "upc": "765441065772",
+   "launch_price": null,
+   "week_low": 342.99,
+   "week_high": 342.99,
+   "week_open": 342.99,
+   "week_close": 342.99,
+   "typical_price_end": 342.99,
+   "prev_week_close": 352.99,
+   "change_vs_prev_week_pct": -2.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/teamgroup-qx-4tb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 342.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 342.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 342.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 342.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 342.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 342.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 342.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 86,
+   "product_id": 10304,
+   "name": "PNY CS900 500GB 2.5\" SATA",
+   "maker": "PNY",
+   "model": "CS900",
+   "category": "ssd",
+   "part_number": "SSD7CS900-500-RB",
+   "upc": "751492629957",
+   "launch_price": null,
+   "week_low": 67.99,
+   "week_high": 79.99,
+   "week_open": 79.99,
+   "week_close": 67.99,
+   "typical_price_end": 77.0,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": -15.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ssd.live/ssds/pny-cs900-500gb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 79.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-17",
+     "low": 79.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-18",
+     "low": 79.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-19",
+     "low": 67.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-20",
+     "low": 67.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-21",
+     "low": 67.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-22",
+     "low": 67.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 87,
+   "product_id": 1765,
+   "name": "Apricorn Aegis Fortress L3 16TB Portable SSD",
+   "maker": "Apricorn",
+   "model": "Aegis Fortress L3",
+   "category": "ssd",
+   "part_number": "AFL3-S16TB",
+   "upc": "708326914826",
+   "launch_price": null,
+   "week_low": 9190.03,
+   "week_high": 11207.85,
+   "week_open": 9190.03,
+   "week_close": 11207.85,
+   "typical_price_end": 12643.425,
+   "prev_week_close": 10148.06,
+   "change_vs_prev_week_pct": 10.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/apricorn-aegis-fortress-l3-16tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 9190.03,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 11207.85,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 10159.86,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 9205.76,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 11207.85,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 11207.85,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 11207.85,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 88,
+   "product_id": 4239,
+   "name": "Lexar SL500 2TB Portable SSD (LSL500M002T-RNBNG)",
+   "maker": "Lexar",
+   "model": "SL500",
+   "category": "ssd",
+   "part_number": "LSL500M002T-RNBNG",
+   "upc": "843367134632",
+   "launch_price": null,
+   "week_low": 469.99,
+   "week_high": 549.99,
+   "week_open": 549.99,
+   "week_close": 469.99,
+   "typical_price_end": 469.99,
+   "prev_week_close": 549.99,
+   "change_vs_prev_week_pct": -14.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-sl500-2tb-portable-ssd-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 549.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 549.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 549.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 469.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 469.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 469.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 469.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 89,
+   "product_id": 4332,
+   "name": "SanDisk Pro-Blade 1TB Portable SSD",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDPM1NS-001T-GBAND",
+   "upc": "619659197698",
+   "launch_price": null,
+   "week_low": 143.99,
+   "week_high": 169.99,
+   "week_open": 169.99,
+   "week_close": 143.99,
+   "typical_price_end": 143.99,
+   "prev_week_close": 169.99,
+   "change_vs_prev_week_pct": -15.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-pro-blade-1tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 90,
+   "product_id": 4612,
+   "name": "SanDisk 2TB Portable SSD (SDSSDE30-2T00-G26)",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSSDE30-2T00-G26",
+   "upc": "619659204853",
+   "launch_price": null,
+   "week_low": 259.99,
+   "week_high": 259.99,
+   "week_open": 259.99,
+   "week_close": 259.99,
+   "typical_price_end": 259.99,
+   "prev_week_close": 259.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/sandisk-portable-ssd-2tb-portable-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 259.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 259.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 259.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 259.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 259.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 259.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 259.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 91,
+   "product_id": 5368,
+   "name": "Lexar NQ780 4TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Lexar",
+   "model": "NQ780",
+   "category": "ssd",
+   "part_number": "LNQ780X004TRNNN",
+   "upc": "843367137053",
+   "launch_price": null,
+   "week_low": 544.99,
+   "week_high": 559.99,
+   "week_open": 559.99,
+   "week_close": 544.99,
+   "typical_price_end": 609.975,
+   "prev_week_close": 559.99,
+   "change_vs_prev_week_pct": -2.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 12,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/lexar-nq780-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 559.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-11-17",
+     "low": 559.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-11-18",
+     "low": 559.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-11-19",
+     "low": 544.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-11-20",
+     "low": 544.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-11-21",
+     "low": 544.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-11-22",
+     "low": 544.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 12
+    }
+   ]
+  },
+  {
+   "rank": 92,
+   "product_id": 7325,
+   "name": "Samsung 990 PRO w/ Heatsink 1TB M.2 2280 NVMe (MZ-V9P1T0CW)",
+   "maker": "Samsung",
+   "model": "990 PRO",
+   "category": "ssd",
+   "part_number": "MZ-V9P1T0CW",
+   "upc": "887276656984",
+   "launch_price": null,
+   "week_low": 303.97,
+   "week_high": 330.45,
+   "week_open": 303.97,
+   "week_close": 330.45,
+   "typical_price_end": 330.45,
+   "prev_week_close": 303.97,
+   "change_vs_prev_week_pct": 8.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ssd.live/ssds/samsung-990-pro-w-heatsink-1tb-m2-2280-nvme",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 303.97,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 303.97,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 303.97,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 319.07,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 330.45,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 330.45,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 330.45,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 93,
+   "product_id": 9397,
+   "name": "Samsung 870 QVO 8TB 2.5\" SATA (MZ-77Q8T0B/AM)",
+   "maker": "Samsung",
+   "model": "870 QVO",
+   "category": "ssd",
+   "part_number": "MZ-77Q8T0B/AM",
+   "upc": "887276417868",
+   "launch_price": null,
+   "week_low": 1449.99,
+   "week_high": 1479.99,
+   "week_open": 1479.99,
+   "week_close": 1449.99,
+   "typical_price_end": 1474.99,
+   "prev_week_close": 1479.99,
+   "change_vs_prev_week_pct": -2.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/samsung-870-qvo-8tb-25-sata-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1479.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1479.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1479.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1479.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1449.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1449.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1449.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 94,
+   "product_id": 10369,
+   "name": "Western Digital WD Blue SA510 1TB 2.5\" SATA",
+   "maker": "Western Digital",
+   "model": "WD Blue SA510",
+   "category": "ssd",
+   "part_number": "WDS100T3B0A-00AXR0",
+   "upc": "619659193119",
+   "launch_price": null,
+   "week_low": 179.99,
+   "week_high": 179.99,
+   "week_open": 179.99,
+   "week_close": 179.99,
+   "typical_price_end": 189.99,
+   "prev_week_close": 179.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-western-digital-wd-blue-1tb-25-sata",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-11-17",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-11-18",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-19",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-20",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-21",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-22",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 95,
+   "product_id": 2460,
+   "name": "Seagate FireCuda X1070 1TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Seagate",
+   "model": "FireCuda X1070",
+   "category": "ssd",
+   "part_number": "ZP1000GS3A001",
+   "upc": "763649187470",
+   "launch_price": null,
+   "week_low": 199.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 199.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 24,
+   "lowest_store_end": "Newegg",
+   "url": "https://ssd.live/ssds/seagate-firecuda-x1070-1tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-17",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-18",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-11-19",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-20",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-21",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-11-22",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    }
+   ]
+  },
+  {
+   "rank": 96,
+   "product_id": 2498,
+   "name": "Western Digital WD_BLACK SN7100 4TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Western Digital",
+   "model": "WD_BLACK SN7100",
+   "category": "ssd",
+   "part_number": "WDS400T4X0E-00CJA0",
+   "upc": "718037902982",
+   "launch_price": null,
+   "week_low": 599.99,
+   "week_high": 599.99,
+   "week_open": 599.99,
+   "week_close": 599.99,
+   "typical_price_end": 629.0,
+   "prev_week_close": 599.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ssd.live/ssds/sandisk-wd_black-sn7100-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 97,
+   "product_id": 4123,
+   "name": "SanDisk 500GB Portable SSD (SDSSDE31-500G-G25)",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSSDE31-500G-G25",
+   "upc": "619659234171",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-500gb-portable-ssd-sdssde31-500g-g25",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-17",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-11-18",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-19",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-20",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-21",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-11-22",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    }
+   ]
+  },
+  {
+   "rank": 98,
+   "product_id": 4184,
+   "name": "SanDisk EXTREME PORT 2TB Portable SSD",
+   "maker": "SanDisk",
+   "model": "Extreme",
+   "category": "ssd",
+   "part_number": "SDSSDE83-2T00-G25",
+   "upc": "619659223076",
+   "launch_price": null,
+   "week_low": 499.99,
+   "week_high": 499.99,
+   "week_open": 499.99,
+   "week_close": 499.99,
+   "typical_price_end": 499.99,
+   "prev_week_close": 499.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ssd.live/ssds/sandisk-extreme-port-2tb-ssd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-17",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-18",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-19",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-20",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-21",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-22",
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 99,
+   "product_id": 4408,
+   "name": "Western Digital WD_BLACK SN7100 2TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "Western Digital",
+   "model": "WD_BLACK SN7100",
+   "category": "ssd",
+   "part_number": "WDS200T4X0E-00CJA0",
+   "upc": "718037893211",
+   "launch_price": null,
+   "week_low": 329.99,
+   "week_high": 339.99,
+   "week_open": 338.97,
+   "week_close": 329.99,
+   "typical_price_end": 339.99,
+   "prev_week_close": 338.97,
+   "change_vs_prev_week_pct": -2.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Amazon",
+   "url": "https://ssd.live/ssds/western-digital-black-sn7100-2tb-m2-2280-nvme-pcie-40-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 338.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 338.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 339.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 329.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 329.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 329.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 329.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 100,
+   "product_id": 7021,
+   "name": "SanDisk GX PRO 850X 4TB M.2 2280 NVMe PCIe 4.0",
+   "maker": "SanDisk",
+   "model": null,
+   "category": "ssd",
+   "part_number": "SDSP81400TAN-000E0",
+   "upc": "619659231958",
+   "launch_price": null,
+   "week_low": 799.99,
+   "week_high": 849.99,
+   "week_open": 849.99,
+   "week_close": 799.99,
+   "typical_price_end": 799.99,
+   "prev_week_close": 849.99,
+   "change_vs_prev_week_pct": -5.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "SanDisk Store",
+   "url": "https://ssd.live/ssds/sandisk-gx-pro-850x-4tb-m2-2280-nvme-pcie-40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 849.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 849.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 849.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 799.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 799.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 799.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 799.99,
+     "low_store": "SanDisk Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  }
+ ],
+ "sizes": [
+  {
+   "name": "PCIe 5.0",
+   "launch_price": null,
+   "products_tracked": 228,
+   "products_in_stock_end": 127,
+   "week_low": 179.99,
+   "week_high": 179.99,
+   "week_open": 179.99,
+   "week_close": 179.99,
+   "typical_price_end": 279.99,
+   "prev_week_close": 179.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 11,
+   "shops_in_stock_end": 36,
+   "lowest_store_end": "Central Computers (in store)"
+  },
+  {
+   "name": "1TB Portable",
+   "launch_price": null,
+   "products_tracked": 180,
+   "products_in_stock_end": 91,
+   "week_low": 69.99,
+   "week_high": 79.99,
+   "week_open": 79.99,
+   "week_close": 69.99,
+   "typical_price_end": 129.99,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": -12.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 9,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "1TB NVMe",
+   "launch_price": null,
+   "products_tracked": 229,
+   "products_in_stock_end": 87,
+   "week_low": 124.99,
+   "week_high": 129.0,
+   "week_open": 129.0,
+   "week_close": 124.99,
+   "typical_price_end": 174.74,
+   "prev_week_close": 129.0,
+   "change_vs_prev_week_pct": -3.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 10,
+   "shops_in_stock_end": 36,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "2TB Portable",
+   "launch_price": null,
+   "products_tracked": 150,
+   "products_in_stock_end": 72,
+   "week_low": 233.99,
+   "week_high": 233.99,
+   "week_open": 233.99,
+   "week_close": 233.99,
+   "typical_price_end": 269.99,
+   "prev_week_close": 233.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 10,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "4TB NVMe",
+   "launch_price": null,
+   "products_tracked": 114,
+   "products_in_stock_end": 58,
+   "week_low": 399.99,
+   "week_high": 424.99,
+   "week_open": 424.99,
+   "week_close": 399.99,
+   "typical_price_end": 599.99,
+   "prev_week_close": 479.99,
+   "change_vs_prev_week_pct": -16.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 9,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "2TB SATA",
+   "launch_price": null,
+   "products_tracked": 35,
+   "products_in_stock_end": 14,
+   "week_low": 219.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 219.99,
+   "typical_price_end": 294.99,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": -4.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 11,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "B&H Photo"
+  },
+  {
+   "name": "8TB NVMe",
+   "launch_price": null,
+   "products_tracked": 26,
+   "products_in_stock_end": 14,
+   "week_low": 1499.99,
+   "week_high": 1499.99,
+   "week_open": 1499.99,
+   "week_close": 1499.99,
+   "typical_price_end": 1599.99,
+   "prev_week_close": 1499.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
+  }
+ ]
+}

@@ -1,0 +1,7603 @@
+{
+ "dataset": "Pricify weekly PC hardware prices",
+ "site": "ecc.live",
+ "week": "2026-W47",
+ "from": "2026-11-16",
+ "to": "2026-11-22",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "license": "CC BY 4.0",
+ "attribution": "Pricify (pricify.ai)",
+ "generated": "2026-11-23T06:32:50Z",
+ "products": [
+  {
+   "rank": 1,
+   "product_id": 2554,
+   "name": "Kingston Fury Renegade Pro 128GB (4x32GB) DDR5-5600 CL28 ECC RDIMM",
+   "maker": "Kingston",
+   "model": "FURY Renegade Pro",
+   "category": "ram",
+   "part_number": "KF556R28RBE2K4-128",
+   "upc": "740617342161",
+   "launch_price": null,
+   "week_low": 4599.99,
+   "week_high": 4599.99,
+   "week_open": 4599.99,
+   "week_close": 4599.99,
+   "typical_price_end": 4799.99,
+   "prev_week_close": 4599.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/kingston-fury-renegade-pro-128gb-4x32gb-ddr5-5600-cl28-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "product_id": 9384,
+   "name": "Samsung 96GB DDR5-6400 ECC RDIMM (M321RYGA0PB2-CCP)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321RYGA0PB2-CCP",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 3360.0,
+   "week_high": 4099.99,
+   "week_open": 3465.0,
+   "week_close": 3481.0,
+   "typical_price_end": 4099.99,
+   "prev_week_close": 3465.0,
+   "change_vs_prev_week_pct": 0.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-96gb-ddr5-6400-rdimm-m321ryga0pb2-ccp",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3465.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3465.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3360.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4099.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3481.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3481.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3481.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "product_id": 24398,
+   "name": "Synology 16GB DDR4 ECC SO-DIMM (D4ES03-16G)",
+   "maker": "Synology",
+   "model": null,
+   "category": "ram",
+   "part_number": "D4ES03-16G",
+   "upc": "846504006465",
+   "launch_price": null,
+   "week_low": 989.99,
+   "week_high": 1072.0,
+   "week_open": 1072.0,
+   "week_close": 1072.0,
+   "typical_price_end": 1079.99,
+   "prev_week_close": 1072.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/synology-16gb-ddr4-so-dimm-d4es03-16g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1072.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 989.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1072.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1072.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1072.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1072.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1072.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "product_id": 21525,
+   "name": "Synology 16GB DDR4 ECC RDIMM (D4ER02-16G)",
+   "maker": "Synology",
+   "model": null,
+   "category": "ram",
+   "part_number": "D4ER02-16G",
+   "upc": "846504006502",
+   "launch_price": null,
+   "week_low": 1498.0,
+   "week_high": 1509.99,
+   "week_open": 1509.99,
+   "week_close": 1509.99,
+   "typical_price_end": 1586.0,
+   "prev_week_close": 1509.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/synology-16gb-ddr4-rdimm-d4er02-16g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1509.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "product_id": 2567,
+   "name": "Kingston FURY Renegade Pro 32GB DDR5-6400 CL32 ECC RDIMM",
+   "maker": "Kingston",
+   "model": "FURY Renegade Pro",
+   "category": "ram",
+   "part_number": "KF564R32RB-32",
+   "upc": "740617339574",
+   "launch_price": null,
+   "week_low": 599.99,
+   "week_high": 599.99,
+   "week_open": 599.99,
+   "week_close": 599.99,
+   "typical_price_end": 599.99,
+   "prev_week_close": 599.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/kingston-fury-renegade-pro-32gb-ddr5-6400-cl32-ecc-rdimm-2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 599.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 599.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 599.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 599.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 599.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 599.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 599.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "product_id": 8939,
+   "name": "Micron 32GB DDR5-6400 CL52 ECC RDIMM (MTC20F2085S1RC64BR)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC20F2085S1RC64BR",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1699.99,
+   "week_high": 1749.99,
+   "week_open": 1699.99,
+   "week_close": 1749.99,
+   "typical_price_end": 1749.99,
+   "prev_week_close": 1799.99,
+   "change_vs_prev_week_pct": -2.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/micron-32gb-ddr5-6400-cl52-ecc-rdimm-mtc20f2085s1rc64br",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1749.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1749.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "product_id": 5066,
+   "name": "Kingston 32GB DDR4-3200 CL22 ECC (KTL-TS432E/32G)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KTL-TS432E/32G",
+   "upc": "740617325485",
+   "launch_price": null,
+   "week_low": 215.99,
+   "week_high": 215.99,
+   "week_open": 215.99,
+   "week_close": 215.99,
+   "typical_price_end": 215.99,
+   "prev_week_close": 215.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 2,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/kingston-32gb-ddr4-3200-cl22-ktl-ts432e32g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 215.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-17",
+     "low": 215.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-18",
+     "low": 215.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-19",
+     "low": 215.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-20",
+     "low": 215.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-21",
+     "low": 215.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-22",
+     "low": 215.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "product_id": 4073,
+   "name": "Kingston 96GB DDR5-5600 CL46 ECC RDIMM (KSM56R46BD4PMI-96MBI)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM56R46BD4PMI-96MBI",
+   "upc": "740617340266",
+   "launch_price": null,
+   "week_low": 3299.99,
+   "week_high": 3299.99,
+   "week_open": 3299.99,
+   "week_close": 3299.99,
+   "typical_price_end": 3628.495,
+   "prev_week_close": 3299.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/kingston-96gb-ddr5-5600-cl46-ecc-rdimm-ksm56r46bd4pmi-96mbi",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 3299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "product_id": 24375,
+   "name": "Synology 16GB DDR4 ECC SO-DIMM (D4ES01-16G)",
+   "maker": "Synology",
+   "model": null,
+   "category": "ram",
+   "part_number": "D4ES01-16G",
+   "upc": "846504004409",
+   "launch_price": null,
+   "week_low": 1054.99,
+   "week_high": 1054.99,
+   "week_open": 1054.99,
+   "week_close": 1054.99,
+   "typical_price_end": 1057.0,
+   "prev_week_close": 1054.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/synology-16gb-ddr4-so-dimm-d4es01-16g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1054.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1054.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1054.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1054.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1054.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1054.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1054.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "product_id": 2368,
+   "name": "TEAMGROUP T-Create Master 64GB (4x16GB) DDR5-6000 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD564G6000HC32AQC01",
+   "upc": "4711430800806",
+   "launch_price": null,
+   "week_low": 2803.49,
+   "week_high": 2803.49,
+   "week_open": 2803.49,
+   "week_close": 2803.49,
+   "typical_price_end": 2803.49,
+   "prev_week_close": 2803.49,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-64gb-4x16gb-ddr5-6000-cl32-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2803.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2803.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2803.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2803.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2803.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2803.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2803.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "product_id": 2381,
+   "name": "TEAMGROUP T-Create Master 96GB (4x24GB) DDR5-6000 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD596G6000HC32AQC01",
+   "upc": "4711430803890",
+   "launch_price": null,
+   "week_low": 3479.99,
+   "week_high": 3653.99,
+   "week_open": 3479.99,
+   "week_close": 3653.99,
+   "typical_price_end": 3653.99,
+   "prev_week_close": 3653.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-96gb-4x24gb-ddr5-6000-cl32-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3479.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3479.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3479.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 3653.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3653.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3653.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3653.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "product_id": 9389,
+   "name": "Samsung 128GB DDR5-5600 RDIMM (M321RAJA0MB0-CWM)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321RAJA0MB0-CWM",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 4389.0,
+   "week_high": 4510.0,
+   "week_open": 4510.0,
+   "week_close": 4389.0,
+   "typical_price_end": 4899.99,
+   "prev_week_close": 4510.0,
+   "change_vs_prev_week_pct": -2.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/samsung-128gb-ddr5-5600-rdimm-m321raja0mb0-cwm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4510.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4510.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4510.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4389.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4389.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4389.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4389.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "product_id": 5774,
+   "name": "Samsung 256GB DDR5-6400 ECC RDIMM (M321RBJA0M22-CLP)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321RBJA0M22-CLP",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 9293.0,
+   "week_high": 9499.99,
+   "week_open": 9293.0,
+   "week_close": 9293.0,
+   "typical_price_end": 9396.495,
+   "prev_week_close": 9293.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/samsung-256gb-ddr5-6400-rdimm-m321rbja0m22-clp",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 9293.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 9293.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 9293.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 9293.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 9499.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 9499.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 9293.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "product_id": 12279,
+   "name": "TEAMGROUP T-Create Master 192GB (8x24GB) DDR5-6000 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": null,
+   "category": "ram",
+   "part_number": "CTCMD5192G6000HC32AOC01",
+   "upc": "4711430803876",
+   "launch_price": null,
+   "week_low": 6961.49,
+   "week_high": 6961.49,
+   "week_open": 6961.49,
+   "week_close": 6961.49,
+   "typical_price_end": 6961.49,
+   "prev_week_close": 6961.49,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/teamgroup-temagroup-t-create-master-192gb-8x24gb-ddr5-6000-cl32-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 6961.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 6961.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 6961.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 6961.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 6961.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 6961.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 6961.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "product_id": 2387,
+   "name": "TEAMGROUP T-Create Master 96GB (4x24GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": null,
+   "category": "ram",
+   "part_number": "CTCMD596G6400HC32AQC01",
+   "upc": "4711430803883",
+   "launch_price": null,
+   "week_low": 3632.99,
+   "week_high": 3632.99,
+   "week_open": 3632.99,
+   "week_close": 3632.99,
+   "typical_price_end": 3632.99,
+   "prev_week_close": 3632.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-96gb-4x24gb-ddr5-6400-cl32-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3632.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3632.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3632.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 3632.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3632.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3632.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3632.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "product_id": 2642,
+   "name": "Kingston 32GB DDR5-5600 CL46 (KSM56E46BD8KM-32HA)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM56E46BD8KM-32HA",
+   "upc": "740617336023",
+   "launch_price": null,
+   "week_low": 1516.99,
+   "week_high": 1599.0,
+   "week_open": 1599.0,
+   "week_close": 1516.99,
+   "typical_price_end": 1557.995,
+   "prev_week_close": 1599.0,
+   "change_vs_prev_week_pct": -5.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "CDW",
+   "url": "https://ecc.live/memory/kingston-32gb-ddr5-5600-cl46-ksm56e46bd8km-32ha",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1599.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1599.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1516.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1516.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1599.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1599.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1516.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "product_id": 2762,
+   "name": "TEAMGROUP T-Create Master 192GB (4x48GB) DDR5-6000 CL30 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5192G6000HC30FQC01",
+   "upc": "4711430801971",
+   "launch_price": null,
+   "week_low": 7541.99,
+   "week_high": 7541.99,
+   "week_open": 7541.99,
+   "week_close": 7541.99,
+   "typical_price_end": 7541.99,
+   "prev_week_close": 7541.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-192gb-4x48gb-ddr5-6000-cl30-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 7541.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 7541.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 7541.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 7541.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 7541.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 7541.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 7541.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "product_id": 8934,
+   "name": "Micron 96GB DDR5-6400 CL52 ECC RDIMM (MTC40F204WS1RC64BC1R)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC40F204WS1RC64BC1R",
+   "upc": "649528941756",
+   "launch_price": null,
+   "week_low": 3780.0,
+   "week_high": 3780.0,
+   "week_open": 3780.0,
+   "week_close": 3780.0,
+   "typical_price_end": 4789.995,
+   "prev_week_close": 3780.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/micron-96gb-ddr5-6400-cl52-ecc-rdimm-mtc40f204ws1rc64bc1r",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3780.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3780.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3780.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 3780.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3780.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3780.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3780.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "product_id": 28875,
+   "name": "Kingston 64GB DDR5-6400 ECC RDIMM (KSM64R52BD4-64MH)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM64R52BD4-64MH",
+   "upc": "740617360363",
+   "launch_price": null,
+   "week_low": 2829.99,
+   "week_high": 2829.99,
+   "week_open": 2829.99,
+   "week_close": 2829.99,
+   "typical_price_end": 2829.99,
+   "prev_week_close": 3066.99,
+   "change_vs_prev_week_pct": -7.7,
+   "days_in_stock": 6,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/kingston-64gb-ddr5-6400-ecc-rdimm-ksm64r52bd4-64mh",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2829.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2829.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2829.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2829.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2829.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2829.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "product_id": 2848,
+   "name": "Kingston 64GB DDR5-5600 CL46 ECC RDIMM (KSM56R46BD4-64MD)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM56R46BD4-64MD",
+   "upc": "740617342284",
+   "launch_price": null,
+   "week_low": 2349.99,
+   "week_high": 2349.99,
+   "week_open": 2349.99,
+   "week_close": 2349.99,
+   "typical_price_end": 2349.99,
+   "prev_week_close": 2349.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/kingston-64gb-ddr5-5600-cl46-ecc-rdimm-ksm56r46bd4-64md",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "product_id": 2750,
+   "name": "TEAMGROUP T-Create Master 384GB (8x48GB) DDR5-6000 CL30 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5384G6000HC30FOC01",
+   "upc": "4711430806600",
+   "launch_price": null,
+   "week_low": 13943.99,
+   "week_high": 13943.99,
+   "week_open": 13943.99,
+   "week_close": 13943.99,
+   "typical_price_end": 13943.99,
+   "prev_week_close": 13943.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-384gb-8x48gb-ddr5-6000-cl30-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 13943.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 13943.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 13943.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 13943.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 13943.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 13943.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 13943.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "product_id": 5765,
+   "name": "Samsung 128GB DDR5-7200 ECC RDIMM (M321RAJA0MB2-CJR)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321RAJA0MB2-CJR",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 4395.0,
+   "week_high": 4489.0,
+   "week_open": 4489.0,
+   "week_close": 4395.0,
+   "typical_price_end": 4547.495,
+   "prev_week_close": 4489.0,
+   "change_vs_prev_week_pct": -2.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/samsung-128gb-ddr5-7200-rdimm-m321raja0mb2-cjr",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4489.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4489.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4489.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4395.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4395.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4395.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4395.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "product_id": 9379,
+   "name": "Micron 64GB DDR5-6400 ECC RDIMM (MTC40F2046S1RC64BH1R)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC40F2046S1RC64BH1R",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 3399.99,
+   "week_high": 3399.99,
+   "week_open": 3399.99,
+   "week_close": 3399.99,
+   "typical_price_end": 3584.495,
+   "prev_week_close": 3399.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/micron-64gb-ddr5-6400-mtc40f2046s1rc64bh1r",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3399.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3399.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3399.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 3399.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3399.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3399.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3399.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "product_id": 12276,
+   "name": "TEAMGROUP T-Create Master 192GB (8x24GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5192G6400HC32AOC01",
+   "upc": "4711430803982",
+   "launch_price": null,
+   "week_low": 7045.49,
+   "week_high": 7045.49,
+   "week_open": 7045.49,
+   "week_close": 7045.49,
+   "typical_price_end": 7045.49,
+   "prev_week_close": 7045.49,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-192gb-8x24gb-ddr5-6400-cl32-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 7045.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 7045.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 7045.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 7045.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 7045.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 7045.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 7045.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "product_id": 12906,
+   "name": "Samsung 16GB DDR4-3200 ECC RDIMM (M393A2K43DB3-CWE)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M393A2K43DB3-CWE",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 128.0,
+   "week_high": 128.0,
+   "week_open": 128.0,
+   "week_close": 128.0,
+   "typical_price_end": 241.5,
+   "prev_week_close": 128.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-ddr4-3200-rdimm-m393a2k43db3-cwe",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 128.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 128.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 128.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 128.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 128.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 128.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 128.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "product_id": 21683,
+   "name": "TEAMGROUP T-Create Master 384GB (8x48GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5384G6400HC32EOC01",
+   "upc": "4711430806617",
+   "launch_price": null,
+   "week_low": 14040.99,
+   "week_high": 14040.99,
+   "week_open": 14040.99,
+   "week_close": 14040.99,
+   "typical_price_end": 14040.99,
+   "prev_week_close": 14040.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-384gb-8x48gb-ddr5-6400-cl32-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 14040.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 14040.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 14040.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 14040.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 14040.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 14040.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 14040.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "product_id": 21696,
+   "name": "TEAMGROUP T-Create Master 192GB (4x48GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5192G6400HC32EQC01",
+   "upc": "4711430801988",
+   "launch_price": null,
+   "week_low": 7013.99,
+   "week_high": 7013.99,
+   "week_open": 7013.99,
+   "week_close": 7013.99,
+   "typical_price_end": 7013.99,
+   "prev_week_close": 7013.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-192gb-4x48gb-ddr5-6400-cl32-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 7013.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 7013.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 7013.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 7013.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 7013.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 7013.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 7013.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "product_id": 24141,
+   "name": "Axiom Ax 64GB DDR4-2400 ECC LRDIMM",
+   "maker": "Axiom",
+   "model": "Ax",
+   "category": "ram",
+   "part_number": "T9V42AA-AX",
+   "upc": "841280131981",
+   "launch_price": null,
+   "week_low": 449.58,
+   "week_high": 450.82,
+   "week_open": 449.58,
+   "week_close": 450.82,
+   "typical_price_end": 450.82,
+   "prev_week_close": 456.2,
+   "change_vs_prev_week_pct": -1.2,
+   "days_in_stock": 6,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ecc.live/memory/axiom-ax-64gb-ddr4-2400-lrdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 449.58,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 449.58,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 449.58,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 450.82,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 450.82,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 450.82,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "product_id": 34566,
+   "name": "SK hynix 64GB DDR5-5600 ECC RDIMM (HMCG94AGBRA)",
+   "maker": "SK hynix",
+   "model": null,
+   "category": "ram",
+   "part_number": "HMCG94AGBRA",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2865.0,
+   "week_high": 4440.0,
+   "week_open": 4440.0,
+   "week_close": 4440.0,
+   "typical_price_end": 4440.0,
+   "prev_week_close": 4440.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/sk-hynix-64gb-ddr5-5600-ecc-rdimm-hmcg94agbra",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4440.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4440.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4440.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2865.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4440.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4440.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4440.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "product_id": 3896,
+   "name": "Kingston FURY Renegade Pro 128GB (4x32GB) DDR5-6400 CL32 Black EXPO ECC RDIMM",
+   "maker": "Kingston",
+   "model": "FURY Renegade Pro",
+   "category": "ram",
+   "part_number": "KF564R32RBE2K4-128",
+   "upc": "740617342130",
+   "launch_price": null,
+   "week_low": 4999.99,
+   "week_high": 4999.99,
+   "week_open": 4999.99,
+   "week_close": 4999.99,
+   "typical_price_end": 4999.99,
+   "prev_week_close": 4999.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/kingston-fury-renegade-pro-128gb-4x32gb-ddr5-6400-cl32-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "product_id": 21468,
+   "name": "TEAMGROUP T-Create Master 128GB (4x32GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5128G6400HC32EQC01",
+   "upc": "4711430801735",
+   "launch_price": null,
+   "week_low": 5533.49,
+   "week_high": 5533.49,
+   "week_open": 5533.49,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": 5533.49,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 3,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null,
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-128gb-4x32gb-ddr5-6400-cl32-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 5533.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 5533.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 5533.49,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "product_id": 2425,
+   "name": "TEAMGROUP T-Create Master 128GB (4x32GB) DDR5-6000 CL30 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5128G6000HC30FQC01",
+   "upc": "4711430801698",
+   "launch_price": null,
+   "week_low": 4699.99,
+   "week_high": 4699.99,
+   "week_open": 4699.99,
+   "week_close": 4699.99,
+   "typical_price_end": 5079.99,
+   "prev_week_close": 4699.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-128gb-4x32gb-ddr5-6000-cl30-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "product_id": 2670,
+   "name": "TEAMGROUP T-Create Master 256GB (8x32GB) DDR5-6000 CL30 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5256G6000HC30FOC01",
+   "upc": "4711430806372",
+   "launch_price": null,
+   "week_low": 9606.0,
+   "week_high": 10594.49,
+   "week_open": 9606.0,
+   "week_close": 10594.49,
+   "typical_price_end": 10594.49,
+   "prev_week_close": 9606.0,
+   "change_vs_prev_week_pct": 10.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-256gb-8x32gb-ddr5-6000-cl30-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 9606.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 9606.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 10594.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 10594.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 10594.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 10594.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 10594.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "product_id": 3734,
+   "name": "Micron 128GB DDR5-5600 CL46 ECC RDIMM (MTC40F2047S1RC56BB2R)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC40F2047S1RC56BB2R",
+   "upc": "649528943699",
+   "launch_price": null,
+   "week_low": 4799.99,
+   "week_high": 4799.99,
+   "week_open": 4799.99,
+   "week_close": 4799.99,
+   "typical_price_end": 5802.995,
+   "prev_week_close": 4799.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/micron-128gb-ddr5-5600-cl46-rdimm-mtc40f2047s1rc56bb2r",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4799.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "product_id": 2648,
+   "name": "Kingston 32GB DDR4-2666 CL19 ECC RDIMM (KTH-PL426/32G)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KTH-PL426/32G",
+   "upc": "740617273625",
+   "launch_price": null,
+   "week_low": 419.99,
+   "week_high": 549.99,
+   "week_open": 549.99,
+   "week_close": 419.99,
+   "typical_price_end": 419.99,
+   "prev_week_close": 549.99,
+   "change_vs_prev_week_pct": -23.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/kingston-32gb-ddr4-2666-cl19-ecc-rdimm-kth-pl42632g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 549.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 549.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 419.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "product_id": 5052,
+   "name": "TEAMGROUP T-Create Master Overclocking 64GB (4x16GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master Overclocking",
+   "category": "ram",
+   "part_number": "CTCMD564G6400HC32AQC01",
+   "upc": "4711430800783",
+   "launch_price": null,
+   "week_low": 2599.99,
+   "week_high": 2599.99,
+   "week_open": 2599.99,
+   "week_close": 2599.99,
+   "typical_price_end": 2599.99,
+   "prev_week_close": 2599.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-overclocking-64gb-4x16gb-ddr5-6400-cl32-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2599.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "product_id": 5912,
+   "name": "Samsung 64GB DDR5-5600 ECC RDIMM (M321R8GA0PB0-CWM)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321R8GA0PB0-CWM",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2981.0,
+   "week_high": 3281.0,
+   "week_open": 3281.0,
+   "week_close": 2981.0,
+   "typical_price_end": 2981.0,
+   "prev_week_close": 3281.0,
+   "change_vs_prev_week_pct": -9.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-64gb-ddr5-5600-rdimm-m321r8ga0pb0-cwm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3281.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3281.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3281.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "product_id": 9337,
+   "name": "SK hynix 32GB DDR5-8000 ECC RDIMM (HMCG84CMBRA)",
+   "maker": "SK hynix",
+   "model": null,
+   "category": "ram",
+   "part_number": "HMCG84CMBRA",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1530.0,
+   "week_high": 1530.0,
+   "week_open": 1530.0,
+   "week_close": 1530.0,
+   "typical_price_end": 1564.995,
+   "prev_week_close": 1530.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/sk-hynix-32gb-ddr5-8000-rdimm-hmcg84cmbra",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1530.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1530.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1530.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1530.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1530.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1530.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1530.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "product_id": 9378,
+   "name": "Micron 64GB DDR5-6400 ECC RDIMM (MTC40F2046S1RC64BD2R)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC40F2046S1RC64BD2R",
+   "upc": "649528942173",
+   "launch_price": null,
+   "week_low": 2995.0,
+   "week_high": 3350.0,
+   "week_open": 3350.0,
+   "week_close": 2995.0,
+   "typical_price_end": 2995.0,
+   "prev_week_close": 3350.0,
+   "change_vs_prev_week_pct": -10.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/micron-64gb-ddr5-6400-rdimm-mtc40f2046s1rc64bd2r",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3350.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3350.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2995.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2995.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2995.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2995.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2995.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "product_id": 9462,
+   "name": "Samsung 64GB DDR5-5600 ECC RDIMM (M321R8GA0EB2-CWM)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321R8GA0EB2-CWM",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2940.0,
+   "week_high": 3098.0,
+   "week_open": 3098.0,
+   "week_close": 2940.0,
+   "typical_price_end": 2940.0,
+   "prev_week_close": 3098.0,
+   "change_vs_prev_week_pct": -5.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/samsung-64gb-ddr5-5600-rdimm-m321r8ga0eb2-cwm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3098.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3098.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2940.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2940.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2940.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2940.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2940.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "product_id": 12581,
+   "name": "Samsung 64GB DDR5-4800 ECC RDIMM (M321R8GA0BB0-CQK)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321R8GA0BB0-CQK",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2781.0,
+   "week_high": 2881.0,
+   "week_open": 2881.0,
+   "week_close": 2781.0,
+   "typical_price_end": 2781.0,
+   "prev_week_close": 2881.0,
+   "change_vs_prev_week_pct": -3.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-64gb-ddr5-4800-ecc-rdimm-m321r8ga0bb0-cqk",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2881.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2881.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "product_id": 13042,
+   "name": "Micron 64GB DDR5-5600 ECC RDIMM (MTC40F2046S1RC56BD2)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC40F2046S1RC56BD2",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2781.0,
+   "week_high": 3124.0,
+   "week_open": 3124.0,
+   "week_close": 2781.0,
+   "typical_price_end": 2781.0,
+   "prev_week_close": 3124.0,
+   "change_vs_prev_week_pct": -11.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/micron-64gb-ddr5-5600-rdimm-mtc40f2046s1rc56bd2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3124.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3124.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "product_id": 27620,
+   "name": "Total Micro Twinram 64GB DDR5-4800 CL40",
+   "maker": "Total Micro",
+   "model": "Twinram",
+   "category": "ram",
+   "part_number": "P43331-B21-TR",
+   "upc": "812382038188",
+   "launch_price": null,
+   "week_low": 4485.99,
+   "week_high": 4485.99,
+   "week_open": 4485.99,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": 4485.99,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 4,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null,
+   "url": "https://ecc.live/memory/total-micro-twinram-64gb-ddr5-4800-cl40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4485.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4485.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4485.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4485.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "product_id": 33503,
+   "name": "SK hynix 64GB DDR5-4800 ECC RDIMM (HMCG94MEBRA)",
+   "maker": "SK hynix",
+   "model": null,
+   "category": "ram",
+   "part_number": "HMCG94MEBRA",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2781.0,
+   "week_high": 2881.0,
+   "week_open": 2881.0,
+   "week_close": 2781.0,
+   "typical_price_end": 2781.0,
+   "prev_week_close": 2881.0,
+   "change_vs_prev_week_pct": -3.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/sk-hynix-64gb-ddr5-4800-ecc-rdimm-hmcg94mebra",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2881.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2881.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2781.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "product_id": 33652,
+   "name": "Samsung 32GB DDR5-5600 ECC RDIMM (M321R4GA3EB0-CWM)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321R4GA3EB0-CWM",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1881.0,
+   "week_high": 2081.0,
+   "week_open": 2081.0,
+   "week_close": 1881.0,
+   "typical_price_end": 1881.0,
+   "prev_week_close": 2081.0,
+   "change_vs_prev_week_pct": -9.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-32gb-ddr5-5600-ecc-rdimm-m321r4ga3eb0-cwm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2081.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2081.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2081.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2081.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1881.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1881.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1881.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "product_id": 33667,
+   "name": "Micron 64GB DDR5-6400 ECC RDIMM (MTC40F2046S1RC64BD2)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC40F2046S1RC64BD2",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2981.0,
+   "week_high": 3324.0,
+   "week_open": 3324.0,
+   "week_close": 2981.0,
+   "typical_price_end": 2981.0,
+   "prev_week_close": 3324.0,
+   "change_vs_prev_week_pct": -10.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/micron-64gb-ddr5-6400-ecc-rdimm-mtc40f2046s1rc64bd2",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3324.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3324.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "product_id": 34916,
+   "name": "Kingston 32GB DDR5-5600 ECC UDIMM (KTD-PE556E-32G)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KTD-PE556E-32G",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1499.99,
+   "week_high": 1499.99,
+   "week_open": 1499.99,
+   "week_close": 1499.99,
+   "typical_price_end": 1499.99,
+   "prev_week_close": 1499.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/kingston-32gb-ddr5-5600-ecc-udimm-ktd-pe556e-32g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "product_id": 13400,
+   "name": "Synology 16GB DDR4-2666 ECC (D4EC-2666-16G)",
+   "maker": "Synology",
+   "model": null,
+   "category": "ram",
+   "part_number": "D4EC-2666-16G",
+   "upc": "846504003754",
+   "launch_price": null,
+   "week_low": 1498.0,
+   "week_high": 1498.0,
+   "week_open": 1498.0,
+   "week_close": 1498.0,
+   "typical_price_end": 1509.99,
+   "prev_week_close": 1498.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/synology-inc-16gb-ddr4-2666-d4ec-2666-16g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 49,
+   "product_id": 24382,
+   "name": "Synology 8GB DDR4 ECC UDIMM (D4EU02-8G)",
+   "maker": "Synology",
+   "model": null,
+   "category": "ram",
+   "part_number": "D4EU02-8G",
+   "upc": "846504006472",
+   "launch_price": null,
+   "week_low": 634.99,
+   "week_high": 634.99,
+   "week_open": 634.99,
+   "week_close": 634.99,
+   "typical_price_end": 674.0,
+   "prev_week_close": 634.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/synology-8gb-ddr4-d4eu02-8g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 634.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 634.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 634.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 634.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 634.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 634.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 634.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 50,
+   "product_id": 27621,
+   "name": "Total Micro Twinram 32GB DDR5-4800 CL40",
+   "maker": "Total Micro",
+   "model": "Twinram",
+   "category": "ram",
+   "part_number": "P43328-B21-TR",
+   "upc": "812382038171",
+   "launch_price": null,
+   "week_low": 2816.99,
+   "week_high": 2816.99,
+   "week_open": 2816.99,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": 2816.99,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 4,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null,
+   "url": "https://ecc.live/memory/total-micro-twinram-32gb-ddr5-4800-cl40",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2816.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2816.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2816.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2816.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 51,
+   "product_id": 27824,
+   "name": "Total Micro 16GB DDR4-2666 CL19 ECC RDIMM (16GRD426-ECC2R8-TM)",
+   "maker": "Total Micro",
+   "model": null,
+   "category": "ram",
+   "part_number": "16GRD426-ECC2R8-TM",
+   "upc": "812382033527",
+   "launch_price": null,
+   "week_low": 224.99,
+   "week_high": 224.99,
+   "week_open": 224.99,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": 224.99,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 4,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null,
+   "url": "https://ecc.live/memory/total-micro-16gb-ddr4-2666-cl19-ecc-rdimm-16grd426-ecc2r8-tm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 224.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 224.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 224.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 224.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 52,
+   "product_id": 2319,
+   "name": "Kingston 16GB DDR4-3200 CL22 ECC RDIMM (KTD-PE432D8/16G)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KTD-PE432D8/16G",
+   "upc": "740617303834",
+   "launch_price": null,
+   "week_low": 142.55,
+   "week_high": 142.55,
+   "week_open": 142.55,
+   "week_close": 142.55,
+   "typical_price_end": 175.27,
+   "prev_week_close": 142.55,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 10,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/kingston-16gb-ddr4-3200-cl22-ecc-rdimm-ktd-pe432d816g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 142.55,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-17",
+     "low": 142.55,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-18",
+     "low": 142.55,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-19",
+     "low": 142.55,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-20",
+     "low": 142.55,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-11-21",
+     "low": 142.55,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-11-22",
+     "low": 142.55,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    }
+   ]
+  },
+  {
+   "rank": 53,
+   "product_id": 8567,
+   "name": "Samsung 32GB DDR4-2400 ECC RDIMM (M392A4K40BM0-CRC)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M392A4K40BM0-CRC",
+   "upc": "657379266829",
+   "launch_price": null,
+   "week_low": 439.0,
+   "week_high": 439.0,
+   "week_open": 439.0,
+   "week_close": 439.0,
+   "typical_price_end": 439.0,
+   "prev_week_close": 439.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 3,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/samsung-32gb-ddr4-2400-ecc-rdimm-m392a4k40bm0-crc",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 439.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 439.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 439.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 54,
+   "product_id": 21693,
+   "name": "Synology 16GB DDR4 ECC RDIMM (D4ER01-16G)",
+   "maker": "Synology",
+   "model": null,
+   "category": "ram",
+   "part_number": "D4ER01-16G",
+   "upc": "846504004829",
+   "launch_price": null,
+   "week_low": 1498.0,
+   "week_high": 1509.99,
+   "week_open": 1498.0,
+   "week_close": 1509.99,
+   "typical_price_end": 1547.995,
+   "prev_week_close": 1498.0,
+   "change_vs_prev_week_pct": 0.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/synology-16gb-ddr4-rdimm-d4er01-16g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1498.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1509.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 55,
+   "product_id": 2405,
+   "name": "HPE 32GB DDR5-4800 (P64339-B21)",
+   "maker": "HPE",
+   "model": null,
+   "category": "ram",
+   "part_number": "P64339-B21",
+   "upc": "190017673875",
+   "launch_price": null,
+   "week_low": 9799.99,
+   "week_high": 9799.99,
+   "week_open": 9799.99,
+   "week_close": 9799.99,
+   "typical_price_end": 9799.99,
+   "prev_week_close": 9799.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/hpe-32gb-ddr5-4800-p64339-b21",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 9799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 9799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 9799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 9799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 9799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 9799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 9799.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 56,
+   "product_id": 11650,
+   "name": "G.SKILL T5 Neo 256GB (4x64GB) DDR5-6400 CL36 ECC RDIMM",
+   "maker": "G.SKILL",
+   "model": "T5 Neo",
+   "category": "ram",
+   "part_number": "F5-6400R3644E64GQ4-T5N",
+   "upc": "848354050841",
+   "launch_price": null,
+   "week_low": 10999.99,
+   "week_high": 10999.99,
+   "week_open": 10999.99,
+   "week_close": 10999.99,
+   "typical_price_end": 10999.99,
+   "prev_week_close": 10999.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/gskill-t5-neo-256gb-4x64gb-ddr5-6400-cl36-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 10999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-17",
+     "low": 10999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-18",
+     "low": 10999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-19",
+     "low": 10999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-20",
+     "low": 10999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-21",
+     "low": 10999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-22",
+     "low": 10999.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 57,
+   "product_id": 29449,
+   "name": "SK hynix 32GB DDR5-7200 ECC RDIMM (HMCG88CKBRA)",
+   "maker": "SK hynix",
+   "model": null,
+   "category": "ram",
+   "part_number": "HMCG88CKBRA",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1599.99,
+   "week_high": 1599.99,
+   "week_open": 1599.99,
+   "week_close": 1599.99,
+   "typical_price_end": 1599.99,
+   "prev_week_close": 1599.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/sk-hynix-32gb-ddr5-7200-ecc-rdimm-hmcg88ckbra",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 58,
+   "product_id": 37529,
+   "name": "OWC 64GB DDR4-2933 ECC LRDIMM (2933D4LR64GB)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "2933D4LR64GB",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 179.99,
+   "week_high": 179.99,
+   "week_open": 179.99,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 4,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null,
+   "url": "https://ecc.live/memory/owc-64gb-ddr4-2933-ecc-lrdimm-2933d4lr64gb",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 179.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 179.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 179.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 179.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 59,
+   "product_id": 9387,
+   "name": "Samsung 32GB DDR5-6400 ECC RDIMM (M321R4GA0EB2-CCP)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321R4GA0EB2-CCP",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1549.99,
+   "week_high": 1549.99,
+   "week_open": 1549.99,
+   "week_close": 1549.99,
+   "typical_price_end": 1799.99,
+   "prev_week_close": 1549.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 2,
+   "lowest_store_end": "CDW",
+   "url": "https://ecc.live/memory/samsung-32gb-ddr5-6400-rdimm-m321r4ga0eb2-ccp",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1549.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1549.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1549.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1549.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1549.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1549.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1549.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    }
+   ]
+  },
+  {
+   "rank": 60,
+   "product_id": 21708,
+   "name": "OWC 32GB (2x16GB) DDR3-1333 CL9 ECC RDIMM (OWC1R3D32R4032P)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "OWC1R3D32R4032P",
+   "upc": "810145846483",
+   "launch_price": null,
+   "week_low": 117.58,
+   "week_high": 117.58,
+   "week_open": 117.58,
+   "week_close": 117.58,
+   "typical_price_end": 117.58,
+   "prev_week_close": 117.58,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/owc-32gb-2x16gb-ddr3-1333-cl9-rdimm-owc1r3d32r4032p",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 117.58,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 117.58,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 117.58,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 117.58,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 117.58,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 117.58,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 117.58,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 61,
+   "product_id": 24390,
+   "name": "Synology 8GB DDR4 ECC SO-DIMM (D4ES03-8G)",
+   "maker": "Synology",
+   "model": null,
+   "category": "ram",
+   "part_number": "D4ES03-8G",
+   "upc": "846504006458",
+   "launch_price": null,
+   "week_low": 484.99,
+   "week_high": 484.99,
+   "week_open": 484.99,
+   "week_close": 484.99,
+   "typical_price_end": 534.0,
+   "prev_week_close": 484.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/synology-8gb-ddr4-so-dimm-d4es03-8g",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 484.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 484.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 484.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 484.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 484.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 484.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 484.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 62,
+   "product_id": 2782,
+   "name": "G.SKILL G5 192GB (4x48GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "G.SKILL",
+   "model": "G5",
+   "category": "ram",
+   "part_number": "F5-6400R3239G48GQ4-G5",
+   "upc": "848354049784",
+   "launch_price": null,
+   "week_low": 5499.99,
+   "week_high": 5499.99,
+   "week_open": 5499.99,
+   "week_close": 5499.99,
+   "typical_price_end": 5499.99,
+   "prev_week_close": 5499.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 6,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/gskill-g5-192gb-4x48gb-ddr5-6400-cl32-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 5499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 5499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 5499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 5499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 5499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 5499.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 63,
+   "product_id": 9376,
+   "name": "Micron 32GB DDR5-6400 ECC RDIMM (MTC20F1045S1RC64BD2R)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC20F1045S1RC64BD2R",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1907.0,
+   "week_high": 1907.0,
+   "week_open": 1907.0,
+   "week_close": 1907.0,
+   "typical_price_end": 1907.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 4,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/micron-32gb-ddr5-6400-rdimm-mtc20f1045s1rc64bd2r",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1907.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1907.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1907.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1907.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 64,
+   "product_id": 11133,
+   "name": "G.SKILL G5 64GB DDR5-5600 CL46 ECC RDIMM",
+   "maker": "G.SKILL",
+   "model": "G5",
+   "category": "ram",
+   "part_number": "F5-5600R4645A64GX1-G5",
+   "upc": "848354051039",
+   "launch_price": null,
+   "week_low": 2399.99,
+   "week_high": 2399.99,
+   "week_open": 2399.99,
+   "week_close": 2399.99,
+   "typical_price_end": 2399.99,
+   "prev_week_close": 2399.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/gskill-g5-64gb-ddr5-5600-cl46-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 65,
+   "product_id": 21686,
+   "name": "TEAMGROUP T-Create Master 256GB (8x32GB) DDR5-6400 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5256G6400HC32EOC01",
+   "upc": "4711430806433",
+   "launch_price": null,
+   "week_low": 11077.49,
+   "week_high": 11077.49,
+   "week_open": 11077.49,
+   "week_close": 11077.49,
+   "typical_price_end": 11077.49,
+   "prev_week_close": 11077.49,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-256gb-8x32gb-ddr5-6400-cl32-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 11077.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 11077.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 11077.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 11077.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 11077.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 11077.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 11077.49,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 66,
+   "product_id": 34617,
+   "name": "Samsung 128GB DDR5-5600 ECC RDIMM (M321RAJA0MB2-CWM)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M321RAJA0MB2-CWM",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 4981.0,
+   "week_high": 4981.0,
+   "week_open": 4981.0,
+   "week_close": 4981.0,
+   "typical_price_end": 4981.0,
+   "prev_week_close": 4981.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-128gb-ddr5-5600-ecc-rdimm-m321raja0mb2-cwm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4981.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 67,
+   "product_id": 1762,
+   "name": "Kingston 128GB DDR5-6400 CL52 ECC RDIMM (KSM64R52BD4-128MB)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM64R52BD4-128MB",
+   "upc": "740617346787",
+   "launch_price": null,
+   "week_low": 5849.99,
+   "week_high": 5849.99,
+   "week_open": 5849.99,
+   "week_close": 5849.99,
+   "typical_price_end": 5849.99,
+   "prev_week_close": 5849.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/kingston-128gb-ddr5-6400-cl52-ecc-rdimm-ksm64r52bd4-128mb",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 5849.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 5849.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 5849.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 5849.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 5849.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 5849.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 5849.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 68,
+   "product_id": 6524,
+   "name": "Samsung 64GB DDR4-2666 CL19 LRDIMM (M386A8K40BM2-CTD)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M386A8K40BM2-CTD",
+   "upc": "657379267246",
+   "launch_price": null,
+   "week_low": 372.0,
+   "week_high": 372.0,
+   "week_open": 372.0,
+   "week_close": 372.0,
+   "typical_price_end": 372.0,
+   "prev_week_close": 372.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-64gb-ddr4-2666-cl19-m386a8k40bm2-ctd",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 372.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 372.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 372.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 372.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 372.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 372.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 372.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 69,
+   "product_id": 12423,
+   "name": "Kingston 64GB (8x8GB) DDR5-6400 CL52 ECC RDIMM (KSM64R52BD4-64HA)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM64R52BD4-64HA",
+   "upc": "740617349245",
+   "launch_price": null,
+   "week_low": 2799.0,
+   "week_high": 2799.0,
+   "week_open": 2799.0,
+   "week_close": 2799.0,
+   "typical_price_end": 2799.0,
+   "prev_week_close": 2799.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/kingston-64gb-8x8gb-ddr5-6400-cl52-ecc-rdimm-ksm64r52bd4-64ha",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2799.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2799.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2799.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2799.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2799.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2799.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2799.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 70,
+   "product_id": 33562,
+   "name": "Samsung 64GB DDR4-2933 ECC RDIMM (M393A8G40AB2-CVF)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M393A8G40AB2-CVF",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 624.0,
+   "week_high": 624.0,
+   "week_open": 624.0,
+   "week_close": 624.0,
+   "typical_price_end": 624.0,
+   "prev_week_close": 624.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-64gb-ddr4-2933-ecc-rdimm-m393a8g40ab2-cvf",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 624.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 624.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 624.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 624.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 624.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 624.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 624.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 71,
+   "product_id": 35774,
+   "name": "Samsung 64GB DDR4-2133 ECC RDIMM (M393A8K40B21-CRB)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M393A8K40B21-CRB",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 228.0,
+   "week_high": 228.0,
+   "week_open": 228.0,
+   "week_close": 228.0,
+   "typical_price_end": 228.0,
+   "prev_week_close": 228.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-64gb-ddr4-2133-ecc-rdimm-m393a8k40b21-crb",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 228.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 228.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 228.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 228.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 228.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 228.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 228.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 72,
+   "product_id": 1690,
+   "name": "Kingston 96GB DDR5-5600 CL46 ECC RDIMM (KSM56R46BD4PMI-96HMI)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM56R46BD4PMI-96HMI",
+   "upc": "740617340242",
+   "launch_price": null,
+   "week_low": 3195.0,
+   "week_high": 3385.0,
+   "week_open": 3195.0,
+   "week_close": 3385.0,
+   "typical_price_end": 3919.495,
+   "prev_week_close": 3195.0,
+   "change_vs_prev_week_pct": 5.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/kingston-96gb-ddr5-5600-cl46-ecc-rdimm-ksm56r46bd4pmi-96hmi",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3195.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3195.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3385.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 3385.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3385.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3385.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3385.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 73,
+   "product_id": 2340,
+   "name": "TEAMGROUP T-Create Master 128GB (8x16GB) DDR5-6000 CL32 ECC RDIMM",
+   "maker": "TEAMGROUP",
+   "model": "T-Create Master",
+   "category": "ram",
+   "part_number": "CTCMD5128G6000HC32AOC01",
+   "upc": "4711430800813",
+   "launch_price": null,
+   "week_low": 5291.99,
+   "week_high": 5291.99,
+   "week_open": 5291.99,
+   "week_close": 5291.99,
+   "typical_price_end": 5291.99,
+   "prev_week_close": 5291.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/teamgroup-t-create-master-128gb-8x16gb-ddr5-6000-cl32-ecc-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 5291.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 5291.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 5291.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 5291.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 5291.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 5291.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 5291.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 74,
+   "product_id": 5040,
+   "name": "G.SKILL G5P 128GB (4x32GB) DDR5-5600 CL28 ECC RDIMM",
+   "maker": "G.SKILL",
+   "model": "G5P",
+   "category": "ram",
+   "part_number": "F5-5600R2834F32GQ4-G5P",
+   "upc": "848354051664",
+   "launch_price": null,
+   "week_low": 4299.99,
+   "week_high": 4299.99,
+   "week_open": 4299.99,
+   "week_close": 4299.99,
+   "typical_price_end": 4299.99,
+   "prev_week_close": 4299.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://ecc.live/memory/gskill-g5p-128gb-4x32gb-ddr5-5600-cl28-rdimm",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 4299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-17",
+     "low": 4299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-18",
+     "low": 4299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-19",
+     "low": 4299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-20",
+     "low": 4299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-21",
+     "low": 4299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-11-22",
+     "low": 4299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 75,
+   "product_id": 9023,
+   "name": "Micron 64GB DDR5-5600 CL46 ECC RDIMM (MTC40F2046S1RC56BR)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC40F2046S1RC56BR",
+   "upc": "649528938831",
+   "launch_price": null,
+   "week_low": 2999.99,
+   "week_high": 2999.99,
+   "week_open": 2999.99,
+   "week_close": 2999.99,
+   "typical_price_end": 2999.99,
+   "prev_week_close": 2999.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/micron-64gb-ddr5-5600-cl46-ecc-rdimm-mtc40f2046s1rc56br",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2999.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2999.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2999.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2999.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2999.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2999.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2999.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 76,
+   "product_id": 9025,
+   "name": "Micron 16GB DDR5-5600 CL46 ECC RDIMM (MTC10F1084S1RC56BR)",
+   "maker": "Micron",
+   "model": null,
+   "category": "ram",
+   "part_number": "MTC10F1084S1RC56BR",
+   "upc": "649528939012",
+   "launch_price": null,
+   "week_low": 899.99,
+   "week_high": 899.99,
+   "week_open": 899.99,
+   "week_close": 899.99,
+   "typical_price_end": 899.99,
+   "prev_week_close": 899.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://ecc.live/memory/micron-16gb-ddr5-5600-cl46-ecc-rdimm-mtc10f1084s1rc56br",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 899.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-17",
+     "low": 899.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-18",
+     "low": 899.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-19",
+     "low": 899.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-20",
+     "low": 899.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-21",
+     "low": 899.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-11-22",
+     "low": 899.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 77,
+   "product_id": 9338,
+   "name": "SK hynix 64GB DDR5-8000 ECC RDIMM (HMCG94CMBRA)",
+   "maker": "SK hynix",
+   "model": null,
+   "category": "ram",
+   "part_number": "HMCG94CMBRA",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 2730.0,
+   "week_high": 2730.0,
+   "week_open": 2730.0,
+   "week_close": 2730.0,
+   "typical_price_end": 2864.995,
+   "prev_week_close": 2730.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Saitech",
+   "url": "https://ecc.live/memory/sk-hynix-64gb-ddr5-8000-rdimm-hmcg94cmbra",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 2730.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-17",
+     "low": 2730.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-18",
+     "low": 2730.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-19",
+     "low": 2730.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-11-20",
+     "low": 2730.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-21",
+     "low": 2730.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-11-22",
+     "low": 2730.0,
+     "low_store": "Saitech",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    }
+   ]
+  },
+  {
+   "rank": 78,
+   "product_id": 12646,
+   "name": "Kingston 16GB DDR5-5600 CL46 ECC RDIMM (KSM56R46BS8-16HA)",
+   "maker": "Kingston",
+   "model": null,
+   "category": "ram",
+   "part_number": "KSM56R46BS8-16HA",
+   "upc": "740617343816",
+   "launch_price": null,
+   "week_low": 699.99,
+   "week_high": 699.99,
+   "week_open": 699.99,
+   "week_close": 699.99,
+   "typical_price_end": 699.99,
+   "prev_week_close": 699.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://ecc.live/memory/kingston-16gb-ddr5-5600-cl46-ecc-rdimm-ksm56r46bs8-16ha",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 699.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 79,
+   "product_id": 13011,
+   "name": "OWC 16GB DDR4-3200 CL22 ECC RDIMM (OWC3R2D42R416GB)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "OWC3R2D42R416GB",
+   "upc": "810100984526",
+   "launch_price": null,
+   "week_low": 129.99,
+   "week_high": 129.99,
+   "week_open": 129.99,
+   "week_close": 129.99,
+   "typical_price_end": 134.495,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-16gb-ddr4-3200-cl22-ecc-rdimm-owc3r2d42r416gb",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 129.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 129.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 129.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 129.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 129.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 129.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 129.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 80,
+   "product_id": 13269,
+   "name": "OWC 64GB DDR5-4800 CL40 ECC RDIMM (OWC4R8D52R464GB-B923-SF)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "OWC4R8D52R464GB-B923-SF",
+   "upc": "810149204593",
+   "launch_price": null,
+   "week_low": 3049.99,
+   "week_high": 3049.99,
+   "week_open": 3049.99,
+   "week_close": 3049.99,
+   "typical_price_end": 3174.99,
+   "prev_week_close": 3049.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://ecc.live/memory/owc-64gb-ddr5-4800-cl40-ecc-rdimm-owc4r8d52r464gb-b923-sf",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 3049.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 3049.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 3049.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 3049.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 3049.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 3049.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 3049.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 81,
+   "product_id": 14926,
+   "name": "OWC 32GB (4x8GB) DDR3-1333 CL9 ECC RDIMM (OWC1R3D32R4032S-B270-SF)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "OWC1R3D32R4032S-B270-SF",
+   "upc": "810145846452",
+   "launch_price": null,
+   "week_low": 112.76,
+   "week_high": 112.76,
+   "week_open": 112.76,
+   "week_close": 112.76,
+   "typical_price_end": 112.76,
+   "prev_week_close": 112.76,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-32gb-4x8gb-ddr3-1333-cl9-ecc-rdimm-owc1r3d32r4032s-b270-sf",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 112.76,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 112.76,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 112.76,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 112.76,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 112.76,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 82,
+   "product_id": 20756,
+   "name": "Lenovo TruDDR4 16GB DDR4 ECC RDIMM",
+   "maker": "Lenovo",
+   "model": "TruDDR4",
+   "category": "ram",
+   "part_number": "4ZC7A08707",
+   "upc": "889488486397",
+   "launch_price": null,
+   "week_low": 255.39,
+   "week_high": 255.54,
+   "week_open": 255.39,
+   "week_close": 255.54,
+   "typical_price_end": 255.54,
+   "prev_week_close": 255.39,
+   "change_vs_prev_week_pct": 0.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ecc.live/memory/lenovo-truddr4-16gb-ddr4",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 255.39,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 255.54,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 255.54,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 255.54,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 255.54,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 255.54,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 255.54,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 83,
+   "product_id": 21593,
+   "name": "OWC 128GB (8x16GB) DDR3-1600 CL11 ECC RDIMM (OWC1R6D32R4128K)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "OWC1R6D32R4128K",
+   "upc": "810145846346",
+   "launch_price": null,
+   "week_low": 460.92,
+   "week_high": 460.92,
+   "week_open": 460.92,
+   "week_close": 460.92,
+   "typical_price_end": 460.92,
+   "prev_week_close": 460.92,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-128gb-8x16gb-ddr3-1600-cl11-rdimm-owc1r6d32r4128k",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 84,
+   "product_id": 21648,
+   "name": "OWC 64GB (4x16GB) DDR3-1600 CL11 ECC RDIMM (OWC1R6D32R4064S)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "OWC1R6D32R4064S",
+   "upc": "810145846339",
+   "launch_price": null,
+   "week_low": 235.16,
+   "week_high": 235.16,
+   "week_open": 235.16,
+   "week_close": 235.16,
+   "typical_price_end": 235.16,
+   "prev_week_close": 235.16,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-64gb-4x16gb-ddr3-1600-cl11-rdimm-owc1r6d32r4064s",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 235.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 235.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 235.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 235.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 235.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 85,
+   "product_id": 21665,
+   "name": "OWC 16GB DDR4-3200 CL22 ECC UDIMM (OWC3E2D41R816GB)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "OWC3E2D41R816GB",
+   "upc": "810159627795",
+   "launch_price": null,
+   "week_low": 149.99,
+   "week_high": 149.99,
+   "week_open": 149.99,
+   "week_close": 149.99,
+   "typical_price_end": 149.99,
+   "prev_week_close": 149.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-16gb-ddr4-3200-cl22-owc3e2d41r816gb",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 149.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 149.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 149.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 149.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 149.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 149.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 149.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 86,
+   "product_id": 24128,
+   "name": "Axiom 32GB DDR3-1333 CL9 ECC RDIMM (AX31333R9A/32VL)",
+   "maker": "Axiom",
+   "model": null,
+   "category": "ram",
+   "part_number": "AX31333R9A/32VL",
+   "upc": "845282094732",
+   "launch_price": null,
+   "week_low": 805.48,
+   "week_high": 953.98,
+   "week_open": 805.48,
+   "week_close": 953.98,
+   "typical_price_end": 953.98,
+   "prev_week_close": 805.48,
+   "change_vs_prev_week_pct": 18.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://ecc.live/memory/axiom-32gb-ddr3-1333-cl9-ecc-rdimm-ax31333r9a32vl",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 805.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 805.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 805.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 805.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 805.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 953.98,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 953.98,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 87,
+   "product_id": 26358,
+   "name": "Samsung 32GB DDR4-3200 ECC RDIMM (M393A4G40AB3-CWE)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M393A4G40AB3-CWE",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 572.99,
+   "week_high": 572.99,
+   "week_open": 572.99,
+   "week_close": 572.99,
+   "typical_price_end": 572.99,
+   "prev_week_close": 572.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "CDW",
+   "url": "https://ecc.live/memory/samsung-32gb-ddr4-3200-m393a4g40ab3-cwe",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 572.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 572.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 572.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 572.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 572.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 572.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 572.99,
+     "low_store": "CDW",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 88,
+   "product_id": 33640,
+   "name": "Samsung 16GB DDR4-3200 ECC UDIMM (M391A2G43BB2-CWE)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M391A2G43BB2-CWE",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 224.0,
+   "week_high": 224.0,
+   "week_open": 224.0,
+   "week_close": 224.0,
+   "typical_price_end": 304.5,
+   "prev_week_close": 224.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-16gb-ddr4-3200-ecc-udimm-m391a2g43bb2-cwe",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 224.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 224.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 224.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 224.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 224.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 224.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 224.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 89,
+   "product_id": 33664,
+   "name": "Samsung 128GB DDR4-3200 ECC LRDIMM (M386AAG40BM3-CWE)",
+   "maker": "Samsung",
+   "model": null,
+   "category": "ram",
+   "part_number": "M386AAG40BM3-CWE",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 1488.0,
+   "week_high": 1488.0,
+   "week_open": 1488.0,
+   "week_close": 1488.0,
+   "typical_price_end": 1488.0,
+   "prev_week_close": 1488.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET",
+   "url": "https://ecc.live/memory/samsung-128gb-ddr4-3200-ecc-lrdimm-m386aag40bm3-cwe",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": 1488.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": 1488.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 1488.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 1488.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 1488.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 1488.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 1488.0,
+     "low_store": "Memory.NET",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 90,
+   "product_id": 33742,
+   "name": "OWC 512GB (8x64GB) DDR5-4800 CL40 ECC RDIMM (4R8D52R4512K)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "4R8D52R4512K",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 26241.52,
+   "week_high": 26241.52,
+   "week_open": 26241.52,
+   "week_close": 26241.52,
+   "typical_price_end": 26241.52,
+   "prev_week_close": 24253.52,
+   "change_vs_prev_week_pct": 8.2,
+   "days_in_stock": 4,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-512gb-8x64gb-ddr5-4800-cl40-ecc-rdimm-4r8d52r4512k",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 26241.52,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 26241.52,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 26241.52,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 26241.52,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 91,
+   "product_id": 33743,
+   "name": "OWC 64GB (2x32GB) DDR3-1600 CL11 ECC RDIMM (1R6D34R4064P)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1R6D34R4064P",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 217.78,
+   "week_high": 217.78,
+   "week_open": 217.78,
+   "week_close": 217.78,
+   "typical_price_end": 217.78,
+   "prev_week_close": 217.78,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-64gb-2x32gb-ddr3-1600-cl11-ecc-rdimm-1r6d34r4064p",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 217.78,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 217.78,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 217.78,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 217.78,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 217.78,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 92,
+   "product_id": 33752,
+   "name": "OWC 16GB (4x4GB) DDR3-1333 CL9 ECC RDIMM (1R3D32R4016S)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1R3D32R4016S",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 55.46,
+   "week_high": 55.46,
+   "week_open": 55.46,
+   "week_close": 55.46,
+   "typical_price_end": 55.46,
+   "prev_week_close": 55.46,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-16gb-4x4gb-ddr3-1333-cl9-ecc-rdimm-1r3d32r4016s",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 55.46,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 55.46,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 55.46,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 55.46,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 55.46,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 93,
+   "product_id": 33756,
+   "name": "OWC 8GB (4x2GB) DDR3-1333 CL9 ECC (1E3T31R8008S)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1E3T31R8008S",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 69.97,
+   "week_high": 69.97,
+   "week_open": 69.97,
+   "week_close": 69.97,
+   "typical_price_end": 69.97,
+   "prev_week_close": 69.97,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-8gb-4x2gb-ddr3-1333-cl9-ecc-1e3t31r8008s",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 69.97,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 69.97,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 69.97,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 69.97,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 69.97,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 94,
+   "product_id": 33783,
+   "name": "OWC 128GB (4x32GB) DDR3-1600 CL11 ECC RDIMM (1R6T34R4128S)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1R6T34R4128S",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 431.16,
+   "week_high": 431.16,
+   "week_open": 431.16,
+   "week_close": 431.16,
+   "typical_price_end": 431.16,
+   "prev_week_close": 431.16,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-128gb-4x32gb-ddr3-1600-cl11-ecc-rdimm-1r6t34r4128s",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 431.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 431.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 431.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 431.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 431.16,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 95,
+   "product_id": 33784,
+   "name": "OWC 8GB (2x4GB) DDR3-1333 CL9 ECC RDIMM (1R3D32R4008P)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1R3D32R4008P",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 30.55,
+   "week_high": 30.55,
+   "week_open": 30.55,
+   "week_close": 30.55,
+   "typical_price_end": 30.55,
+   "prev_week_close": 30.55,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-8gb-2x4gb-ddr3-1333-cl9-ecc-rdimm-1r3d32r4008p",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 30.55,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 30.55,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 30.55,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 30.55,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 30.55,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 96,
+   "product_id": 33786,
+   "name": "OWC 32GB DDR3-1333 CL9 ECC RDIMM (1R3D34R432GB)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1R3D34R432GB",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 109.99,
+   "week_high": 109.99,
+   "week_open": 109.99,
+   "week_close": 109.99,
+   "typical_price_end": 109.99,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-32gb-ddr3-1333-cl9-ecc-rdimm-1r3d34r432gb",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 109.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 109.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 109.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 109.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 109.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 97,
+   "product_id": 33788,
+   "name": "OWC 8GB (2x4GB) DDR3-1333 CL9 ECC (1E3D32R8008P)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1E3D32R8008P",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 41.99,
+   "week_high": 41.99,
+   "week_open": 41.99,
+   "week_close": 41.99,
+   "typical_price_end": 41.99,
+   "prev_week_close": 41.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-8gb-2x4gb-ddr3-1333-cl9-ecc-1e3d32r8008p",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 98,
+   "product_id": 33799,
+   "name": "OWC 128GB (8x16GB) DDR3-1333 CL9 ECC RDIMM (1R3D32R4128K)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1R3D32R4128K",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 460.92,
+   "week_high": 460.92,
+   "week_open": 460.92,
+   "week_close": 460.92,
+   "typical_price_end": 460.92,
+   "prev_week_close": 460.92,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-128gb-8x16gb-ddr3-1333-cl9-ecc-rdimm-1r3d32r4128k",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 460.92,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 99,
+   "product_id": 33801,
+   "name": "OWC 8GB (2x4GB) DDR3-1600 CL11 ECC (1E6D31R8008P)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1E6D31R8008P",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 41.99,
+   "week_high": 41.99,
+   "week_open": 41.99,
+   "week_close": 41.99,
+   "typical_price_end": 41.99,
+   "prev_week_close": 41.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-8gb-2x4gb-ddr3-1600-cl11-ecc-1e6d31r8008p",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 41.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 100,
+   "product_id": 33817,
+   "name": "OWC 4GB DDR3-1333 CL9 ECC (1E3D32R804GB)",
+   "maker": "OWC",
+   "model": null,
+   "category": "ram",
+   "part_number": "1E3D32R804GB",
+   "upc": null,
+   "launch_price": null,
+   "week_low": 27.99,
+   "week_high": 27.99,
+   "week_open": 27.99,
+   "week_close": 27.99,
+   "typical_price_end": 27.99,
+   "prev_week_close": 27.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC",
+   "url": "https://ecc.live/memory/owc-4gb-ddr3-1333-cl9-ecc-1e3d32r804gb",
+   "daily": [
+    {
+     "date": "2026-11-16",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-17",
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-18",
+     "low": 27.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-19",
+     "low": 27.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-20",
+     "low": 27.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-21",
+     "low": 27.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-11-22",
+     "low": 27.99,
+     "low_store": "OWC",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  }
+ ],
+ "sizes": [
+  {
+   "name": "16GB DDR4 RDIMM",
+   "launch_price": null,
+   "products_tracked": 298,
+   "products_in_stock_end": 62,
+   "week_low": 72.0,
+   "week_high": 72.0,
+   "week_open": 72.0,
+   "week_close": 72.0,
+   "typical_price_end": 147.83,
+   "prev_week_close": 72.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 8,
+   "shops_in_stock_end": 10,
+   "lowest_store_end": "Memory.NET"
+  },
+  {
+   "name": "32GB DDR4 RDIMM",
+   "launch_price": null,
+   "products_tracked": 303,
+   "products_in_stock_end": 47,
+   "week_low": 188.0,
+   "week_high": 188.0,
+   "week_open": 188.0,
+   "week_close": 188.0,
+   "typical_price_end": 373.49,
+   "prev_week_close": 188.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 8,
+   "shops_in_stock_end": 2,
+   "lowest_store_end": "Memory.NET"
+  },
+  {
+   "name": "32GB DDR5 RDIMM",
+   "launch_price": null,
+   "products_tracked": 155,
+   "products_in_stock_end": 37,
+   "week_low": 599.99,
+   "week_high": 599.99,
+   "week_open": 599.99,
+   "week_close": 599.99,
+   "typical_price_end": 1397.495,
+   "prev_week_close": 599.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "16GB DDR3 RDIMM",
+   "launch_price": null,
+   "products_tracked": 194,
+   "products_in_stock_end": 31,
+   "week_low": 14.0,
+   "week_high": 14.0,
+   "week_open": 14.0,
+   "week_close": 14.0,
+   "typical_price_end": 56.99,
+   "prev_week_close": 14.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET"
+  },
+  {
+   "name": "64GB DDR5 RDIMM",
+   "launch_price": null,
+   "products_tracked": 142,
+   "products_in_stock_end": 29,
+   "week_low": 2349.99,
+   "week_high": 2349.99,
+   "week_open": 2349.99,
+   "week_close": 2349.99,
+   "typical_price_end": 2790.495,
+   "prev_week_close": 2349.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 8,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "64GB DDR4 RDIMM",
+   "launch_price": null,
+   "products_tracked": 144,
+   "products_in_stock_end": 27,
+   "week_low": 228.0,
+   "week_high": 228.0,
+   "week_open": 228.0,
+   "week_close": 228.0,
+   "typical_price_end": 579.99,
+   "prev_week_close": 228.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Memory.NET"
+  },
+  {
+   "name": "128GB DDR4 LRDIMM",
+   "launch_price": null,
+   "products_tracked": 58,
+   "products_in_stock_end": 18,
+   "week_low": 949.99,
+   "week_high": 949.99,
+   "week_open": 949.99,
+   "week_close": 949.99,
+   "typical_price_end": 2073.625,
+   "prev_week_close": 949.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "OWC"
+  },
+  {
+   "name": "8GB DDR4 RDIMM",
+   "launch_price": null,
+   "products_tracked": 101,
+   "products_in_stock_end": 16,
+   "week_low": 28.0,
+   "week_high": 28.0,
+   "week_open": 28.0,
+   "week_close": 28.0,
+   "typical_price_end": 113.99,
+   "prev_week_close": 28.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Memory.NET"
+  },
+  {
+   "name": "16GB DDR5 RDIMM",
+   "launch_price": null,
+   "products_tracked": 85,
+   "products_in_stock_end": 15,
+   "week_low": 649.99,
+   "week_high": 649.99,
+   "week_open": 649.99,
+   "week_close": 649.99,
+   "typical_price_end": 679.495,
+   "prev_week_close": 649.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "128GB DDR5 RDIMM",
+   "launch_price": null,
+   "products_tracked": 80,
+   "products_in_stock_end": 14,
+   "week_low": 4389.0,
+   "week_high": 4408.0,
+   "week_open": 4408.0,
+   "week_close": 4389.0,
+   "typical_price_end": 5049.99,
+   "prev_week_close": 4408.0,
+   "change_vs_prev_week_pct": -0.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Saitech"
+  },
+  {
+   "name": "96GB DDR5 RDIMM",
+   "launch_price": null,
+   "products_tracked": 44,
+   "products_in_stock_end": 10,
+   "week_low": 3195.0,
+   "week_high": 3281.0,
+   "week_open": 3195.0,
+   "week_close": 3281.0,
+   "typical_price_end": 3381.0,
+   "prev_week_close": 3195.0,
+   "change_vs_prev_week_pct": 2.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Memory.NET"
+  }
+ ]
+}

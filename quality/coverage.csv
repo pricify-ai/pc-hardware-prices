@@ -80,3 +80,92 @@ week,measured_at,scope,key,name,listed,products,products_end,multi_store_end_pct
 2026-W46,2026-11-16T01:27-05:00,field,case.board,PC cases: largest board,,832,,,7,,,,,,95.8,,,
 2026-W46,2026-11-16T01:27-05:00,field,case.part_number,PC cases: part number,,832,,,7,,,,,,100.0,,,
 2026-W46,2026-11-16T01:27-05:00,field,case.upc,PC cases: UPC,,832,,,7,,,,,,98.3,,,
+2026-W47,2026-11-23T01:33-05:00,all,all,All products,23142,7462,7196,34.6,7,0,11802,2.6,4.5,0.4,79.5,2026-11-14,150,99.3
+2026-W47,2026-11-23T01:33-05:00,store,adorama,Adorama,,27,0,,7,7,0,,,,,,,
+2026-W47,2026-11-23T01:33-05:00,store,amazon,Amazon,,1835,1682,74.9,7,0,1680,4.7,18.5,1.7,,,,
+2026-W47,2026-11-23T01:33-05:00,store,bestbuy,Best Buy,,460,433,88.7,7,0,433,24.4,50.1,4.6,,2026-11-14,9,100.0
+2026-W47,2026-11-23T01:33-05:00,store,bhphoto,B&H Photo,,1190,1107,76.2,7,0,1108,4.0,0.0,0.0,,2026-11-14,12,91.7
+2026-W47,2026-11-23T01:33-05:00,store,cdw,CDW,,227,210,69.5,7,0,210,2.3,0.0,0.0,,2026-11-12,6,100.0
+2026-W47,2026-11-23T01:33-05:00,store,centralcomputer,Central Computers,,793,785,87.0,7,0,785,1.2,0.0,0.0,,2026-11-12,12,100.0
+2026-W47,2026-11-23T01:33-05:00,store,memorynet,Memory.NET,,238,237,4.2,7,0,237,2.9,0.0,0.0,,2026-11-12,12,100.0
+2026-W47,2026-11-23T01:33-05:00,store,microcenter,Micro Center,,2071,2047,62.5,7,0,2047,1.4,0.0,0.0,,2026-11-14,15,100.0
+2026-W47,2026-11-23T01:33-05:00,store,newegg,Newegg,,3230,2886,58.2,7,0,2908,2.2,0.0,0.0,,2026-11-12,15,100.0
+2026-W47,2026-11-23T01:33-05:00,store,nzxtstore,NZXT Store,,0,0,,7,0,0,,,,,,,
+2026-W47,2026-11-23T01:33-05:00,store,owcstore,OWC,,1166,1164,1.3,7,0,1164,3.5,0.0,0.0,,2026-11-12,10,100.0
+2026-W47,2026-11-23T01:33-05:00,store,phanteksstore,Phanteks Store,,65,64,85.9,7,0,64,2.6,0.0,0.0,,2026-11-13,8,100.0
+2026-W47,2026-11-23T01:33-05:00,store,sabrentstore,Sabrent Store,,7,7,14.3,7,0,7,2.6,0.0,0.0,,2026-11-13,5,100.0
+2026-W47,2026-11-23T01:33-05:00,store,saitech,Saitech,,450,427,45.9,7,0,428,1.0,0.0,0.0,,2026-11-14,8,100.0
+2026-W47,2026-11-23T01:33-05:00,store,samsungstore,Samsung Store,,28,26,100.0,7,0,26,2.6,0.0,0.0,,2026-11-13,8,100.0
+2026-W47,2026-11-23T01:33-05:00,store,sandiskstore,SanDisk Store,,89,85,82.4,7,0,85,2.7,0.0,0.0,,,,
+2026-W47,2026-11-23T01:33-05:00,store,seagatestore,Seagate Store,,37,30,70.0,7,0,30,2.7,0.0,0.0,,2026-11-13,8,100.0
+2026-W47,2026-11-23T01:33-05:00,store,thermaltakestore,Thermaltake Store,,383,379,63.9,7,0,379,2.6,0.0,0.0,,2026-11-13,12,100.0
+2026-W47,2026-11-23T01:33-05:00,store,walmart,Walmart,,68,58,86.2,7,0,56,2.7,0.0,0.0,,2026-11-13,8,100.0
+2026-W47,2026-11-23T01:33-05:00,store,wdstore,Western Digital Store,,153,151,78.8,7,0,151,2.8,0.0,0.0,,,,
+2026-W47,2026-11-23T01:33-05:00,store,zalmanstore,Zalman Store,,4,4,0.0,7,0,4,2.6,0.0,0.0,,2026-11-13,2,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,gpu,Graphics cards,2442,331,311,44.1,7,0,552,1.0,4.0,0.2,98.5,2026-11-14,6,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,gpu.enterprise,Graphics cards (enterprise),14,3,2,50.0,7,0,3,3.3,0.0,0.0,33.3,,,
+2026-W47,2026-11-23T01:33-05:00,kind,gpu.workstation,Graphics cards (workstation),141,50,49,55.1,7,0,99,1.0,2.0,0.0,96.0,2026-11-14,1,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,cpu,Processors,1179,266,259,50.6,7,0,552,1.2,0.5,0.0,70.7,2026-11-14,6,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,cpu.enterprise,Processors (enterprise),556,126,121,33.9,7,0,177,3.0,0.0,0.0,60.3,2026-11-12,2,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,cpu.workstation,Processors (workstation),62,45,45,66.7,7,0,119,1.0,0.0,0.0,55.6,2026-11-14,4,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,ssd,SSDs,2909,1074,999,34.1,7,0,1666,3.3,4.3,0.3,93.7,2026-11-14,28,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,ssd.enterprise,SSDs (enterprise),912,336,317,30.9,7,0,454,2.3,3.1,0.9,56.2,2026-11-14,4,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,hdd,Hard drives,2903,566,541,50.6,7,0,1194,2.7,2.6,0.4,93.3,2026-11-14,14,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,hdd.enterprise,Hard drives (enterprise),1514,152,143,28.7,7,0,231,2.4,1.3,0.4,95.4,2026-11-14,3,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,ram,Memory,9351,2553,2460,8.3,7,0,2746,3.2,1.1,0.0,60.9,2026-11-14,36,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,ram.enterprise,Memory (enterprise),4287,1201,1189,4.5,7,0,1258,3.4,0.2,0.0,44.5,2026-11-14,24,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,psu,Power supplies,903,506,499,54.3,7,0,1007,2.4,7.7,0.4,91.5,2026-11-14,14,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,psu.enterprise,Power supplies (enterprise),46,7,7,28.6,7,0,13,2.4,15.4,7.7,42.9,,,
+2026-W47,2026-11-23T01:33-05:00,kind,mobo,Motherboards,1393,418,407,67.3,7,0,996,1.2,5.0,0.2,98.3,2026-11-14,8,100.0
+2026-W47,2026-11-23T01:33-05:00,kind,mobo.enterprise,Motherboards (enterprise),8,6,6,33.3,7,0,10,1.2,0.0,0.0,33.3,,,
+2026-W47,2026-11-23T01:33-05:00,kind,mobo.workstation,Motherboards (workstation),32,14,14,71.4,7,0,38,1.2,5.3,2.6,92.9,,,
+2026-W47,2026-11-23T01:33-05:00,kind,case,PC cases,1117,828,815,64.2,7,0,1758,3.8,10.5,1.2,87.6,2026-11-14,38,97.4
+2026-W47,2026-11-23T01:33-05:00,kind,cool,cool,468,449,437,41.4,7,0,672,3.3,4.3,0.3,93.8,,,
+2026-W47,2026-11-23T01:33-05:00,kind,cool.enterprise,cool (enterprise),15,14,14,50.0,7,0,21,1.2,0.0,0.0,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,kind,cool.workstation,cool (workstation),9,8,8,37.5,7,0,11,5.8,0.0,0.0,87.5,,,
+2026-W47,2026-11-23T01:33-05:00,kind,fan,fan,477,471,468,33.8,7,0,659,2.2,4.1,1.1,87.3,,,
+2026-W47,2026-11-23T01:33-05:00,field,gpu.model,Graphics cards: model,,331,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,gpu.memory,Graphics cards: memory,,331,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,gpu.part_number,Graphics cards: part number,,331,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,gpu.upc,Graphics cards: UPC,,331,,,7,,,,,,98.5,,,
+2026-W47,2026-11-23T01:33-05:00,field,cpu.model,Processors: model,,266,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,cpu.part_number,Processors: part number,,266,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,cpu.upc,Processors: UPC,,266,,,7,,,,,,70.7,,,
+2026-W47,2026-11-23T01:33-05:00,field,ssd.capacity,SSDs: capacity,,1074,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,ssd.form_factor,SSDs: form factor,,1074,,,7,,,,,,97.9,,,
+2026-W47,2026-11-23T01:33-05:00,field,ssd.interface,SSDs: interface,,1074,,,7,,,,,,99.1,,,
+2026-W47,2026-11-23T01:33-05:00,field,ssd.part_number,SSDs: part number,,1074,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,ssd.upc,SSDs: UPC,,1074,,,7,,,,,,95.9,,,
+2026-W47,2026-11-23T01:33-05:00,field,ssd.enterprise.endurance,SSDs (enterprise): endurance,,336,,,7,,,,,,65.2,,,
+2026-W47,2026-11-23T01:33-05:00,field,hdd.capacity,Hard drives: capacity,,566,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,hdd.form_factor,Hard drives: form factor,,566,,,7,,,,,,98.8,,,
+2026-W47,2026-11-23T01:33-05:00,field,hdd.interface,Hard drives: interface,,566,,,7,,,,,,96.6,,,
+2026-W47,2026-11-23T01:33-05:00,field,hdd.rpm,Hard drives: rpm (internal drives),,302,,,7,,,,,,94.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,hdd.part_number,Hard drives: part number,,566,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,hdd.upc,Hard drives: UPC,,566,,,7,,,,,,98.9,,,
+2026-W47,2026-11-23T01:33-05:00,field,ram.generation,Memory: generation,,2553,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,ram.module,Memory: module,,2553,,,7,,,,,,99.6,,,
+2026-W47,2026-11-23T01:33-05:00,field,ram.size,Memory: size,,2553,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,ram.speed,Memory: speed,,2553,,,7,,,,,,99.7,,,
+2026-W47,2026-11-23T01:33-05:00,field,ram.part_number,Memory: part number,,2553,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,ram.upc,Memory: UPC,,2553,,,7,,,,,,61.7,,,
+2026-W47,2026-11-23T01:33-05:00,field,psu.wattage,Power supplies: wattage,,506,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,psu.efficiency,Power supplies: efficiency rating,,506,,,7,,,,,,95.5,,,
+2026-W47,2026-11-23T01:33-05:00,field,psu.modular,Power supplies: modularity,,506,,,7,,,,,,94.7,,,
+2026-W47,2026-11-23T01:33-05:00,field,psu.form_factor,Power supplies: form factor,,506,,,7,,,,,,97.2,,,
+2026-W47,2026-11-23T01:33-05:00,field,psu.part_number,Power supplies: part number,,506,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,psu.upc,Power supplies: UPC,,506,,,7,,,,,,98.6,,,
+2026-W47,2026-11-23T01:33-05:00,field,mobo.socket,Motherboards: socket,,418,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,mobo.chipset,Motherboards: chipset,,418,,,7,,,,,,99.3,,,
+2026-W47,2026-11-23T01:33-05:00,field,mobo.form_factor,Motherboards: form factor,,418,,,7,,,,,,99.5,,,
+2026-W47,2026-11-23T01:33-05:00,field,mobo.memory,Motherboards: memory type,,418,,,7,,,,,,99.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,mobo.part_number,Motherboards: part number,,418,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,mobo.upc,Motherboards: UPC,,418,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,case.type,PC cases: case type,,828,,,7,,,,,,92.1,,,
+2026-W47,2026-11-23T01:33-05:00,field,case.board,PC cases: largest board,,828,,,7,,,,,,96.9,,,
+2026-W47,2026-11-23T01:33-05:00,field,case.part_number,PC cases: part number,,828,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,case.upc,PC cases: UPC,,828,,,7,,,,,,98.6,,,
+2026-W47,2026-11-23T01:33-05:00,field,cool.part_number,cool: part number,,449,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,cool.upc,cool: UPC,,449,,,7,,,,,,93.8,,,
+2026-W47,2026-11-23T01:33-05:00,field,fan.part_number,fan: part number,,471,,,7,,,,,,100.0,,,
+2026-W47,2026-11-23T01:33-05:00,field,fan.upc,fan: UPC,,471,,,7,,,,,,87.3,,,
