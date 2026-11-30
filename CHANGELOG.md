@@ -2,6 +2,7 @@
 
 One line per weekly release, newest first. Corrections to a released week are listed below the releases.
 
+- **2026-W48** (2026-11-23 to 2026-11-29): 10 sites, 1000 products, 369 models, chipsets, case types and size classes.
 - **2026-W47** (2026-11-16 to 2026-11-22): 10 sites, 1000 products, 365 models, chipsets, case types and size classes.
 - **2026-W46** (2026-11-09 to 2026-11-15): 10 sites, 1000 products, 377 models, chipsets, case types and size classes.
 - **2026-W45** (2026-11-02 to 2026-11-08): 7 sites, 698 products, 265 models, chipsets, case types and size classes.

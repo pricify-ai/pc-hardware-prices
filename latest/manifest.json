@@ -1,13 +1,13 @@
 {
  "dataset": "Pricify weekly PC hardware prices",
- "week": "2026-W47",
- "from": "2026-11-16",
- "to": "2026-11-22",
- "generated": "2026-11-23T06:32:50Z",
+ "week": "2026-W48",
+ "from": "2026-11-23",
+ "to": "2026-11-29",
+ "generated": "2026-11-30T06:37:36Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
-  "excel": "pricify-2026-W47.xlsx",
+  "excel": "pricify-2026-W48.xlsx",
   "json": {
    "rtx.live": "json/rtx.live.json",
    "vga.live": "json/vga.live.json",
@@ -24,15 +24,15 @@
  "sites": {
   "rtx.live": {
    "products": 100,
-   "groups": 32
+   "groups": 34
   },
   "vga.live": {
    "products": 100,
-   "groups": 33
+   "groups": 32
   },
   "cpu.live": {
    "products": 100,
-   "groups": 226
+   "groups": 227
   },
   "ssd.live": {
    "products": 100,
@@ -44,15 +44,15 @@
   },
   "rams.live": {
    "products": 100,
-   "groups": 9
+   "groups": 10
   },
   "ecc.live": {
    "products": 100,
-   "groups": 11
+   "groups": 12
   },
   "motherboards.live": {
    "products": 100,
-   "groups": 25
+   "groups": 26
   },
   "pccase.live": {
    "products": 100,
@@ -60,7 +60,7 @@
   },
   "psu.live": {
    "products": 100,
-   "groups": 7
+   "groups": 6
   }
  }
 }
