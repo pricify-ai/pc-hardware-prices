@@ -27,7 +27,7 @@ Prices are the ones stores ask themselves for new products; marketplace sellers 
 |---|---|
 | `latest/pricify-latest.xlsx` | The newest week: a tab per site, a tab of its models, chipsets, types or sizes, a Daily tab |
 | `latest/json/<site>.json` | The newest week, one JSON document per site |
-| `data/<year>/<week>/` | Every week, kept as released |
+| `data/<year>/<week>/` | Every week as released; one released again is named in [CHANGELOG.md](CHANGELOG.md) |
 | [`indices/`](indices/) | The Pricify price indices, every day since 2026-10-01 |
 | [`forecasts/`](forecasts/) | The forecast record: each day's sealed forecasts, their scores, a script that checks the seals |
 | [`quality/`](quality/README.md) | The data's quality, week by week: coverage per store and kind, freshness, gap days, spec fill, the monthly price checks |

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-30T06:37:36Z",
+ "generated": "2026-11-30T17:45:35Z",
  "products": [
   {
    "rank": 1,
@@ -1404,7 +1404,7 @@
      "date": "2026-11-28",
      "low": 164.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
@@ -1552,7 +1552,7 @@
      "date": "2026-11-28",
      "low": 129.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
@@ -2366,7 +2366,7 @@
      "date": "2026-11-28",
      "low": 539.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -2514,7 +2514,7 @@
      "date": "2026-11-28",
      "low": 1330.0,
      "low_store": "Saitech",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -2662,7 +2662,7 @@
      "date": "2026-11-28",
      "low": 169.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
@@ -2810,7 +2810,7 @@
      "date": "2026-11-28",
      "low": 149.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
@@ -2884,7 +2884,7 @@
      "date": "2026-11-28",
      "low": 119.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
@@ -3106,7 +3106,7 @@
      "date": "2026-11-28",
      "low": 469.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
@@ -3180,7 +3180,7 @@
      "date": "2026-11-28",
      "low": 99.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
@@ -3402,7 +3402,7 @@
      "date": "2026-11-28",
      "low": 4499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 3,
      "shops_in_stock": 11
     },
     {
@@ -3772,7 +3772,7 @@
      "date": "2026-11-28",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 25
     },
     {
@@ -4216,7 +4216,7 @@
      "date": "2026-11-28",
      "low": 2585.0,
      "low_store": "Saitech",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -4438,7 +4438,7 @@
      "date": "2026-11-28",
      "low": 169.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
@@ -4689,7 +4689,7 @@
    "typical_price_end": 349.99,
    "prev_week_close": 349.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
@@ -4732,9 +4732,9 @@
     },
     {
      "date": "2026-11-28",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
+     "low": 349.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -4837,7 +4837,7 @@
    "typical_price_end": 1599.0,
    "prev_week_close": 1599.0,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
@@ -4880,9 +4880,9 @@
     },
     {
      "date": "2026-11-28",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
+     "low": 1599.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -5104,7 +5104,7 @@
      "date": "2026-11-28",
      "low": 244.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
@@ -5275,7 +5275,7 @@
    "upc": null,
    "launch_price": 10931.0,
    "week_low": 5099.0,
-   "week_high": 6499.99,
+   "week_high": 5099.0,
    "week_open": 5099.0,
    "week_close": 5099.0,
    "typical_price_end": 6499.99,
@@ -5324,9 +5324,9 @@
     },
     {
      "date": "2026-11-28",
-     "low": 6499.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
+     "low": 5099.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
@@ -5400,7 +5400,7 @@
      "date": "2026-11-28",
      "low": 2999.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
@@ -5917,8 +5917,8 @@
     {
      "date": "2026-11-28",
      "low": 336.5,
-     "low_store": "B&H Photo",
-     "retailers_in_stock": 1,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6140,7 +6140,7 @@
      "date": "2026-11-28",
      "low": 2872.0,
      "low_store": "Saitech",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6214,7 +6214,7 @@
      "date": "2026-11-28",
      "low": 5499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
@@ -6288,7 +6288,7 @@
      "date": "2026-11-28",
      "low": 6999.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
@@ -6362,7 +6362,7 @@
      "date": "2026-11-28",
      "low": 1999.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
@@ -6436,7 +6436,7 @@
      "date": "2026-11-28",
      "low": 2799.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     },
     {
@@ -6459,7 +6459,7 @@
    "upc": null,
    "launch_price": 5951.0,
    "week_low": 5399.99,
-   "week_high": 5656.99,
+   "week_high": 5399.99,
    "week_open": 5399.99,
    "week_close": 5399.99,
    "typical_price_end": 5528.49,
@@ -6508,9 +6508,9 @@
     },
     {
      "date": "2026-11-28",
-     "low": 5656.99,
-     "low_store": "CDW",
-     "retailers_in_stock": 1,
+     "low": 5399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6584,7 +6584,7 @@
      "date": "2026-11-28",
      "low": 5167.0,
      "low_store": "Saitech",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6732,7 +6732,7 @@
      "date": "2026-11-28",
      "low": 2960.0,
      "low_store": "Saitech",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6806,7 +6806,7 @@
      "date": "2026-11-28",
      "low": 3721.0,
      "low_store": "Saitech",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6880,7 +6880,7 @@
      "date": "2026-11-28",
      "low": 1519.99,
      "low_store": "CDW",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -7279,7 +7279,7 @@
    "typical_price_end": 4299.99,
    "prev_week_close": 4299.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
@@ -7322,9 +7322,9 @@
     },
     {
      "date": "2026-11-28",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
+     "low": 4299.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -7353,7 +7353,7 @@
    "typical_price_end": 2102.99,
    "prev_week_close": 2102.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
@@ -7396,9 +7396,9 @@
     },
     {
      "date": "2026-11-28",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
+     "low": 2102.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -8631,7 +8631,7 @@
    "typical_price_end": 2375.99,
    "prev_week_close": 2375.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -8682,7 +8682,7 @@
    "typical_price_end": 2535.99,
    "prev_week_close": 2535.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -8733,7 +8733,7 @@
    "typical_price_end": 4235.99,
    "prev_week_close": 4235.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -8818,7 +8818,7 @@
    "typical_price_end": 4999.99,
    "prev_week_close": 4999.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -8846,7 +8846,7 @@
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 5399.99,
-   "week_high": 5656.99,
+   "week_high": 5399.99,
    "week_open": 5399.99,
    "week_close": 5399.99,
    "typical_price_end": 5528.49,
@@ -8886,7 +8886,7 @@
    "typical_price_end": 5006.99,
    "prev_week_close": 4855.0,
    "change_vs_prev_week_pct": 3.1,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -9022,7 +9022,7 @@
    "typical_price_end": 6972.99,
    "prev_week_close": 6972.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -9033,7 +9033,7 @@
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 5099.0,
-   "week_high": 6499.99,
+   "week_high": 5099.0,
    "week_open": 5099.0,
    "week_close": 5099.0,
    "typical_price_end": 6499.99,
@@ -10042,7 +10042,7 @@
    "typical_price_end": 1599.0,
    "prev_week_close": 1865.99,
    "change_vs_prev_week_pct": -14.3,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -10433,7 +10433,7 @@
    "typical_price_end": 799.99,
    "prev_week_close": 799.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -10722,7 +10722,7 @@
    "typical_price_end": 4299.99,
    "prev_week_close": 4299.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -10739,7 +10739,7 @@
    "typical_price_end": 4199.99,
    "prev_week_close": 4199.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
@@ -10841,7 +10841,7 @@
    "typical_price_end": 836.99,
    "prev_week_close": 836.99,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 6,
+   "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"

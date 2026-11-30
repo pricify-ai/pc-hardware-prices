@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-30T06:37:36Z",
+ "generated": "2026-11-30T17:45:35Z",
  "products": [
   {
    "rank": 1,
@@ -250,7 +250,7 @@
    "prev_week_close": 387.95,
    "change_vs_prev_week_pct": -0.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 34,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/samsung-990-pro-2tb-m2-2280-nvme-pcie-40",
@@ -301,7 +301,7 @@
      "date": "2026-11-29",
      "low": 384.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 7,
      "shops_in_stock": 34
     }
    ]
@@ -324,7 +324,7 @@
    "prev_week_close": 1359.99,
    "change_vs_prev_week_pct": -11.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 32,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/samsung-9100-pro-4tb-m2-2280-nvme",
@@ -375,7 +375,7 @@
      "date": "2026-11-29",
      "low": 1199.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 7,
      "shops_in_stock": 32
     }
    ]
@@ -616,11 +616,11 @@
    "week_high": 209.99,
    "week_open": 209.99,
    "week_close": 209.99,
-   "typical_price_end": 209.99,
+   "typical_price_end": 419.99,
    "prev_week_close": 209.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Samsung Store",
    "url": "https://ssd.live/ssds/samsung-990-pro-w-heatsink-2tb-m2-2280-nvme",
@@ -671,7 +671,7 @@
      "date": "2026-11-29",
      "low": 209.99,
      "low_store": "Samsung Store",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -1134,11 +1134,11 @@
    "week_high": 289.99,
    "week_open": 289.99,
    "week_close": 279.99,
-   "typical_price_end": 279.99,
+   "typical_price_end": 284.99,
    "prev_week_close": 299.99,
    "change_vs_prev_week_pct": -6.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/klevv-cras-c910g-2tb-m2-2280-nvme-pcie-40-with-heatsink",
@@ -1189,7 +1189,7 @@
      "date": "2026-11-29",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     }
    ]
@@ -1578,11 +1578,11 @@
    "week_high": 249.0,
    "week_open": 249.0,
    "week_close": 248.0,
-   "typical_price_end": 258.995,
+   "typical_price_end": 259.99,
    "prev_week_close": 249.0,
    "change_vs_prev_week_pct": -0.4,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 35,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/samsung-990-pro-1tb-m2-2280-nvme-pcie-40",
@@ -1633,7 +1633,7 @@
      "date": "2026-11-29",
      "low": 248.0,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 35
     }
    ]
@@ -1800,11 +1800,11 @@
    "week_high": 699.99,
    "week_open": 699.99,
    "week_close": 699.99,
-   "typical_price_end": 699.99,
+   "typical_price_end": 919.99,
    "prev_week_close": 699.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 17,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/samsung-990-pro-4tb-m2-2280-nvme-pcie-40-with-heatsink",
@@ -1855,7 +1855,7 @@
      "date": "2026-11-29",
      "low": 699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 6,
      "shops_in_stock": 17
     }
    ]
@@ -2026,7 +2026,7 @@
    "prev_week_close": 315.87,
    "change_vs_prev_week_pct": 0.1,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 35,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/samsung-870-evo-1tb-25-sata",
@@ -2077,7 +2077,7 @@
      "date": "2026-11-29",
      "low": 316.22,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 7,
      "shops_in_stock": 35
     }
    ]
@@ -2100,7 +2100,7 @@
    "prev_week_close": 899.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/samsung-870-evo-4tb-25-sata",
@@ -2151,7 +2151,7 @@
      "date": "2026-11-29",
      "low": 899.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     }
    ]
@@ -2174,7 +2174,7 @@
    "prev_week_close": 225.99,
    "change_vs_prev_week_pct": -0.4,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 32,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/samsung-870-evo-500gb-25-sata",
@@ -2225,7 +2225,7 @@
      "date": "2026-11-29",
      "low": 224.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 7,
      "shops_in_stock": 32
     }
    ]
@@ -2392,11 +2392,11 @@
    "week_high": 359.99,
    "week_open": 359.99,
    "week_close": 314.99,
-   "typical_price_end": 337.49,
+   "typical_price_end": 359.99,
    "prev_week_close": 359.54,
    "change_vs_prev_week_pct": -12.4,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 28,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/samsung-9100-pro-1tb-m2-2280-nvme-pcie-50-with-heatsink",
@@ -2447,7 +2447,7 @@
      "date": "2026-11-29",
      "low": 314.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 28
     }
    ]
@@ -2466,11 +2466,11 @@
    "week_high": 329.99,
    "week_open": 329.99,
    "week_close": 299.99,
-   "typical_price_end": 314.99,
+   "typical_price_end": 329.99,
    "prev_week_close": 329.99,
    "change_vs_prev_week_pct": -9.1,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 5,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/western-digital-sandisk-sandisk-2tb-25-sata",
@@ -2521,7 +2521,7 @@
      "date": "2026-11-29",
      "low": 299.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 5
     }
    ]
@@ -2836,11 +2836,11 @@
    "week_high": 159.99,
    "week_open": 159.99,
    "week_close": 159.99,
-   "typical_price_end": 169.0,
+   "typical_price_end": 174.495,
    "prev_week_close": 171.49,
    "change_vs_prev_week_pct": -6.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon",
    "url": "https://ssd.live/ssds/sandisk-optimus-1tb-m2-2280-nvme-pcie-40",
@@ -2891,7 +2891,7 @@
      "date": "2026-11-29",
      "low": 159.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 0
     }
    ]
@@ -2914,7 +2914,7 @@
    "prev_week_close": 2749.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 29,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/samsung-870-evo-8tb-25-sata",
@@ -2965,7 +2965,7 @@
      "date": "2026-11-29",
      "low": 2749.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 4,
      "shops_in_stock": 29
     }
    ]
@@ -4246,7 +4246,7 @@
    "prev_week_close": 449.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 20,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/western-digital-wd_black-sn8100-bare-drive-2tb-m2-2280",
@@ -4297,7 +4297,7 @@
      "date": "2026-11-29",
      "low": 449.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 3,
      "shops_in_stock": 20
     }
    ]
@@ -4390,11 +4390,11 @@
    "week_high": 1499.99,
    "week_open": 1449.99,
    "week_close": 1449.99,
-   "typical_price_end": 1474.99,
+   "typical_price_end": 1449.99,
    "prev_week_close": 1449.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 5,
    "lowest_store_end": "Amazon",
    "url": "https://ssd.live/ssds/samsung-870-qvo-8tb-25-sata-2",
@@ -4445,7 +4445,7 @@
      "date": "2026-11-29",
      "low": 1449.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     }
    ]
@@ -6022,7 +6022,7 @@
    "prev_week_close": 219.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/sandisk-optimus-gx-850x-bics-1tb-m2-2280-nvme-pcie-40",
@@ -6073,7 +6073,7 @@
      "date": "2026-11-29",
      "low": 219.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 30
     }
    ]
@@ -6540,7 +6540,7 @@
    "prev_week_close": 1359.99,
    "change_vs_prev_week_pct": 2.9,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 29,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/samsung-9100-pro-4tb-m2-2280-nvme-pcie-50-with-heatsink",
@@ -6591,7 +6591,7 @@
      "date": "2026-11-29",
      "low": 1399.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 6,
      "shops_in_stock": 29
     }
    ]
@@ -6614,7 +6614,7 @@
    "prev_week_close": 169.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 5,
    "lowest_store_end": "SanDisk Store",
    "url": "https://ssd.live/ssds/sandisk-1tb-25-sata-sdss51100tab-000g0",
@@ -6665,7 +6665,7 @@
      "date": "2026-11-29",
      "low": 169.99,
      "low_store": "SanDisk Store",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 5
     }
    ]
@@ -6688,7 +6688,7 @@
    "prev_week_close": 99.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 5,
    "lowest_store_end": "SanDisk Store",
    "url": "https://ssd.live/ssds/sandisk-500gb-25-sata-sdss51500gab-000g0",
@@ -6739,7 +6739,7 @@
      "date": "2026-11-29",
      "low": 99.99,
      "low_store": "SanDisk Store",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 5
     }
    ]
@@ -7433,7 +7433,7 @@
    "name": "1TB NVMe",
    "launch_price": null,
    "products_tracked": 232,
-   "products_in_stock_end": 84,
+   "products_in_stock_end": 88,
    "week_low": 124.99,
    "week_high": 124.99,
    "week_open": 124.99,

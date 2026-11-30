@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-30T06:37:36Z",
+ "generated": "2026-11-30T17:45:35Z",
  "products": [
   {
    "rank": 1,
@@ -1841,7 +1841,7 @@
      "date": "2026-11-27",
      "low": 1300.0,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 30
     },
     {
@@ -1988,8 +1988,8 @@
     {
      "date": "2026-11-27",
      "low": 782.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
      "shops_in_stock": 30
     },
     {
@@ -3987,7 +3987,7 @@
      "date": "2026-11-27",
      "low": 614.77,
      "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
@@ -6651,7 +6651,7 @@
      "date": "2026-11-27",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 5,
      "shops_in_stock": 5
     },
     {
