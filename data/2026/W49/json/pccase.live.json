@@ -1,0 +1,7535 @@
+{
+ "dataset": "Pricify weekly PC hardware prices",
+ "site": "pccase.live",
+ "week": "2026-W49",
+ "from": "2026-11-30",
+ "to": "2026-12-06",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "license": "CC BY 4.0",
+ "attribution": "Pricify (pricify.ai)",
+ "generated": "2026-12-07T06:41:43Z",
+ "products": [
+  {
+   "rank": 1,
+   "product_id": 30836,
+   "name": "Phanteks Enthoo Pro 2 Server V2 SSI EEB Full Tower Black",
+   "maker": "Phanteks",
+   "model": "Enthoo",
+   "category": "case",
+   "part_number": "PH-ES620PC_BK03",
+   "upc": "886523304173",
+   "launch_price": null,
+   "week_low": 189.99,
+   "week_high": 189.99,
+   "week_open": 189.99,
+   "week_close": 189.99,
+   "typical_price_end": 194.99,
+   "prev_week_close": 189.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/phanteks-enthoo-pro-2-server-v2-ssi-eeb-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-04",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-05",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-06",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "product_id": 30713,
+   "name": "Lian Li LANCOOL III RGB Mid Tower Black",
+   "maker": "Lian Li",
+   "model": "LANCOOL",
+   "category": "case",
+   "part_number": "G99.LAN3RX.00",
+   "upc": "840353042674",
+   "launch_price": null,
+   "week_low": 143.99,
+   "week_high": 143.99,
+   "week_open": 143.99,
+   "week_close": 143.99,
+   "typical_price_end": 143.99,
+   "prev_week_close": 143.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 6,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/lian-li-lancool-iii-rgb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-05",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-06",
+     "low": 143.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 6
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "product_id": 30967,
+   "name": "Cooler Master Q300L V3 Mini Tower Black",
+   "maker": "Cooler Master",
+   "model": "MasterBox",
+   "category": "case",
+   "part_number": "Q300LV3-KGNN-S00",
+   "upc": "884102141454",
+   "launch_price": null,
+   "week_low": 39.99,
+   "week_high": 44.99,
+   "week_open": 39.99,
+   "week_close": 44.99,
+   "typical_price_end": 47.49,
+   "prev_week_close": 39.99,
+   "change_vs_prev_week_pct": 12.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 10,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/cooler-master-q300l-v3-mini-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 39.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-01",
+     "low": 39.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-02",
+     "low": 44.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-03",
+     "low": 44.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-04",
+     "low": 44.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-12-05",
+     "low": 44.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-06",
+     "low": 44.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "product_id": 30844,
+   "name": "Corsair FRAME 4000D RS ARGB Modular Mid Tower White",
+   "maker": "Corsair",
+   "model": "FRAME",
+   "category": "case",
+   "part_number": "CC-9011297-WW",
+   "upc": "840440487722",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 94.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/corsair-frame-4000d-rs-argb-modular-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "product_id": 31230,
+   "name": "Lian Li V100 Mid Tower Black",
+   "maker": "Lian Li",
+   "model": "Vector",
+   "category": "case",
+   "part_number": "V100RX",
+   "upc": "840353048669",
+   "launch_price": null,
+   "week_low": 59.99,
+   "week_high": 69.99,
+   "week_open": 59.99,
+   "week_close": 69.99,
+   "typical_price_end": 77.5,
+   "prev_week_close": 68.72,
+   "change_vs_prev_week_pct": 1.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/lian-li-v100-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 59.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 69.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 69.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-03",
+     "low": 69.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-04",
+     "low": 69.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "product_id": 30490,
+   "name": "Thermaltake 600 Mid Tower Black",
+   "maker": "Thermaltake",
+   "model": "The Tower",
+   "category": "case",
+   "part_number": "CA-1Z1-00M1WN-00",
+   "upc": "841163095256",
+   "launch_price": null,
+   "week_low": 149.99,
+   "week_high": 169.99,
+   "week_open": 149.99,
+   "week_close": 169.99,
+   "typical_price_end": 169.99,
+   "prev_week_close": 169.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-600-case-3-tempered-glass-panels-hidden-connector-motherboard-support-rotational-pci-e-slots-mid-tower-b",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 149.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 149.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 149.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 149.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-04",
+     "low": 149.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 169.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 169.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "product_id": 30498,
+   "name": "Thermaltake TR100 Mini Tower Black",
+   "maker": "Thermaltake",
+   "model": "TR100",
+   "category": "case",
+   "part_number": "CA-11A-00S1NN-00",
+   "upc": "841163098356",
+   "launch_price": null,
+   "week_low": 119.99,
+   "week_high": 119.99,
+   "week_open": 119.99,
+   "week_close": 119.99,
+   "typical_price_end": 129.99,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": -7.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-tr100-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "product_id": 30582,
+   "name": "Thermaltake 300 Hydrangea Blue Desktop",
+   "maker": "Thermaltake",
+   "model": "The Tower",
+   "category": "case",
+   "part_number": "CA-1Y4-00SFWN-00",
+   "upc": "841163091128",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 108.79,
+   "week_open": 108.79,
+   "week_close": 99.99,
+   "typical_price_end": 108.79,
+   "prev_week_close": 108.79,
+   "change_vs_prev_week_pct": -8.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 10,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-300-hydrangea-blue-desktop",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 108.79,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 10
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "product_id": 30715,
+   "name": "Fractal Design Pop Air RGB Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "Pop",
+   "category": "case",
+   "part_number": "FD-C-POR1A-06",
+   "upc": "843276103576",
+   "launch_price": null,
+   "week_low": 74.95,
+   "week_high": 74.95,
+   "week_open": 74.95,
+   "week_close": 74.95,
+   "typical_price_end": 74.99,
+   "prev_week_close": 74.95,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-pop-air-rgb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 74.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 74.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 74.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 74.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 74.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 74.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 74.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "product_id": 30953,
+   "name": "Fractal Design North XL Full Tower Black",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1X-02",
+   "upc": "843276106546",
+   "launch_price": null,
+   "week_low": 145.99,
+   "week_high": 145.99,
+   "week_open": 145.99,
+   "week_close": 145.99,
+   "typical_price_end": 147.99,
+   "prev_week_close": 145.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-north-xl-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 145.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 145.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-02",
+     "low": 145.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 145.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 145.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 145.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 145.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "product_id": 30975,
+   "name": "Corsair FRAME 4000D RS ARGB Modular Mid Tower Black",
+   "maker": "Corsair",
+   "model": "FRAME",
+   "category": "case",
+   "part_number": "CC-9011296-WW",
+   "upc": "840440487715",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 119.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/corsair-frame-4000d-rs-argb-modular-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "product_id": 30999,
+   "name": "Fractal Design North XL Mesh Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1X-01",
+   "upc": "843276106539",
+   "launch_price": null,
+   "week_low": 194.99,
+   "week_high": 194.99,
+   "week_open": 194.99,
+   "week_close": 194.99,
+   "typical_price_end": 194.99,
+   "prev_week_close": 194.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-north-xl-mesh-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 194.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 194.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "product_id": 31200,
+   "name": "Cooler Master NR200P V3 Mini Tower Black",
+   "maker": "Cooler Master",
+   "model": "NR200",
+   "category": "case",
+   "part_number": "NR200PV3-KWNN-S00",
+   "upc": "884102131684",
+   "launch_price": null,
+   "week_low": 89.59,
+   "week_high": 89.59,
+   "week_open": 89.59,
+   "week_close": 89.59,
+   "typical_price_end": 150.53,
+   "prev_week_close": 89.59,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 8,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/cooler-master-nr200p-v3-mini-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "product_id": 30301,
+   "name": "Cooler Master MasterFrame 360 Stage LCD Mid Tower Black",
+   "maker": "Cooler Master",
+   "model": "MasterFrame",
+   "category": "case",
+   "part_number": "MF360-KHNN-S02",
+   "upc": "884102135712",
+   "launch_price": null,
+   "week_low": 269.99,
+   "week_high": 299.99,
+   "week_open": 269.99,
+   "week_close": 299.98,
+   "typical_price_end": 299.99,
+   "prev_week_close": 269.99,
+   "change_vs_prev_week_pct": 11.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/cooler-master-masterframe-360-stage-lcd-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-02",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-04",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 299.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "product_id": 30481,
+   "name": "Thermaltake View 270 Plus SR TG ARGB Mid Tower Green",
+   "maker": "Thermaltake",
+   "model": "View",
+   "category": "case",
+   "part_number": "CA-1Y7-00MEWN-06",
+   "upc": "840480307257",
+   "launch_price": null,
+   "week_low": 64.99,
+   "week_high": 79.99,
+   "week_open": 64.99,
+   "week_close": 69.99,
+   "typical_price_end": 82.99,
+   "prev_week_close": 64.99,
+   "change_vs_prev_week_pct": 7.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 13,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-view-270-plus-sr-tg-argb-chassis-1xsf240-reverse-fan-1xsf120-argb-pwm-fan-360mm-radiator-support-420mm-g-2",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 64.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-03",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-04",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "product_id": 30592,
+   "name": "SilverStone FLP03 Retro-inspired Mid Tower White",
+   "maker": "SilverStone",
+   "model": null,
+   "category": "case",
+   "part_number": "SST-FLP03W",
+   "upc": "844761030438",
+   "launch_price": null,
+   "week_low": 149.99,
+   "week_high": 149.99,
+   "week_open": 149.99,
+   "week_close": 149.99,
+   "typical_price_end": 173.99,
+   "prev_week_close": 149.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 6,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/silverstone-flp03-retro-inspired-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-01",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-02",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-03",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-04",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-05",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-06",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "product_id": 30686,
+   "name": "NZXT H Series H5 Flow 2024 RGB Edition All Color Mid Tower Black",
+   "maker": "NZXT",
+   "model": "H5",
+   "category": "case",
+   "part_number": "CC-H52FB-R1",
+   "upc": "810074845939",
+   "launch_price": null,
+   "week_low": 69.99,
+   "week_high": 69.99,
+   "week_open": 69.99,
+   "week_close": 69.99,
+   "typical_price_end": 93.865,
+   "prev_week_close": 69.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 12,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/nzxt-h-series-h5-flow-2024-rgb-edition-all-color-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 69.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-01",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-02",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-03",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-04",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "product_id": 30904,
+   "name": "Lian Li A4 H2O 5.0 Min-Tower Mini Tower Black",
+   "maker": "Lian Li",
+   "model": "A4",
+   "category": "case",
+   "part_number": "G99.A4H2OX5.00",
+   "upc": "840353053458",
+   "launch_price": null,
+   "week_low": 154.99,
+   "week_high": 154.99,
+   "week_open": 154.99,
+   "week_close": 154.99,
+   "typical_price_end": 154.99,
+   "prev_week_close": 154.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/lian-li-a4-h2o-50-min-tower-mini-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 154.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 154.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 154.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 154.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 154.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 154.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 154.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "product_id": 30937,
+   "name": "Corsair 3500X RS-R ARGB Mid Tower Black (CC-9011322-WW)",
+   "maker": "Corsair",
+   "model": "3500X",
+   "category": "case",
+   "part_number": "CC-9011322-WW",
+   "upc": "840440407096",
+   "launch_price": null,
+   "week_low": 69.99,
+   "week_high": 119.0,
+   "week_open": 69.99,
+   "week_close": 82.99,
+   "typical_price_end": 119.0,
+   "prev_week_close": 69.99,
+   "change_vs_prev_week_pct": 18.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/corsair-3500x-rs-r-argb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 82.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 119.0,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 82.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 82.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 82.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 82.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "product_id": 30942,
+   "name": "Corsair 7000D AIRFLOW Full Tower Black",
+   "maker": "Corsair",
+   "model": "7000 Series",
+   "category": "case",
+   "part_number": "CC-9011218-WW",
+   "upc": "840006636427",
+   "launch_price": null,
+   "week_low": 269.99,
+   "week_high": 269.99,
+   "week_open": 269.99,
+   "week_close": 269.99,
+   "typical_price_end": 269.99,
+   "prev_week_close": 269.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/corsair-7000d-airflow-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 269.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-01",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-02",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-03",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-04",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-05",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 269.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "product_id": 30987,
+   "name": "Fractal Design North Mesh Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1C-01",
+   "upc": "843276104702",
+   "launch_price": null,
+   "week_low": 115.99,
+   "week_high": 115.99,
+   "week_open": 115.99,
+   "week_close": 115.99,
+   "typical_price_end": 127.985,
+   "prev_week_close": 115.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://pccase.live/cases/fractal-design-north-mesh-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "product_id": 31175,
+   "name": "Lian Li O11 Dynamic EVO XL RGB Full Tower Black",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11DEXL-X.0",
+   "upc": "840353044524",
+   "launch_price": null,
+   "week_low": 234.99,
+   "week_high": 234.99,
+   "week_open": 234.99,
+   "week_close": 234.99,
+   "typical_price_end": 270.99,
+   "prev_week_close": 234.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 9,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/lian-li-o11-dynamic-evo-xl-rgb-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 234.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-01",
+     "low": 234.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-02",
+     "low": 234.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-03",
+     "low": 234.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-04",
+     "low": 234.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-05",
+     "low": 234.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-12-06",
+     "low": 234.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 9
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "product_id": 30717,
+   "name": "TRYX FLOVA F50 Mid Tower White",
+   "maker": "TRYX",
+   "model": null,
+   "category": "case",
+   "part_number": "C-F500F-FM1E-G0W",
+   "upc": "850066255667",
+   "launch_price": null,
+   "week_low": 87.41,
+   "week_high": 99.99,
+   "week_open": 87.41,
+   "week_close": 99.99,
+   "typical_price_end": 105.985,
+   "prev_week_close": 86.45,
+   "change_vs_prev_week_pct": 15.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/tryx-flova-f50-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 87.41,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "product_id": 30364,
+   "name": "Thermaltake CTE E550 TG Matcha Green Mid Tower",
+   "maker": "Thermaltake",
+   "model": "CTE",
+   "category": "case",
+   "part_number": "CA-1Z8-00MEWN-00",
+   "upc": "841163097106",
+   "launch_price": null,
+   "week_low": 129.99,
+   "week_high": 159.99,
+   "week_open": 129.99,
+   "week_close": 159.99,
+   "typical_price_end": 159.99,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": 23.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-cte-e550-tg-matcha-green-case-3-tempered-glass-panels-hidden-connector-motherboard-support-three-way-vga",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 129.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 129.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 129.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 129.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 138.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 159.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "product_id": 30866,
+   "name": "NZXT H9 Flow Mid Tower White",
+   "maker": "NZXT",
+   "model": "H9",
+   "category": "case",
+   "part_number": "CM-H92FW-01",
+   "upc": "815671019493",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 89.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 15,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/nzxt-h9-flow-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "product_id": 30401,
+   "name": "Antec 900 Full Tower Black",
+   "maker": "Antec",
+   "model": null,
+   "category": "case",
+   "part_number": "Antec 900",
+   "upc": "761345102728",
+   "launch_price": null,
+   "week_low": 189.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 189.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": -5.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/antec-900-full-tower",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "product_id": 30476,
+   "name": "Corsair AIR 5400 RS-R ARGB Triple Chamber Case-Black Mid Tower",
+   "maker": "Corsair",
+   "model": "AIR 5400",
+   "category": "case",
+   "part_number": "CC-9011318-WW",
+   "upc": "840440406556",
+   "launch_price": null,
+   "week_low": 169.99,
+   "week_high": 229.0,
+   "week_open": 169.99,
+   "week_close": 169.99,
+   "typical_price_end": 169.99,
+   "prev_week_close": 169.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/corsair-air-5400-rs-r-argb-triple-chamber-case-black-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 169.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 229.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 183.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "product_id": 30597,
+   "name": "Thermaltake View 270 Plus SR TG ARGB Mid Tower",
+   "maker": "Thermaltake",
+   "model": "View",
+   "category": "case",
+   "part_number": "CA-1Y7-00MFWN-06",
+   "upc": "840480307271",
+   "launch_price": null,
+   "week_low": 59.99,
+   "week_high": 69.99,
+   "week_open": 59.99,
+   "week_close": 69.99,
+   "typical_price_end": 87.99,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": -12.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 17,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-view-270-plus-sr-tg-argb-mid-tower",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-01",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-02",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-03",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-04",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 17
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "product_id": 30628,
+   "name": "SilverStone RM23-502 2U Rackmount Server Black",
+   "maker": "SilverStone",
+   "model": "Rackmount",
+   "category": "case",
+   "part_number": "CS-RM23-502",
+   "upc": "844761021160",
+   "launch_price": null,
+   "week_low": 159.99,
+   "week_high": 159.99,
+   "week_open": 159.99,
+   "week_close": 159.99,
+   "typical_price_end": 174.64,
+   "prev_week_close": 159.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/silverstone-rm23-502-2u-rackmount-server-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-01",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-02",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-03",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-04",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-05",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "product_id": 30730,
+   "name": "HYTE Y70 Dual Chamber Mid Tower Pink",
+   "maker": "HYTE",
+   "model": "Y70",
+   "category": "case",
+   "part_number": "CS-HYTE-Y70-SM",
+   "upc": "848604048062",
+   "launch_price": null,
+   "week_low": 194.99,
+   "week_high": 199.0,
+   "week_open": 199.0,
+   "week_close": 194.99,
+   "typical_price_end": 194.99,
+   "prev_week_close": 199.0,
+   "change_vs_prev_week_pct": -2.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/hyte-y70-dual-chamber-mid-tower-pink",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 199.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 199.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-02",
+     "low": 199.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 194.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "product_id": 30737,
+   "name": "Fractal Design North Mid Tower Chalk White (FD-C-NOR1C-04)",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1C-04",
+   "upc": "843276104733",
+   "launch_price": null,
+   "week_low": 115.99,
+   "week_high": 124.99,
+   "week_open": 115.99,
+   "week_close": 124.99,
+   "typical_price_end": 130.98,
+   "prev_week_close": 115.99,
+   "change_vs_prev_week_pct": 7.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/fractal-design-north-mid-tower-chalk-white-2",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 115.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 115.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 124.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 124.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 115.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 124.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "product_id": 30772,
+   "name": "NZXT H9 Flow Mid Tower Black (CM-H92FB-01)",
+   "maker": "NZXT",
+   "model": "H9",
+   "category": "case",
+   "part_number": "CM-H92FB-01",
+   "upc": "815671019509",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/nzxt-h9-flow-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "product_id": 30827,
+   "name": "Fractal Design Meshify 3 XL Ambience Pro RGB TG Light Tint Full Tower Black",
+   "maker": "Fractal Design",
+   "model": "Meshify",
+   "category": "case",
+   "part_number": "FD-C-MES3X-03",
+   "upc": "843276107239",
+   "launch_price": null,
+   "week_low": 205.99,
+   "week_high": 209.99,
+   "week_open": 205.99,
+   "week_close": 205.99,
+   "typical_price_end": 209.99,
+   "prev_week_close": 205.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 24,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-meshify-3-xl-ambience-pro-rgb-tg-light-tint-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 205.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-02",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-04",
+     "low": 205.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 205.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 205.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "product_id": 30851,
+   "name": "SilverStone RM4A 4U Rackmount Server Black",
+   "maker": "SilverStone",
+   "model": null,
+   "category": "case",
+   "part_number": "CS-RM4A",
+   "upc": "844761029500",
+   "launch_price": null,
+   "week_low": 229.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 229.99,
+   "typical_price_end": 242.09,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/silverstone-rm4a-4u-rackmount-server-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-04",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-05",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "product_id": 30858,
+   "name": "Fractal Design Focus G Acrylic Window Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "Focus",
+   "category": "case",
+   "part_number": "FD-CA-FOCUS-BK-W",
+   "upc": "817301014908",
+   "launch_price": null,
+   "week_low": 44.99,
+   "week_high": 44.99,
+   "week_open": 44.99,
+   "week_close": 44.99,
+   "typical_price_end": 49.99,
+   "prev_week_close": 44.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "B&H Photo",
+   "url": "https://pccase.live/cases/fractal-design-focus-g-acrylic-window-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 44.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 44.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-02",
+     "low": 44.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 44.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 44.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 44.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 44.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "product_id": 30864,
+   "name": "Phanteks Enthoo Pro II Server Edition Full Tower Black",
+   "maker": "Phanteks",
+   "model": "Enthoo",
+   "category": "case",
+   "part_number": "PH-ES620PTG_BK02",
+   "upc": "886523302735",
+   "launch_price": null,
+   "week_low": 179.99,
+   "week_high": 179.99,
+   "week_open": 179.99,
+   "week_close": 179.99,
+   "typical_price_end": 189.99,
+   "prev_week_close": 179.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 19,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/phanteks-enthoo-pro-ii-server-edition-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-01",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-02",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-03",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-04",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-06",
+     "low": 179.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 19
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "product_id": 30969,
+   "name": "Lian Li O11 Vision-M Mini Tower White",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11VMW.00",
+   "upc": "840353053953",
+   "launch_price": null,
+   "week_low": 64.99,
+   "week_high": 77.99,
+   "week_open": 64.99,
+   "week_close": 77.99,
+   "typical_price_end": 77.99,
+   "prev_week_close": 64.99,
+   "change_vs_prev_week_pct": 20.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/lian-li-o11-vision-m-mini-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 64.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 64.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-02",
+     "low": 77.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 77.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 77.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 77.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 77.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "product_id": 30970,
+   "name": "NZXT S5 RGB Compact Mid Tower White",
+   "maker": "NZXT",
+   "model": "S5",
+   "category": "case",
+   "part_number": "CC-S51FW-01",
+   "upc": "815671019141",
+   "launch_price": null,
+   "week_low": 49.99,
+   "week_high": 49.99,
+   "week_open": 49.99,
+   "week_close": 49.99,
+   "typical_price_end": 49.99,
+   "prev_week_close": 49.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/nzxt-s5-rgb-compact-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 49.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 49.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 49.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 49.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 49.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 49.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "product_id": 30995,
+   "name": "Lian Li O11 Vision Compact Mid Tower Black",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11VPX.00",
+   "upc": "840353046627",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 119.99,
+   "week_open": 99.99,
+   "week_close": 119.99,
+   "typical_price_end": 124.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 20.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/lian-li-o11-vision-compact-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-06",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "product_id": 30997,
+   "name": "Lian Li O11D EVO RGB Mid Tower Black",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11DERGBX.0",
+   "upc": "840353044913",
+   "launch_price": null,
+   "week_low": 149.99,
+   "week_high": 149.99,
+   "week_open": 149.99,
+   "week_close": 149.99,
+   "typical_price_end": 167.99,
+   "prev_week_close": 149.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 21,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/lian-li-o11d-evo-rgb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 149.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "product_id": 31094,
+   "name": "Phanteks Eclipse G370A Mid Tower Black",
+   "maker": "Phanteks",
+   "model": "Eclipse",
+   "category": "case",
+   "part_number": "PH-EC370A_DBK01",
+   "upc": "886523303930",
+   "launch_price": null,
+   "week_low": 49.99,
+   "week_high": 49.99,
+   "week_open": 49.99,
+   "week_close": 49.99,
+   "typical_price_end": 49.99,
+   "prev_week_close": 49.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/phanteks-eclipse-g370a-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-01",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-02",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-03",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-05",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-06",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "product_id": 31103,
+   "name": "Fractal Design Pop XL Air RGB Full Tower Black",
+   "maker": "Fractal Design",
+   "model": "Pop",
+   "category": "case",
+   "part_number": "FD-C-POR1X-06",
+   "upc": "843276103637",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 89.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 21,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/fractal-design-pop-xl-air-rgb-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "product_id": 31107,
+   "name": "Gamdias ATLAS M4 Mid Tower Black",
+   "maker": "Gamdias",
+   "model": null,
+   "category": "case",
+   "part_number": "GD-ATLAS M4",
+   "upc": "848475012483",
+   "launch_price": null,
+   "week_low": 67.49,
+   "week_high": 69.99,
+   "week_open": 69.99,
+   "week_close": 67.49,
+   "typical_price_end": 69.99,
+   "prev_week_close": 69.99,
+   "change_vs_prev_week_pct": -3.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/gamdias-atlas-m4-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 69.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-01",
+     "low": 69.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-02",
+     "low": 69.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 67.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-04",
+     "low": 67.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-05",
+     "low": 67.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-06",
+     "low": 67.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "product_id": 31148,
+   "name": "NZXT H6 FLOW RGB Compact Dual-Chamber Airflow Mid Tower White",
+   "maker": "NZXT",
+   "model": "H6",
+   "category": "case",
+   "part_number": "CC-H61FW-R1",
+   "upc": "810074844154",
+   "launch_price": null,
+   "week_low": 79.99,
+   "week_high": 79.99,
+   "week_open": 79.99,
+   "week_close": 79.99,
+   "typical_price_end": 79.99,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/nzxt-h6-flow-rgb-compact-dual-chamber-airflow-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-01",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-02",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-03",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-04",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-05",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-06",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 4
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "product_id": 31238,
+   "name": "Antec Flux Pro Full Tower Black",
+   "maker": "Antec",
+   "model": "FLUX",
+   "category": "case",
+   "part_number": "FLUX PRO",
+   "upc": "761345101486",
+   "launch_price": null,
+   "week_low": 149.99,
+   "week_high": 149.99,
+   "week_open": 149.99,
+   "week_close": 149.99,
+   "typical_price_end": 149.99,
+   "prev_week_close": 149.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/antec-flux-pro-full-tower-black-2",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 149.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 149.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-02",
+     "low": 149.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 149.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 149.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 149.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 149.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "product_id": 31729,
+   "name": "Cooler Master QUBE 540 Mid Tower",
+   "maker": "Cooler Master",
+   "model": "QUBE",
+   "category": "case",
+   "part_number": "Q540-LGNN-S00",
+   "upc": "884102134357",
+   "launch_price": null,
+   "week_low": 69.99,
+   "week_high": 79.99,
+   "week_open": 79.99,
+   "week_close": 69.99,
+   "typical_price_end": 74.99,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": -12.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/cooler-master-qube-540-mid-tower",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 79.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-01",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-02",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "product_id": 30421,
+   "name": "Fractal Design Meshify 3 Mid Tower White",
+   "maker": "Fractal Design",
+   "model": "Meshify",
+   "category": "case",
+   "part_number": "FD-C-MES3A-04",
+   "upc": "843276107192",
+   "launch_price": null,
+   "week_low": 115.99,
+   "week_high": 115.99,
+   "week_open": 115.99,
+   "week_close": 115.99,
+   "typical_price_end": 120.985,
+   "prev_week_close": 115.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-meshify-3-matx-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-01",
+     "low": 115.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-02",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-06",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "product_id": 30809,
+   "name": "Fractal Design Torrent RGB Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "Torrent",
+   "category": "case",
+   "part_number": "FD-C-TOR1A-04",
+   "upc": "843276102319",
+   "launch_price": null,
+   "week_low": 159.99,
+   "week_high": 159.99,
+   "week_open": 159.99,
+   "week_close": 159.99,
+   "typical_price_end": 187.99,
+   "prev_week_close": 159.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/fractal-design-torrent-rgb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-01",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 49,
+   "product_id": 31097,
+   "name": "Fractal Design North XL Momentum Edition Full Tower Black",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1X-07",
+   "upc": "843276111182",
+   "launch_price": null,
+   "week_low": 199.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 199.99,
+   "typical_price_end": 219.99,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/fractal-design-north-xl-momentum-edition-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 199.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 199.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-02",
+     "low": 199.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-03",
+     "low": 199.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-04",
+     "low": 199.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-05",
+     "low": 199.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 199.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 50,
+   "product_id": 30423,
+   "name": "NZXT H9 Flow RGB+ Mid Tower White",
+   "maker": "NZXT",
+   "model": "H9",
+   "category": "case",
+   "part_number": "CM-H92FW-P1",
+   "upc": "815671019530",
+   "launch_price": null,
+   "week_low": 199.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 199.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/nzxt-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 199.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-01",
+     "low": 199.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-02",
+     "low": 199.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-06",
+     "low": 199.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 51,
+   "product_id": 30444,
+   "name": "Antec FLUX Rear Mid Tower Black",
+   "maker": "Antec",
+   "model": "FLUX",
+   "category": "case",
+   "part_number": "FLUX REAR",
+   "upc": "761345102414",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 94.99,
+   "week_open": 89.99,
+   "week_close": 94.99,
+   "typical_price_end": 94.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 5.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 19,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/antec-flux-rear-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-06",
+     "low": 94.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 19
+    }
+   ]
+  },
+  {
+   "rank": 52,
+   "product_id": 30565,
+   "name": "Thermaltake 300 Matcha Green Mini Tower",
+   "maker": "Thermaltake",
+   "model": "The Tower",
+   "category": "case",
+   "part_number": "CA-1Y4-00SEWN-00",
+   "upc": "841163091104",
+   "launch_price": null,
+   "week_low": 129.99,
+   "week_high": 129.99,
+   "week_open": 129.99,
+   "week_close": 129.99,
+   "typical_price_end": 139.97,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-300-matcha-green-desktop",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 129.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 129.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 129.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 129.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 129.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 129.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 129.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 53,
+   "product_id": 30839,
+   "name": "Thermaltake Versa H17 Mini Tower Black",
+   "maker": "Thermaltake",
+   "model": "Versa",
+   "category": "case",
+   "part_number": "CA-1J1-00S1NN00",
+   "upc": "841163001059",
+   "launch_price": null,
+   "week_low": 39.99,
+   "week_high": 39.99,
+   "week_open": 39.99,
+   "week_close": 39.99,
+   "typical_price_end": 39.99,
+   "prev_week_close": 39.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-versa-h17-mini-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 39.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 7
+    },
+    {
+     "date": "2026-12-01",
+     "low": 39.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-02",
+     "low": 39.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-03",
+     "low": 39.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 39.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 39.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 39.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 54,
+   "product_id": 30901,
+   "name": "TRYX FLOVA F50 Mid Tower Pink",
+   "maker": "TRYX",
+   "model": null,
+   "category": "case",
+   "part_number": "C-F500F-FM1E-G0Q",
+   "upc": "850066255674",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 109.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/tryx-flova-f50-mid-tower-pink",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 55,
+   "product_id": 30167,
+   "name": "Fractal Design Meshify 2 TG Light Tint Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "Meshify",
+   "category": "case",
+   "part_number": "FD-C-MES2A-03",
+   "upc": "843276102449",
+   "launch_price": null,
+   "week_low": 111.99,
+   "week_high": 111.99,
+   "week_open": 111.99,
+   "week_close": 111.99,
+   "typical_price_end": 125.99,
+   "prev_week_close": 111.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/fractal-design-meshify-2-flexible-light-tinted-tempered-glass-window-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 111.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-01",
+     "low": 111.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-02",
+     "low": 111.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 111.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 111.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 111.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-06",
+     "low": 111.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 56,
+   "product_id": 30297,
+   "name": "Thermaltake View 270 Plus SR TG ARGB Mid Tower Bubble Pink",
+   "maker": "Thermaltake",
+   "model": "View",
+   "category": "case",
+   "part_number": "CA-1Y7-00MAWN-06",
+   "upc": "840480307264",
+   "launch_price": null,
+   "week_low": 64.99,
+   "week_high": 79.99,
+   "week_open": 64.99,
+   "week_close": 69.99,
+   "typical_price_end": 80.99,
+   "prev_week_close": 64.99,
+   "change_vs_prev_week_pct": 7.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-view-270-plus-sr-tg-argb-chassis-1xsf240-reverse-fan-1xsf120-argb-pwm-fan-360mm-radiator-support-420mm-g",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 64.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-01",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-02",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 57,
+   "product_id": 30541,
+   "name": "NZXT H9 Flow RGB 2025 Mid Tower White",
+   "maker": "NZXT",
+   "model": "H9",
+   "category": "case",
+   "part_number": "CM-H92FW-R1",
+   "upc": "815671019516",
+   "launch_price": null,
+   "week_low": 109.99,
+   "week_high": 109.99,
+   "week_open": 109.99,
+   "week_close": 109.99,
+   "typical_price_end": 157.49,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 21,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/nzxt-cm-h92fw-r1-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-01",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-03",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-04",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-06",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    }
+   ]
+  },
+  {
+   "rank": 58,
+   "product_id": 30766,
+   "name": "Thermaltake Retro 360 Mid Tower Beige",
+   "maker": "Thermaltake",
+   "model": "Retro",
+   "category": "case",
+   "part_number": "CA-11Q-00MQWN-00",
+   "upc": "840480308032",
+   "launch_price": null,
+   "week_low": 74.99,
+   "week_high": 79.99,
+   "week_open": 74.99,
+   "week_close": 79.99,
+   "typical_price_end": 79.99,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 21,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-retro-360-mid-tower-beige",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 74.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-01",
+     "low": 74.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-02",
+     "low": 74.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-03",
+     "low": 74.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-04",
+     "low": 74.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-05",
+     "low": 79.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-06",
+     "low": 79.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    }
+   ]
+  },
+  {
+   "rank": 59,
+   "product_id": 30786,
+   "name": "NZXT H6 Flow Mid Tower White",
+   "maker": "NZXT",
+   "model": "H6",
+   "category": "case",
+   "part_number": "CC-H61FW-01",
+   "upc": "810074844130",
+   "launch_price": null,
+   "week_low": 59.99,
+   "week_high": 70.39,
+   "week_open": 70.39,
+   "week_close": 70.39,
+   "typical_price_end": 97.69,
+   "prev_week_close": 70.39,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 2,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/nzxt-h6-flow-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 70.39,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-01",
+     "low": 59.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-02",
+     "low": 59.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-03",
+     "low": 59.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-04",
+     "low": 59.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-05",
+     "low": 70.39,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-06",
+     "low": 70.39,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    }
+   ]
+  },
+  {
+   "rank": 60,
+   "product_id": 30793,
+   "name": "Antec C5 ARGB Mid Tower White",
+   "maker": "Antec",
+   "model": "Constellation",
+   "category": "case",
+   "part_number": "C5 ARGB WHITE",
+   "upc": "761345100342",
+   "launch_price": null,
+   "week_low": 109.99,
+   "week_high": 109.99,
+   "week_open": 109.99,
+   "week_close": 109.99,
+   "typical_price_end": 126.83,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/antec-c5-argb-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-02",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-03",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 61,
+   "product_id": 30887,
+   "name": "Lian Li A3 Mid Tower White (G99.A3W-WD.00)",
+   "maker": "Lian Li",
+   "model": "A3",
+   "category": "case",
+   "part_number": "G99.A3W-WD.00",
+   "upc": "840353046559",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 94.495,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/lian-li-a3-mid-tower-white-2",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 62,
+   "product_id": 30899,
+   "name": "HYTE Y70 Dual Chamber Mid Tower White",
+   "maker": "HYTE",
+   "model": "Y70",
+   "category": "case",
+   "part_number": "CS-HYTE-Y70-WW",
+   "upc": "848604045665",
+   "launch_price": null,
+   "week_low": 219.99,
+   "week_high": 219.99,
+   "week_open": 219.99,
+   "week_close": 219.99,
+   "typical_price_end": 219.99,
+   "prev_week_close": 219.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/hyte-y70-dual-chamber-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 63,
+   "product_id": 31087,
+   "name": "Corsair FRAME 5000D RS ARGB Mid Tower Black",
+   "maker": "Corsair",
+   "model": "FRAME",
+   "category": "case",
+   "part_number": "CC-9011309-WW",
+   "upc": "840440491293",
+   "launch_price": null,
+   "week_low": 189.99,
+   "week_high": 199.0,
+   "week_open": 199.0,
+   "week_close": 189.99,
+   "typical_price_end": 194.495,
+   "prev_week_close": 199.0,
+   "change_vs_prev_week_pct": -4.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/corsair-frame-5000d-rs-argb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 199.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-05",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-06",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 64,
+   "product_id": 31089,
+   "name": "HYTE Y70 touch infinite Mid Tower Black",
+   "maker": "HYTE",
+   "model": "Y70",
+   "category": "case",
+   "part_number": "CS-HYTE-Y70TTI-BB",
+   "upc": "848604049267",
+   "launch_price": null,
+   "week_low": 336.69,
+   "week_high": 393.99,
+   "week_open": 386.99,
+   "week_close": 393.99,
+   "typical_price_end": 396.99,
+   "prev_week_close": 386.99,
+   "change_vs_prev_week_pct": 1.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/hyte-y70-touch-infinite-modern-aesthetic-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 386.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-01",
+     "low": 336.69,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 336.69,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-03",
+     "low": 386.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-04",
+     "low": 393.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-05",
+     "low": 393.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 393.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 65,
+   "product_id": 32612,
+   "name": "SilverStone CS382B 8-Bay SAS-12G Black",
+   "maker": "SilverStone",
+   "model": null,
+   "category": "case",
+   "part_number": "CS382B",
+   "upc": "844761024529",
+   "launch_price": null,
+   "week_low": 229.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 229.99,
+   "typical_price_end": 232.8,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/silverstone-cs382b-8-bay-sas-12g-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-01",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-02",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-06",
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 66,
+   "product_id": 36194,
+   "name": "SilverStone CS-SEH1B-G",
+   "maker": "SilverStone",
+   "model": null,
+   "category": "case",
+   "part_number": "CS-SEH1B-G",
+   "upc": "844761024611",
+   "launch_price": null,
+   "week_low": 183.05,
+   "week_high": 188.09,
+   "week_open": 188.09,
+   "week_close": 185.57,
+   "typical_price_end": 186.28,
+   "prev_week_close": 189.58,
+   "change_vs_prev_week_pct": -2.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/silverstone-cs-seh1b-g",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 188.09,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 185.57,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 186.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 183.05,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 185.57,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 186.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 185.57,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 67,
+   "product_id": 30170,
+   "name": "Fractal Design Define 7 XL Full Tower Black",
+   "maker": "Fractal Design",
+   "model": "Define",
+   "category": "case",
+   "part_number": "FD-C-DEF7X-01",
+   "upc": "843276102043",
+   "launch_price": null,
+   "week_low": 239.99,
+   "week_high": 239.99,
+   "week_open": 239.99,
+   "week_close": 239.99,
+   "typical_price_end": 239.99,
+   "prev_week_close": 239.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-define-7-xl-brushed-aluminum-steel-silent-modular-full-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-06",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 68,
+   "product_id": 30383,
+   "name": "Fractal Design North Momentum Edition Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1C-05",
+   "upc": "843276111175",
+   "launch_price": null,
+   "week_low": 121.59,
+   "week_high": 121.59,
+   "week_open": 121.59,
+   "week_close": 121.59,
+   "typical_price_end": 134.99,
+   "prev_week_close": 121.59,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 14,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/fractal-design-north-momentum-edition-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 121.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-01",
+     "low": 121.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 121.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-03",
+     "low": 121.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-04",
+     "low": 121.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-05",
+     "low": 121.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-06",
+     "low": 121.59,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 14
+    }
+   ]
+  },
+  {
+   "rank": 69,
+   "product_id": 30511,
+   "name": "Fractal Design Pop 2 Air RGB Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "Pop",
+   "category": "case",
+   "part_number": "FD-C-POA2A-03",
+   "upc": "843276110451",
+   "launch_price": null,
+   "week_low": 74.99,
+   "week_high": 84.98,
+   "week_open": 84.98,
+   "week_close": 74.99,
+   "typical_price_end": 92.485,
+   "prev_week_close": 84.98,
+   "change_vs_prev_week_pct": -11.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 2,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-pop-2-air-rgb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 84.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-01",
+     "low": 84.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-02",
+     "low": 84.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-03",
+     "low": 79.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-04",
+     "low": 74.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-05",
+     "low": 74.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-06",
+     "low": 74.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 2
+    }
+   ]
+  },
+  {
+   "rank": 70,
+   "product_id": 30958,
+   "name": "Lian Li O11 DYNAMIC MINI V2 Flow Mid Tower Black",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11DMIV2FX",
+   "upc": "840353050617",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 21,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/lian-li-o11-dynamic-v2-flow-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 21
+    }
+   ]
+  },
+  {
+   "rank": 71,
+   "product_id": 30990,
+   "name": "Montech TG3 Mid Tower Black",
+   "maker": "Montech",
+   "model": "TG3",
+   "category": "case",
+   "part_number": "TG3 (B)",
+   "upc": "4710562740899",
+   "launch_price": null,
+   "week_low": 64.9,
+   "week_high": 74.99,
+   "week_open": 74.99,
+   "week_close": 64.9,
+   "typical_price_end": 69.945,
+   "prev_week_close": 59.9,
+   "change_vs_prev_week_pct": 8.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/montech-tg3-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 74.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 64.9,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 64.9,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 64.9,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 64.9,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 64.9,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 64.9,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 72,
+   "product_id": 31030,
+   "name": "Lian Li A3 Mini Tower Black",
+   "maker": "Lian Li",
+   "model": "A3",
+   "category": "case",
+   "part_number": "G99.A3X-WD.00",
+   "upc": "840353046542",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 89.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/lian-li-a3-mini-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 73,
+   "product_id": 31077,
+   "name": "Fractal Design North Mid Tower Black",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1C-02",
+   "upc": "843276104719",
+   "launch_price": null,
+   "week_low": 115.99,
+   "week_high": 115.99,
+   "week_open": 115.99,
+   "week_close": 115.99,
+   "typical_price_end": 120.49,
+   "prev_week_close": 115.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/fractal-design-north-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 115.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 74,
+   "product_id": 31090,
+   "name": "Lian Li O11 Vision Compact Mid Tower White",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11VPW.00",
+   "upc": "840353046634",
+   "launch_price": null,
+   "week_low": 119.99,
+   "week_high": 119.99,
+   "week_open": 119.99,
+   "week_close": 119.99,
+   "typical_price_end": 120.99,
+   "prev_week_close": 119.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/lian-li-o11-vision-compact-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 119.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 119.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-02",
+     "low": 119.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 119.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 119.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 119.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 119.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 75,
+   "product_id": 31095,
+   "name": "Lian Li O11 DYNAMIC MINI V2 Flow Mid Tower White",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11DMIV2FW",
+   "upc": "840353050624",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/lian-li-o11-dynamic-v2-flow-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 76,
+   "product_id": 30282,
+   "name": "Thermaltake TR100 White",
+   "maker": "Thermaltake",
+   "model": "TR100",
+   "category": "case",
+   "part_number": "CA-11A-00S6NN-00",
+   "upc": "841163098363",
+   "launch_price": null,
+   "week_low": 109.99,
+   "week_high": 112.99,
+   "week_open": 109.99,
+   "week_close": 112.99,
+   "typical_price_end": 112.99,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": 2.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-tr100-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 109.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 109.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 109.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 109.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 112.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 112.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 112.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 77,
+   "product_id": 30405,
+   "name": "ASUS ProArt PA401 Wood Edition Mid Tower Black",
+   "maker": "ASUS",
+   "model": "ProArt",
+   "category": "case",
+   "part_number": "PA401/BK/WOOD/TG//",
+   "upc": "197105654655",
+   "launch_price": null,
+   "week_low": 107.97,
+   "week_high": 114.99,
+   "week_open": 114.99,
+   "week_close": 114.99,
+   "typical_price_end": 114.99,
+   "prev_week_close": 114.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/asus-proart-pa401-wood-edition-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 114.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 114.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 114.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 114.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 114.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 107.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 114.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 78,
+   "product_id": 30949,
+   "name": "Thermaltake V100 Mid Tower Black",
+   "maker": "Thermaltake",
+   "model": null,
+   "category": "case",
+   "part_number": "CA-1K7-00M1NN",
+   "upc": "841163002391",
+   "launch_price": null,
+   "week_low": 49.99,
+   "week_high": 49.99,
+   "week_open": 49.99,
+   "week_close": 49.99,
+   "typical_price_end": 49.99,
+   "prev_week_close": 49.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 23,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-v100-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 49.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 49.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-03",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-05",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    }
+   ]
+  },
+  {
+   "rank": 79,
+   "product_id": 31152,
+   "name": "Montech AIR 903 MAX Mid Tower Black",
+   "maker": "Montech",
+   "model": "AIR",
+   "category": "case",
+   "part_number": "AIR 903 MAX (B)",
+   "upc": "4710562743470",
+   "launch_price": null,
+   "week_low": 79.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 79.99,
+   "typical_price_end": 84.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": -11.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/montech-air-903-max-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-04",
+     "low": 79.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-05",
+     "low": 79.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-06",
+     "low": 79.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 80,
+   "product_id": 31174,
+   "name": "Phanteks NV9 MKII Full Tower Black",
+   "maker": "Phanteks",
+   "model": "NV",
+   "category": "case",
+   "part_number": "PH-NV923TG_DBK02",
+   "upc": "886523901266",
+   "launch_price": null,
+   "week_low": 249.98,
+   "week_high": 249.98,
+   "week_open": 249.98,
+   "week_close": 249.98,
+   "typical_price_end": 249.99,
+   "prev_week_close": 249.98,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/phanteks-nv9-mkii-full-tower-black-2",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 249.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 249.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-02",
+     "low": 249.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 249.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 249.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 249.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 249.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 81,
+   "product_id": 31473,
+   "name": "Thermaltake Stage 450 TG ARGB Mid Tower Black",
+   "maker": "Thermaltake",
+   "model": "Stage",
+   "category": "case",
+   "part_number": "CA-12B-00M1WN-00",
+   "upc": "840480310592",
+   "launch_price": null,
+   "week_low": 109.99,
+   "week_high": 109.99,
+   "week_open": 109.99,
+   "week_close": 109.99,
+   "typical_price_end": 122.99,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/thermaltake-stage-450-tg-argb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 82,
+   "product_id": 30197,
+   "name": "Thermaltake View 390 Air Mid Tower (CA-11F-00MMWN-00)",
+   "maker": "Thermaltake",
+   "model": "View",
+   "category": "case",
+   "part_number": "CA-11F-00MMWN-00",
+   "upc": "840480304409",
+   "launch_price": null,
+   "week_low": 122.99,
+   "week_high": 149.99,
+   "week_open": 129.99,
+   "week_close": 149.99,
+   "typical_price_end": 149.99,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": 15.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-view-390-air-tower-2x120mm-ct-fans-included-360mm-radiator-support-420mm-gpu-clearance-hidden-connector",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 122.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 122.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 129.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 138.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 149.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 83,
+   "product_id": 30623,
+   "name": "Antec C2M ARGB Mid Tower Black",
+   "maker": "Antec",
+   "model": "Constellation",
+   "category": "case",
+   "part_number": "C2M ARGB",
+   "upc": "761345102810",
+   "launch_price": null,
+   "week_low": 64.99,
+   "week_high": 64.99,
+   "week_open": 64.99,
+   "week_close": 64.99,
+   "typical_price_end": 64.99,
+   "prev_week_close": 64.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 12,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/antec-c2m-argb-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 64.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 64.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 64.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-03",
+     "low": 64.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-04",
+     "low": 64.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-05",
+     "low": 64.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-06",
+     "low": 64.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 12
+    }
+   ]
+  },
+  {
+   "rank": 84,
+   "product_id": 30633,
+   "name": "Corsair FRAME 5000D RS ARGB Mid Tower White",
+   "maker": "Corsair",
+   "model": "FRAME",
+   "category": "case",
+   "part_number": "CC-9011310-WW",
+   "upc": "840440491309",
+   "launch_price": null,
+   "week_low": 105.42,
+   "week_high": 123.14,
+   "week_open": 117.13,
+   "week_close": 123.14,
+   "typical_price_end": 125.565,
+   "prev_week_close": 117.13,
+   "change_vs_prev_week_pct": 5.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 15,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/corsair-frame-5000d-rs-argb-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 117.13,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-01",
+     "low": 105.42,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 105.42,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-03",
+     "low": 123.14,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-04",
+     "low": 123.14,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-05",
+     "low": 123.14,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-06",
+     "low": 123.14,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    }
+   ]
+  },
+  {
+   "rank": 85,
+   "product_id": 30810,
+   "name": "Thermaltake View 270 Plus SR ARGB Mid Tower White",
+   "maker": "Thermaltake",
+   "model": "View",
+   "category": "case",
+   "part_number": "CA1Y700M6WN06",
+   "upc": "840480307240",
+   "launch_price": null,
+   "week_low": 59.99,
+   "week_high": 59.99,
+   "week_open": 59.99,
+   "week_close": 59.99,
+   "typical_price_end": 59.99,
+   "prev_week_close": 63.99,
+   "change_vs_prev_week_pct": -6.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 11,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-view-270-plus-sr-argb-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-01",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-02",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-03",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-05",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-06",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    }
+   ]
+  },
+  {
+   "rank": 86,
+   "product_id": 30912,
+   "name": "Gamdias Atlas P2 Mid Tower Black",
+   "maker": "Gamdias",
+   "model": null,
+   "category": "case",
+   "part_number": "GD-ATLAS P2 CG",
+   "upc": "848475010557",
+   "launch_price": null,
+   "week_low": 49.99,
+   "week_high": 49.99,
+   "week_open": 49.99,
+   "week_close": 49.99,
+   "typical_price_end": 49.99,
+   "prev_week_close": 49.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/gamdias-atlas-p2-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-01",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-02",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-03",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-04",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 49.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 87,
+   "product_id": 30943,
+   "name": "HAVN BF 360 Flow Mid Tower Black",
+   "maker": "HAVN",
+   "model": null,
+   "category": "case",
+   "part_number": "HVN-CA-BF360-04",
+   "upc": "4251442513658",
+   "launch_price": null,
+   "week_low": 229.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 229.99,
+   "typical_price_end": 229.99,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 21,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/havn-bf-360-flow-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-02",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-03",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-04",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-06",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 21
+    }
+   ]
+  },
+  {
+   "rank": 88,
+   "product_id": 30972,
+   "name": "Thermaltake View 380 ARGB Mid Tower Pink",
+   "maker": "Thermaltake",
+   "model": "View",
+   "category": "case",
+   "part_number": "CA-1Z2-00MAWN",
+   "upc": "841163099230",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 11,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-view-380-argb-mid-tower-pink",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    }
+   ]
+  },
+  {
+   "rank": 89,
+   "product_id": 31014,
+   "name": "Lian Li CG237 Mid Tower Black",
+   "maker": "Lian Li",
+   "model": null,
+   "category": "case",
+   "part_number": "G99.OE794X.10",
+   "upc": "840353047679",
+   "launch_price": null,
+   "week_low": 59.99,
+   "week_high": 59.99,
+   "week_open": 59.99,
+   "week_close": 59.99,
+   "typical_price_end": 59.99,
+   "prev_week_close": 59.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/lian-li-cg237-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-01",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-02",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-03",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-04",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-05",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-06",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 90,
+   "product_id": 31049,
+   "name": "SSUPD Meshroom S V2 PCIe 5.0 Mini Tower White",
+   "maker": "SSUPD",
+   "model": null,
+   "category": "case",
+   "part_number": "G99.OE776SW5",
+   "upc": "840353050716",
+   "launch_price": null,
+   "week_low": 69.99,
+   "week_high": 69.99,
+   "week_open": 69.99,
+   "week_close": 69.99,
+   "typical_price_end": 69.99,
+   "prev_week_close": 69.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/ssupd-meshroom-s-v2-pcie-50-mini-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-01",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-02",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-03",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 91,
+   "product_id": 31086,
+   "name": "Fractal Design North XL Mid Tower White",
+   "maker": "Fractal Design",
+   "model": "North",
+   "category": "case",
+   "part_number": "FD-C-NOR1X-04",
+   "upc": "843276106560",
+   "launch_price": null,
+   "week_low": 127.99,
+   "week_high": 127.99,
+   "week_open": 127.99,
+   "week_close": 127.99,
+   "typical_price_end": 146.115,
+   "prev_week_close": 127.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 13,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/fractal-design-north-xl-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 127.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-01",
+     "low": 127.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-02",
+     "low": 127.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-03",
+     "low": 127.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 127.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-05",
+     "low": 127.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-06",
+     "low": 127.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 13
+    }
+   ]
+  },
+  {
+   "rank": 92,
+   "product_id": 31099,
+   "name": "Thermaltake View 270 Plus SR ARGB Mid Tower Black",
+   "maker": "Thermaltake",
+   "model": "View",
+   "category": "case",
+   "part_number": "CA1Y700M1WN06",
+   "upc": "840480307196",
+   "launch_price": null,
+   "week_low": 54.99,
+   "week_high": 59.99,
+   "week_open": 54.99,
+   "week_close": 59.99,
+   "typical_price_end": 59.99,
+   "prev_week_close": 59.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 11,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/thermaltake-view-270-plus-sr-argb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 54.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-01",
+     "low": 54.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-02",
+     "low": 54.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-03",
+     "low": 54.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 54.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-05",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-06",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 11
+    }
+   ]
+  },
+  {
+   "rank": 93,
+   "product_id": 31188,
+   "name": "Corsair FRAME 4000D RS Mid Tower Black",
+   "maker": "Corsair",
+   "model": "FRAME",
+   "category": "case",
+   "part_number": "CC-9011312-WW",
+   "upc": "840440496571",
+   "launch_price": null,
+   "week_low": 84.99,
+   "week_high": 110.99,
+   "week_open": 110.99,
+   "week_close": 84.99,
+   "typical_price_end": 97.99,
+   "prev_week_close": 110.99,
+   "change_vs_prev_week_pct": -23.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://pccase.live/cases/corsair-frame-4000d-rs-3x-corsair-rs-fans-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 110.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 110.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 110.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 84.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 84.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 84.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 84.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 94,
+   "product_id": 30317,
+   "name": "Thermaltake TR300 Mid Tower Snow (CA-11M-00M6WN-01)",
+   "maker": "Thermaltake",
+   "model": "TR300",
+   "category": "case",
+   "part_number": "CA-11M-00M6WN-01",
+   "upc": "840480309664",
+   "launch_price": null,
+   "week_low": 109.99,
+   "week_high": 119.99,
+   "week_open": 119.99,
+   "week_close": 109.99,
+   "typical_price_end": 109.99,
+   "prev_week_close": 119.99,
+   "change_vs_prev_week_pct": -8.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/thermaltake-tr300-preinstalled-60-inch-lcd-screen-tower-1x120mm-pwm-fan-included-atxmatxmitx-support-360mm-radia",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 119.99,
+     "low_store": "Thermaltake Store",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 109.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 109.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 109.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 109.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 109.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 109.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 95,
+   "product_id": 30673,
+   "name": "NZXT H Series H5 Flow 2024 RGB Edition All Color Mid Tower White",
+   "maker": "NZXT",
+   "model": "H5",
+   "category": "case",
+   "part_number": "CC-H52FW-R1",
+   "upc": "810074845922",
+   "launch_price": null,
+   "week_low": 59.99,
+   "week_high": 59.99,
+   "week_open": 59.99,
+   "week_close": 59.99,
+   "typical_price_end": 59.99,
+   "prev_week_close": 59.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 16,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/nzxt-h-series-h5-flow-2024-rgb-edition-all-color-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-01",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-02",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-03",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-04",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-05",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-06",
+     "low": 59.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    }
+   ]
+  },
+  {
+   "rank": 96,
+   "product_id": 30714,
+   "name": "ASUS Prime AP304 ARGB Mid Tower Black",
+   "maker": "ASUS",
+   "model": "Prime",
+   "category": "case",
+   "part_number": "PRMAP304TGRGB/B",
+   "upc": "199291559639",
+   "launch_price": null,
+   "week_low": 125.99,
+   "week_high": 148.99,
+   "week_open": 125.99,
+   "week_close": 148.99,
+   "typical_price_end": 149.49,
+   "prev_week_close": 125.99,
+   "change_vs_prev_week_pct": 18.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Newegg",
+   "url": "https://pccase.live/cases/asus-prime-ap304-argb-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 125.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 146.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-02",
+     "low": 146.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-03",
+     "low": 146.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-04",
+     "low": 148.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-05",
+     "low": 148.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-06",
+     "low": 148.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 97,
+   "product_id": 30724,
+   "name": "Montech XR Wood Mid Tower Black",
+   "maker": "Montech",
+   "model": "XR",
+   "category": "case",
+   "part_number": "XRWDB",
+   "upc": "4710562749434",
+   "launch_price": null,
+   "week_low": 63.99,
+   "week_high": 63.99,
+   "week_open": 63.99,
+   "week_close": 63.99,
+   "typical_price_end": 64.445,
+   "prev_week_close": 63.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 14,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/montech-xr-wood-mid-tower-black",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 63.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 63.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 63.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-03",
+     "low": 63.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-04",
+     "low": 63.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-05",
+     "low": 63.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-06",
+     "low": 63.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    }
+   ]
+  },
+  {
+   "rank": 98,
+   "product_id": 30888,
+   "name": "Lian Li CG237 Mid Tower White",
+   "maker": "Lian Li",
+   "model": null,
+   "category": "case",
+   "part_number": "OE794RW.10S0",
+   "upc": "840353047686",
+   "launch_price": null,
+   "week_low": 79.99,
+   "week_high": 79.99,
+   "week_open": 79.99,
+   "week_close": 79.99,
+   "typical_price_end": 79.99,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://pccase.live/cases/lian-li-cg237-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-02",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-03",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-05",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 79.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 99,
+   "product_id": 30889,
+   "name": "Lian Li O11D EVO RGB Mid Tower White",
+   "maker": "Lian Li",
+   "model": "O11",
+   "category": "case",
+   "part_number": "G99.O11DERGBW.0",
+   "upc": "840353044920",
+   "launch_price": null,
+   "week_low": 164.99,
+   "week_high": 164.99,
+   "week_open": 164.99,
+   "week_close": 164.99,
+   "typical_price_end": 169.99,
+   "prev_week_close": 164.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 20,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/lian-li-o11d-evo-rgb-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 164.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 164.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-02",
+     "low": 164.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-03",
+     "low": 164.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-04",
+     "low": 164.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-05",
+     "low": 164.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-06",
+     "low": 164.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 20
+    }
+   ]
+  },
+  {
+   "rank": 100,
+   "product_id": 30893,
+   "name": "HYTE Y40 Mid Tower White",
+   "maker": "HYTE",
+   "model": "Y40",
+   "category": "case",
+   "part_number": "CS-HYTE-Y40-BW",
+   "upc": "848604044279",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 119.99,
+   "week_open": 99.99,
+   "week_close": 119.99,
+   "typical_price_end": 129.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 20.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 20,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://pccase.live/cases/hyte-y40-mid-tower-white",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-03",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-04",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-05",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-06",
+     "low": 119.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 20
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "name": "Mid tower",
+   "launch_price": null,
+   "products_tracked": 726,
+   "products_in_stock_end": 543,
+   "week_low": 35.98,
+   "week_high": 35.98,
+   "week_open": 35.98,
+   "week_close": 35.98,
+   "typical_price_end": 49.99,
+   "prev_week_close": 35.98,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 9,
+   "shops_in_stock_end": 36,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "Mini tower",
+   "launch_price": null,
+   "products_tracked": 127,
+   "products_in_stock_end": 92,
+   "week_low": 34.99,
+   "week_high": 34.99,
+   "week_open": 34.99,
+   "week_close": 34.99,
+   "typical_price_end": 49.99,
+   "prev_week_close": 34.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 8,
+   "shops_in_stock_end": 36,
+   "lowest_store_end": "B&H Photo"
+  },
+  {
+   "name": "Full tower",
+   "launch_price": null,
+   "products_tracked": 103,
+   "products_in_stock_end": 82,
+   "week_low": 83.19,
+   "week_high": 83.19,
+   "week_open": 83.19,
+   "week_close": 83.19,
+   "typical_price_end": 119.99,
+   "prev_week_close": 83.19,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 9,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "Small form factor",
+   "launch_price": null,
+   "products_tracked": 73,
+   "products_in_stock_end": 31,
+   "week_low": 38.92,
+   "week_high": 38.94,
+   "week_open": 38.94,
+   "week_close": 38.92,
+   "typical_price_end": 89.99,
+   "prev_week_close": 38.96,
+   "change_vs_prev_week_pct": -0.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Amazon"
+  },
+  {
+   "name": "Desktop / HTPC",
+   "launch_price": null,
+   "products_tracked": 21,
+   "products_in_stock_end": 8,
+   "week_low": 71.99,
+   "week_high": 72.99,
+   "week_open": 71.99,
+   "week_close": 72.99,
+   "typical_price_end": 111.79,
+   "prev_week_close": 71.99,
+   "change_vs_prev_week_pct": 1.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "Cube",
+   "launch_price": null,
+   "products_tracked": 8,
+   "products_in_stock_end": 5,
+   "week_low": 94.52,
+   "week_high": 95.99,
+   "week_open": 94.52,
+   "week_close": 95.99,
+   "typical_price_end": 95.99,
+   "prev_week_close": 94.52,
+   "change_vs_prev_week_pct": 1.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "Open frame",
+   "launch_price": null,
+   "products_tracked": 4,
+   "products_in_stock_end": 1,
+   "week_low": 199.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 199.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon"
+  }
+ ]
+}

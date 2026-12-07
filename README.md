@@ -2,22 +2,22 @@
 
 Weekly prices and stock of the most popular PC components at US retailers, from the [Pricify](https://pricify.ai) price trackers: graphics cards, processors, SSDs, hard drives, memory, server memory, motherboards, PC cases and power supplies. One release every week, in Excel and JSON, free to use with credit.
 
-**Latest: 2026-W48** (2026-11-23 to 2026-11-29, US Eastern) · [Excel](latest/pricify-latest.xlsx) · [JSON](latest/json/) · [all weeks](data/)
+**Latest: 2026-W49** (2026-11-30 to 2026-12-06, US Eastern) · [Excel](latest/pricify-latest.xlsx) · [JSON](latest/json/) · [all weeks](data/)
 
 ## This week
 
 | Site | Tracks | Products | Biggest drop vs last week | Biggest rise | In stock at the most stores |
 |---|---|---:|---|---|---|
-| [rtx.live](https://rtx.live) | NVIDIA cards | 100 | MSI GeForce RTX 5070 Ti VENTUS 3X Ove...: $1,412.71 (-11.7%) | NVIDIA RTX Pro 4000 Blackwell Single-...: $2,599.99 (+23.8%) | ASUS GeForce RTX 5060 Ti Dual Overclo...: 5 retailers, 316 shops |
-| [vga.live](https://vga.live) | AMD & Intel cards | 100 | ASRock AMD Radeon RX 9060 XT Challeng...: $599.99 (-14.3%) | Yeston AMD Radeon RX 9070 XT Sakura A...: $1,199.99 (+20.0%) | ASUS Prime Radeon RX 9070 GRE EVO OC...: 5 retailers, 30 shops |
-| [cpu.live](https://cpu.live) | Processors | 100 | AMD Ryzen Threadripper 7960X: $799.99 (-20.0%) | Intel Core Ultra 5 235: $307.12 (+8.5%) | AMD Ryzen Threadripper PRO 9955WX: 6 retailers, 34 shops |
-| [ssd.live](https://ssd.live) | SSDs | 100 | Apricorn Aegis Fortress L3 16TB Porta...: $8,947.15 (-20.2%) | Crucial X10 Pro 4TB Portable SSD Black: $599.99 (+14.3%) | Samsung T9 1TB Portable SSD: 7 retailers, 35 shops |
-| [hdd.live](https://hdd.live) | Hard drives | 100 | Western Digital My Book 22TB External...: $939.99 (-24.2%) | Western Digital My Passport Ultra 4TB...: $249.99 (+6.8%) | Western Digital WD Gold 12TB 3.5" 720...: 7 retailers, 35 shops |
-| [rams.live](https://rams.live) | Memory kits | 100 | Patriot Viper Steel 32GB (2x16GB) DDR...: $232.99 (-22.3%) | G.SKILL Trident Z5 RGB 32GB (2x16GB)...: $599.99 (+20.0%) | PNY 32GB (2x16GB) DDR4-3200 CL22 SO-D...: 4 retailers, 29 shops |
-| [ecc.live](https://ecc.live) | Memory modules | 100 | Total Micro TwinRAM 16GB DDR5-4800 CL...: $1,054.99 (-17.8%) | Micron 32GB DDR5-6400 ECC RDIMM (MTC2...: $2,089.00 (+9.5%) | Kingston Fury Renegade Pro 128GB (4x3...: 3 retailers, 29 shops |
-| [motherboards.live](https://motherboards.live) | Motherboards | 100 | Gigabyte B550M DS3H AC R2 Micro-ATX AM4: $99.99 (-23.1%) | Gigabyte B860M EAGLE PLUS WIFI6E Micr...: $138.99 (+21.9%) | ASUS TUF GAMING X870-PRO WIFI7 W NEO...: 6 retailers, 33 shops |
-| [pccase.live](https://pccase.live) | Cases | 100 | Fractal Design Pop 2 Vision Black: $67.99 (-24.4%) | NZXT H6 Flow Mid Tower White: $70.39 (+17.3%) | Fractal Design North Mid Tower Black: 7 retailers, 30 shops |
-| [psu.live](https://psu.live) | Power supplies | 100 | Thermaltake Smart BM3 850W 80+ Bronze...: $69.99 (-23.1%) | Thermaltake Toughpower GF A3 ATX 850W...: $119.99 (+20.0%) | Corsair RM750e 750W 80+ Gold Fully Mo...: 6 retailers, 35 shops |
+| [rtx.live](https://rtx.live) | NVIDIA cards | 100 | PNY GeForce RTX 5060 Ti 16GB EPIC-X R...: $729.99 (-12.4%) | MSI GeForce RTX 5080 SUPRIM LIQUID SO...: $2,499.99 (+19.0%) | ASUS GeForce RTX 5060 Ti Dual Overclo...: 6 retailers, 370 shops |
+| [vga.live](https://vga.live) | AMD & Intel cards | 95 | PowerColor AMD Radeon RX 9060 XT Reap...: $489.99 (-18.3%) | Gigabyte AMD Radeon RX 9070 XT Gaming...: $1,049.99 (+16.7%) | Gigabyte AMD Radeon RX 9070 XT Gaming...: 4 retailers, 30 shops |
+| [cpu.live](https://cpu.live) | Processors | 100 | AMD EPYC 4345P: $349.99 (-22.2%) | AMD Ryzen 7 5700X: $189.00 (+23.5%) | AMD Ryzen 9 9950X3D: 6 retailers, 35 shops |
+| [ssd.live](https://ssd.live) | SSDs | 100 | Solidigm D7-P5620 6.4TB U.2 NVMe PCIe...: $3,450.00 (-22.5%) | SanDisk Optimus GX PRO 8100 2TB M.2 2...: $429.99 (+22.9%) | Samsung 990 PRO 2TB M.2 2280 NVMe PCI...: 7 retailers, 34 shops |
+| [hdd.live](https://hdd.live) | Hard drives | 100 | Western Digital My Passport Ultra 6TB...: $319.22 (-23.1%) | Western Digital My Passport 6TB Exter...: $289.99 (+20.8%) | Western Digital WD Black 8TB 3.5" 720...: 7 retailers, 34 shops |
+| [rams.live](https://rams.live) | Memory kits | 100 | TEAMGROUP T-Force Delta RGB 32GB (2x1...: $499.99 (-24.2%) | Corsair VENGEANCE 32GB DDR5-4800 CL40...: $503.99 (+20.3%) | Corsair Vengeance LPX 32GB (2x16GB) D...: 4 retailers, 25 shops |
+| [ecc.live](https://ecc.live) | Memory modules | 100 | AddOn JEDEC 32GB DDR4-2400 CL17 ECC R...: $193.84 (-13.3%) | V-color 128GB (4x32GB) DDR5-6400 CL52...: $6,399.00 (+23.2%) | TEAMGROUP T-Create Master 128GB (4x32...: 3 retailers, 28 shops |
+| [motherboards.live](https://motherboards.live) | Motherboards | 100 | Gigabyte A520M S2H Micro-ATX AM4: $71.99 (-17.2%) | ASUS ROG MAXIMUS Z890 HERO ATX LGA1851: $446.08 (+24.3%) | Gigabyte X870 EAGLE WIFI7 ATX AM5: 6 retailers, 31 shops |
+| [pccase.live](https://pccase.live) | Cases | 100 | Corsair FRAME 4000D RS Mid Tower Black: $84.99 (-23.4%) | Thermaltake CTE E550 TG Matcha Green...: $159.99 (+23.1%) | Fractal Design North XL Full Tower Black: 6 retailers, 28 shops |
+| [psu.live](https://psu.live) | Power supplies | 100 | Thermaltake Toughpower GT 1200W 80+ G...: $116.99 (-22.0%) | Thermaltake Toughpower PT 850W 80+ Pl...: $159.99 (+23.1%) | Corsair RM750e 750W 80+ Gold Fully Mo...: 6 retailers, 35 shops |
 
 Prices are the ones stores ask themselves for new products; marketplace sellers are never counted. Each site also has a table of every model (graphics cards, processors), chipset (motherboards), case type (PC cases) or size class (drives, memory, power supplies).
 

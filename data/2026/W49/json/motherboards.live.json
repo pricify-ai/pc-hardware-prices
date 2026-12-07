@@ -1,0 +1,7858 @@
+{
+ "dataset": "Pricify weekly PC hardware prices",
+ "site": "motherboards.live",
+ "week": "2026-W49",
+ "from": "2026-11-30",
+ "to": "2026-12-06",
+ "timezone": "America/New_York",
+ "currency": "USD",
+ "license": "CC BY 4.0",
+ "attribution": "Pricify (pricify.ai)",
+ "generated": "2026-12-07T06:41:43Z",
+ "products": [
+  {
+   "rank": 1,
+   "product_id": 31446,
+   "name": "ASUS ProArt X870E-CREATOR WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "ProArt",
+   "category": "mobo",
+   "part_number": "ProArt X870E-CREATOR WIFI",
+   "upc": "197105730779",
+   "launch_price": null,
+   "week_low": 539.99,
+   "week_high": 539.99,
+   "week_open": 539.99,
+   "week_close": 539.99,
+   "typical_price_end": 564.495,
+   "prev_week_close": 539.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/asus-x870e-creator-proart-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 539.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 539.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 539.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 539.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-04",
+     "low": 539.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 539.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-06",
+     "low": 539.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 2,
+   "product_id": 29916,
+   "name": "ASUS Pro WS WRX90E-SAGE SE sTR5",
+   "maker": "ASUS",
+   "model": "Pro WS",
+   "category": "mobo",
+   "part_number": "Pro WS WRX90E-SAGE SE",
+   "upc": "197105441149",
+   "launch_price": null,
+   "week_low": 1219.99,
+   "week_high": 1219.99,
+   "week_open": 1219.99,
+   "week_close": 1219.99,
+   "typical_price_end": 1278.17,
+   "prev_week_close": 1219.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-pro-ws-wrx90e-sage-se-str5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 1219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 1219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-02",
+     "low": 1219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-03",
+     "low": 1219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-04",
+     "low": 1219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 1219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 1219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 3,
+   "product_id": 30008,
+   "name": "ASUS ROG STRIX X870E-A GAMING WIFI7 NEO ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX X870E-A GAMING WIFI7 NEO",
+   "upc": "199291491618",
+   "launch_price": null,
+   "week_low": 398.99,
+   "week_high": 429.99,
+   "week_open": 398.99,
+   "week_close": 429.99,
+   "typical_price_end": 448.905,
+   "prev_week_close": 398.99,
+   "change_vs_prev_week_pct": 7.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-rog-strix-x870e-a-gaming-wifi7-neo-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 398.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 429.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 429.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 429.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 429.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 429.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 429.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 4,
+   "product_id": 29984,
+   "name": "ASUS ROG CROSSHAIR X870E APEX ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG CROSSHAIR",
+   "category": "mobo",
+   "part_number": "ROG CROSSHAIR X870E APEX",
+   "upc": "197105890244",
+   "launch_price": null,
+   "week_low": 578.99,
+   "week_high": 578.99,
+   "week_open": 578.99,
+   "week_close": 578.99,
+   "typical_price_end": 579.0,
+   "prev_week_close": 578.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-rog-crosshair-x870e-apex-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 578.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 578.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 578.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 578.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 578.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 578.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 578.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 5,
+   "product_id": 30113,
+   "name": "MSI PRO B760-P WIFI DDR4 ATX LGA1700",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO B760-P WIFI DDR4",
+   "upc": "824142306864",
+   "launch_price": null,
+   "week_low": 138.99,
+   "week_high": 159.99,
+   "week_open": 138.99,
+   "week_close": 159.99,
+   "typical_price_end": 166.025,
+   "prev_week_close": 138.99,
+   "change_vs_prev_week_pct": 15.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-pro-b760-p-wifi-ddr4-atx-lga1700",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-01",
+     "low": 142.98,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-03",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-04",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-05",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-06",
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 6,
+   "product_id": 31140,
+   "name": "ASUS PRO Q870M-C-CSM Micro-ATX LGA1851",
+   "maker": "ASUS",
+   "model": "Pro CSM",
+   "category": "mobo",
+   "part_number": "90MB1KEM-MVAAYC",
+   "upc": "197105880580",
+   "launch_price": null,
+   "week_low": 55.05,
+   "week_high": 55.05,
+   "week_open": 55.05,
+   "week_close": 55.05,
+   "typical_price_end": 122.635,
+   "prev_week_close": 55.05,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-pro-q870m-c-csm-micro-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 55.05,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 55.05,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 55.05,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-03",
+     "low": 55.05,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-04",
+     "low": 55.05,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-05",
+     "low": 55.05,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-06",
+     "low": 55.05,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    }
+   ]
+  },
+  {
+   "rank": 7,
+   "product_id": 30012,
+   "name": "ASUS ROG CROSSHAIR X870E HERO ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG CROSSHAIR",
+   "category": "mobo",
+   "part_number": "ROG CROSSHAIR X870E HERO",
+   "upc": "197105710306",
+   "launch_price": null,
+   "week_low": 489.9,
+   "week_high": 497.99,
+   "week_open": 497.99,
+   "week_close": 489.9,
+   "typical_price_end": 567.985,
+   "prev_week_close": 497.99,
+   "change_vs_prev_week_pct": -1.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 12,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-rog-crosshair-x870e-hero-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 497.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-01",
+     "low": 497.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 497.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-03",
+     "low": 497.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-04",
+     "low": 497.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-05",
+     "low": 497.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-06",
+     "low": 489.9,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 12
+    }
+   ]
+  },
+  {
+   "rank": 8,
+   "product_id": 30031,
+   "name": "Gigabyte B850 EAGLE WIFI7 ICE ATX AM5",
+   "maker": "Gigabyte",
+   "model": "EAGLE",
+   "category": "mobo",
+   "part_number": "B850 EAGLE WIFI7 ICE",
+   "upc": "889523049730",
+   "launch_price": null,
+   "week_low": 158.99,
+   "week_high": 189.99,
+   "week_open": 158.99,
+   "week_close": 188.99,
+   "typical_price_end": 189.99,
+   "prev_week_close": 158.99,
+   "change_vs_prev_week_pct": 18.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 9,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b850-eagle-wifi7-ice-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 158.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-01",
+     "low": 182.61,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-03",
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-04",
+     "low": 188.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-05",
+     "low": 188.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-06",
+     "low": 188.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 9
+    }
+   ]
+  },
+  {
+   "rank": 9,
+   "product_id": 31308,
+   "name": "ASRock X870E Nova WiFi ATX AM5",
+   "maker": "ASRock",
+   "model": "Phantom Gaming",
+   "category": "mobo",
+   "part_number": "X870E Nova WiFi",
+   "upc": "4710483949654",
+   "launch_price": null,
+   "week_low": 269.99,
+   "week_high": 269.99,
+   "week_open": 269.99,
+   "week_close": 269.99,
+   "typical_price_end": 336.99,
+   "prev_week_close": 269.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/asrock-x870e-nova-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 269.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 269.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 269.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 269.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 269.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 269.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 269.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 10,
+   "product_id": 29972,
+   "name": "MSI MAG B850 TOMAHAWK MAX WIFI II ATX AM5",
+   "maker": "MSI",
+   "model": "MAG",
+   "category": "mobo",
+   "part_number": "MAG B850 TOMAHAWK MAX WIFI II",
+   "upc": "824142453995",
+   "launch_price": null,
+   "week_low": 216.99,
+   "week_high": 259.99,
+   "week_open": 217.99,
+   "week_close": 249.99,
+   "typical_price_end": 254.99,
+   "prev_week_close": 217.99,
+   "change_vs_prev_week_pct": 14.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 9,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/msi-mag-b850-tomahawk-max-wifi-ii-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 217.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-01",
+     "low": 216.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-02",
+     "low": 216.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-03",
+     "low": 216.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-04",
+     "low": 259.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-05",
+     "low": 249.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-06",
+     "low": 249.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 9
+    }
+   ]
+  },
+  {
+   "rank": 11,
+   "product_id": 31309,
+   "name": "ASRock B650I Lightning WiFi Mini-ITX AM5",
+   "maker": "ASRock",
+   "model": "Phantom Gaming",
+   "category": "mobo",
+   "part_number": "B650ILIGHTNINGW",
+   "upc": "4710483944253",
+   "launch_price": null,
+   "week_low": 168.99,
+   "week_high": 199.99,
+   "week_open": 169.99,
+   "week_close": 199.99,
+   "typical_price_end": 200.485,
+   "prev_week_close": 169.99,
+   "change_vs_prev_week_pct": 17.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asrock-b650i-lightning-wifi-mini-itx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 169.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-02",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 12,
+   "product_id": 29968,
+   "name": "MSI PRO B550M-VC WIFI Micro-ATX AM4",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO B550M-VC WIFI",
+   "upc": "824142299258",
+   "launch_price": null,
+   "week_low": 98.99,
+   "week_high": 108.99,
+   "week_open": 99.99,
+   "week_close": 108.99,
+   "typical_price_end": 109.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 9.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-pro-b550m-vc-wifi-micro-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 98.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 98.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 98.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 13,
+   "product_id": 30015,
+   "name": "ASUS ROG CROSSHAIR X870E DARK HERO ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG CROSSHAIR",
+   "category": "mobo",
+   "part_number": "ROG CROSSHAIR X870E DARK HERO",
+   "upc": "199291398672",
+   "launch_price": null,
+   "week_low": 605.99,
+   "week_high": 607.99,
+   "week_open": 607.99,
+   "week_close": 605.99,
+   "typical_price_end": 699.99,
+   "prev_week_close": 607.99,
+   "change_vs_prev_week_pct": -0.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 16,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-rog-crosshair-x870e-dark-hero-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 607.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-01",
+     "low": 606.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-02",
+     "low": 606.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-03",
+     "low": 606.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-04",
+     "low": 605.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-05",
+     "low": 605.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-06",
+     "low": 605.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 16
+    }
+   ]
+  },
+  {
+   "rank": 14,
+   "product_id": 30058,
+   "name": "ASUS ROG STRIX Z890-E GAMING WIFI ATX LGA1851",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX Z890-E GAMING WIFI",
+   "upc": "197105756137",
+   "launch_price": null,
+   "week_low": 289.35,
+   "week_high": 328.99,
+   "week_open": 289.35,
+   "week_close": 289.99,
+   "typical_price_end": 376.08,
+   "prev_week_close": 289.34,
+   "change_vs_prev_week_pct": 0.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/asus-rog-strix-z890-e-gaming-wifi-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 289.35,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 328.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 328.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-03",
+     "low": 328.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 289.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-05",
+     "low": 289.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 289.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 15,
+   "product_id": 30063,
+   "name": "ASUS TUF GAMING Z890-PLUS WIFI ATX LGA1851",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING Z890-PLUS WIFI",
+   "upc": "197105763920",
+   "launch_price": null,
+   "week_low": 258.99,
+   "week_high": 279.99,
+   "week_open": 258.99,
+   "week_close": 279.99,
+   "typical_price_end": 279.99,
+   "prev_week_close": 258.99,
+   "change_vs_prev_week_pct": 8.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-z890-plus-wifi-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 258.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-01",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-02",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-03",
+     "low": 277.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-04",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-05",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 279.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 16,
+   "product_id": 30603,
+   "name": "ASUS TUF GAMING Z790-PLUS WIFI ATX LGA1700",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING Z790-PLUS WIFI 6E",
+   "upc": "192876918838",
+   "launch_price": null,
+   "week_low": 188.99,
+   "week_high": 208.99,
+   "week_open": 188.99,
+   "week_close": 208.99,
+   "typical_price_end": 242.99,
+   "prev_week_close": 188.99,
+   "change_vs_prev_week_pct": 10.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 18,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-z790-plus-wifi-atx-lga1700",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 188.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-01",
+     "low": 188.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-02",
+     "low": 188.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-03",
+     "low": 188.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-04",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-05",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-06",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 18
+    }
+   ]
+  },
+  {
+   "rank": 17,
+   "product_id": 31291,
+   "name": "Gigabyte X870 EAGLE WIFI7 ATX AM5",
+   "maker": "Gigabyte",
+   "model": "EAGLE",
+   "category": "mobo",
+   "part_number": "X870 EAGLE WIFI7",
+   "upc": "889523045312",
+   "launch_price": null,
+   "week_low": 208.99,
+   "week_high": 209.99,
+   "week_open": 208.99,
+   "week_close": 208.99,
+   "typical_price_end": 214.99,
+   "prev_week_close": 208.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-x870-eagle-wifi7-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 209.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-02",
+     "low": 209.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-03",
+     "low": 209.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-05",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-06",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 18,
+   "product_id": 31292,
+   "name": "MSI MAG X870E GAMING MAX WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "MAG",
+   "category": "mobo",
+   "part_number": "MAG X870E GAMING MAX WIFI",
+   "upc": "824142448717",
+   "launch_price": null,
+   "week_low": 169.99,
+   "week_high": 169.99,
+   "week_open": 169.99,
+   "week_close": 169.99,
+   "typical_price_end": 179.99,
+   "prev_week_close": 169.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 23,
+   "lowest_store_end": "Walmart",
+   "url": "https://motherboards.live/motherboards/msi-x870e-mag-gaming-max-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 169.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 169.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-02",
+     "low": 169.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-03",
+     "low": 169.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-04",
+     "low": 169.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-05",
+     "low": 169.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-06",
+     "low": 169.99,
+     "low_store": "Walmart",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    }
+   ]
+  },
+  {
+   "rank": 19,
+   "product_id": 31366,
+   "name": "ASUS ProArt B850-CREATOR WIFI NEO ATX AM5",
+   "maker": "ASUS",
+   "model": "ProArt",
+   "category": "mobo",
+   "part_number": "ProArt B850-CREATOR WIFI NEO",
+   "upc": "199291504448",
+   "launch_price": null,
+   "week_low": 299.99,
+   "week_high": 299.99,
+   "week_open": 299.99,
+   "week_close": 299.99,
+   "typical_price_end": 329.99,
+   "prev_week_close": 299.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-b850-creator-proart-wifi-neo-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-01",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 7
+    },
+    {
+     "date": "2026-12-02",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-03",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 20,
+   "product_id": 31287,
+   "name": "ASRock X870 Taichi Creator ATX AM5",
+   "maker": "ASRock",
+   "model": "Taichi",
+   "category": "mobo",
+   "part_number": "X870 TAICHI CREATOR",
+   "upc": "4711581492066",
+   "launch_price": null,
+   "week_low": 319.99,
+   "week_high": 319.99,
+   "week_open": 319.99,
+   "week_close": 319.99,
+   "typical_price_end": 319.99,
+   "prev_week_close": 319.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 17,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asrock-x870-taichi-creator-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 319.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 319.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 319.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-03",
+     "low": 319.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-04",
+     "low": 319.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 319.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-06",
+     "low": 319.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 17
+    }
+   ]
+  },
+  {
+   "rank": 21,
+   "product_id": 29914,
+   "name": "ASUS Pro WS TRX50-SAGE WIFI A sTR5",
+   "maker": "ASUS",
+   "model": "Pro WS",
+   "category": "mobo",
+   "part_number": "Pro WS TRX50-SAGE WIFI A",
+   "upc": "199291134904",
+   "launch_price": null,
+   "week_low": 849.99,
+   "week_high": 852.43,
+   "week_open": 852.43,
+   "week_close": 849.99,
+   "typical_price_end": 925.9,
+   "prev_week_close": 919.99,
+   "change_vs_prev_week_pct": -7.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-pro-ws-trx50-sage-wifi-a-str5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 852.43,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 851.87,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 851.81,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-06",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 22,
+   "product_id": 29918,
+   "name": "MSI PRO X870E-P WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO X870E-P WIFI",
+   "upc": "824142425565",
+   "launch_price": null,
+   "week_low": 249.99,
+   "week_high": 249.99,
+   "week_open": 249.99,
+   "week_close": 249.99,
+   "typical_price_end": 249.99,
+   "prev_week_close": 249.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/msi-pro-x870e-p-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-01",
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-04",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-05",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 23,
+   "product_id": 29930,
+   "name": "ASUS ROG STRIX B850-I GAMING WIFI Mini-ITX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX B850-I GAMING WIFI",
+   "upc": "197105823624",
+   "launch_price": null,
+   "week_low": 303.99,
+   "week_high": 323.99,
+   "week_open": 303.99,
+   "week_close": 323.99,
+   "typical_price_end": 324.99,
+   "prev_week_close": 303.99,
+   "change_vs_prev_week_pct": 6.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 16,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-rog-strix-b850-i-gaming-wifi-mini-itx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 303.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 321.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-02",
+     "low": 321.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-03",
+     "low": 321.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-04",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-05",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-06",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    }
+   ]
+  },
+  {
+   "rank": 24,
+   "product_id": 29933,
+   "name": "Gigabyte A620M S2H Micro-ATX AM5",
+   "maker": "Gigabyte",
+   "model": null,
+   "category": "mobo",
+   "part_number": "A620M-S2H",
+   "upc": "889523038031",
+   "launch_price": null,
+   "week_low": 88.99,
+   "week_high": 89.99,
+   "week_open": 88.99,
+   "week_close": 88.99,
+   "typical_price_end": 89.99,
+   "prev_week_close": 88.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-a620m-s2h-micro-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 88.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 88.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-05",
+     "low": 88.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-06",
+     "low": 88.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 25,
+   "product_id": 29982,
+   "name": "Gigabyte X870 AORUS ELITE WIFI7 ICE ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AORUS ELITE",
+   "category": "mobo",
+   "part_number": "X870 AORUS ELITE WIFI7 ICE",
+   "upc": "889523045176",
+   "launch_price": null,
+   "week_low": 225.0,
+   "week_high": 239.99,
+   "week_open": 238.99,
+   "week_close": 225.0,
+   "typical_price_end": 239.49,
+   "prev_week_close": 238.99,
+   "change_vs_prev_week_pct": -5.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-x870-aorus-elite-wifi7-ice-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 238.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-03",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-04",
+     "low": 238.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-05",
+     "low": 238.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 225.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 26,
+   "product_id": 30000,
+   "name": "MSI MAG B850 TOMAHAWK MAX WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "MAG",
+   "category": "mobo",
+   "part_number": "MAG B850 TOMAHAWK MAX WIFI",
+   "upc": "824142395356",
+   "launch_price": null,
+   "week_low": 208.99,
+   "week_high": 219.99,
+   "week_open": 208.99,
+   "week_close": 219.99,
+   "typical_price_end": 229.99,
+   "prev_week_close": 208.99,
+   "change_vs_prev_week_pct": 5.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 7,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/msi-mag-b850-tomahawk-max-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-01",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-02",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-03",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-05",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 7
+    },
+    {
+     "date": "2026-12-06",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 7
+    }
+   ]
+  },
+  {
+   "rank": 27,
+   "product_id": 30016,
+   "name": "ASUS TUF GAMING B850-PLUS WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING B850-PLUS WIFI",
+   "upc": "197105781603",
+   "launch_price": null,
+   "week_low": 217.97,
+   "week_high": 227.03,
+   "week_open": 227.03,
+   "week_close": 217.97,
+   "typical_price_end": 228.995,
+   "prev_week_close": 227.03,
+   "change_vs_prev_week_pct": -4.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-b850-plus-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 227.03,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 226.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 226.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 226.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 217.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 217.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 217.97,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 28,
+   "product_id": 30026,
+   "name": "ASUS ROG STRIX B850-F GAMING WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX B850-F GAMING WIFI",
+   "upc": "197105771017",
+   "launch_price": null,
+   "week_low": 208.99,
+   "week_high": 208.99,
+   "week_open": 208.99,
+   "week_close": 208.99,
+   "typical_price_end": 209.99,
+   "prev_week_close": 208.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 8,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-rog-strix-b850-f-gaming-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-01",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-02",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-03",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-05",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-06",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    }
+   ]
+  },
+  {
+   "rank": 29,
+   "product_id": 30038,
+   "name": "Gigabyte B850M AORUS ELITE WIFI6E ICE Micro-ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AORUS ELITE",
+   "category": "mobo",
+   "part_number": "B850M A ELT WF6E ICE",
+   "upc": "889523046081",
+   "launch_price": null,
+   "week_low": 168.99,
+   "week_high": 187.99,
+   "week_open": 168.99,
+   "week_close": 187.99,
+   "typical_price_end": 195.485,
+   "prev_week_close": 168.99,
+   "change_vs_prev_week_pct": 11.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 13,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-b850m-aorus-elite-wifi6e-ice-micro-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-01",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-02",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-03",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 187.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-05",
+     "low": 187.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 11
+    },
+    {
+     "date": "2026-12-06",
+     "low": 187.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 13
+    }
+   ]
+  },
+  {
+   "rank": 30,
+   "product_id": 30053,
+   "name": "ASUS ROG MAXIMUS Z890 HERO ATX LGA1851",
+   "maker": "ASUS",
+   "model": "ROG MAXIMUS",
+   "category": "mobo",
+   "part_number": "ROG MAXIMUS Z890 HERO",
+   "upc": "197105747227",
+   "launch_price": null,
+   "week_low": 357.99,
+   "week_high": 449.2,
+   "week_open": 358.99,
+   "week_close": 446.08,
+   "typical_price_end": 449.99,
+   "prev_week_close": 358.99,
+   "change_vs_prev_week_pct": 24.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-rog-maximus-z890-hero-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 358.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-01",
+     "low": 357.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-02",
+     "low": 357.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 357.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 449.2,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-05",
+     "low": 446.68,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-06",
+     "low": 446.08,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 31,
+   "product_id": 30094,
+   "name": "ASUS PRIME B860M-A WIFI-CSM Micro-ATX LGA1851",
+   "maker": "ASUS",
+   "model": "PRIME",
+   "category": "mobo",
+   "part_number": "PRIME B860M-A WIFI-CSM",
+   "upc": "197105806290",
+   "launch_price": null,
+   "week_low": 161.99,
+   "week_high": 164.99,
+   "week_open": 164.99,
+   "week_close": 161.99,
+   "typical_price_end": 165.99,
+   "prev_week_close": 164.99,
+   "change_vs_prev_week_pct": -1.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 6,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-prime-b860m-a-wifi-csm-micro-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 10
+    },
+    {
+     "date": "2026-12-01",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-02",
+     "low": 162.94,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-03",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-04",
+     "low": 161.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-05",
+     "low": 161.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-06",
+     "low": 161.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 6
+    }
+   ]
+  },
+  {
+   "rank": 32,
+   "product_id": 31074,
+   "name": "Gigabyte Z890M AORUS ELITE WF7 ICE Micro-ATX LGA1851",
+   "maker": "Gigabyte",
+   "model": "AORUS ELITE",
+   "category": "mobo",
+   "part_number": "Z890M AORUS ELITE WIFI7 ICE",
+   "upc": "889523045633",
+   "launch_price": null,
+   "week_low": 208.99,
+   "week_high": 209.99,
+   "week_open": 208.99,
+   "week_close": 208.99,
+   "typical_price_end": 209.99,
+   "prev_week_close": 208.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-z890m-aorus-elite-wf7-ice-micro-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-06",
+     "low": 208.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 33,
+   "product_id": 31269,
+   "name": "ASUS Pro WS W890E-SAGE SE LGA4710",
+   "maker": "ASUS",
+   "model": "Pro WS",
+   "category": "mobo",
+   "part_number": "PROWS W890E-SSE",
+   "upc": "199291389373",
+   "launch_price": null,
+   "week_low": 1109.99,
+   "week_high": 1169.99,
+   "week_open": 1109.99,
+   "week_close": 1169.99,
+   "typical_price_end": 1229.49,
+   "prev_week_close": 1109.99,
+   "change_vs_prev_week_pct": 5.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-w890e-sage-pro-ws-se-lga4710",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 1109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 1109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 1109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 1168.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 1169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 1169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 1169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 34,
+   "product_id": 31296,
+   "name": "ASUS PRIME B850-PLUS WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "PRIME",
+   "category": "mobo",
+   "part_number": "PRIME B850-PLUS WIFI",
+   "upc": "197105931503",
+   "launch_price": null,
+   "week_low": 185.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 185.99,
+   "typical_price_end": 193.49,
+   "prev_week_close": 199.99,
+   "change_vs_prev_week_pct": -7.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-b850-plus-prime-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 186.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 186.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 185.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 185.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 185.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 35,
+   "product_id": 31297,
+   "name": "MSI PRO X870-P WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO X870-P WIFI",
+   "upc": "824142380987",
+   "launch_price": null,
+   "week_low": 189.99,
+   "week_high": 189.99,
+   "week_open": 189.99,
+   "week_close": 189.99,
+   "typical_price_end": 229.95,
+   "prev_week_close": 189.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/msi-x870-p-pro-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-05",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-06",
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 36,
+   "product_id": 31451,
+   "name": "ASUS TUF GAMING X870-PLUS WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING X870-PLUS WIFI",
+   "upc": "197105723603",
+   "launch_price": null,
+   "week_low": 235.93,
+   "week_high": 237.0,
+   "week_open": 237.0,
+   "week_close": 235.93,
+   "typical_price_end": 243.49,
+   "prev_week_close": 237.0,
+   "change_vs_prev_week_pct": -0.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-x870-plus-tuf-gaming-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 237.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 236.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 236.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 236.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 236.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 235.93,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 235.93,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 37,
+   "product_id": 31456,
+   "name": "ASUS ROG CROSSHAIR X870E HERO BTF ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG CROSSHAIR",
+   "category": "mobo",
+   "part_number": "ROG CROSSHAIR X870E HERO BTF",
+   "upc": "199291227095",
+   "launch_price": null,
+   "week_low": 627.99,
+   "week_high": 747.99,
+   "week_open": 627.99,
+   "week_close": 747.99,
+   "typical_price_end": 759.99,
+   "prev_week_close": 627.99,
+   "change_vs_prev_week_pct": 19.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/asus-x870e-rog-crosshair-hero-btf-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 627.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 627.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 627.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 627.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 747.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 747.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 747.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 38,
+   "product_id": 31480,
+   "name": "ASUS PRIME X870-P WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "PRIME",
+   "category": "mobo",
+   "part_number": "PRIME X870-P WIFI",
+   "upc": "197105718142",
+   "launch_price": null,
+   "week_low": 230.04,
+   "week_high": 239.99,
+   "week_open": 239.99,
+   "week_close": 230.04,
+   "typical_price_end": 235.015,
+   "prev_week_close": 239.99,
+   "change_vs_prev_week_pct": -4.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-x870-p-prime-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 239.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 232.56,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 232.56,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 230.04,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-06",
+     "low": 230.04,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 39,
+   "product_id": 29915,
+   "name": "ASUS PRO WS TRX50-SAGE WIFI sTR5",
+   "maker": "ASUS",
+   "model": "Pro WS",
+   "category": "mobo",
+   "part_number": "PRO WS TRX50-SAGE WIFI",
+   "upc": "197105402720",
+   "launch_price": null,
+   "week_low": 849.99,
+   "week_high": 849.99,
+   "week_open": 849.99,
+   "week_close": 849.99,
+   "typical_price_end": 852.99,
+   "prev_week_close": 849.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-pro-ws-trx50-sage-wifi-str5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-01",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-02",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-03",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-04",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-05",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-06",
+     "low": 849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 40,
+   "product_id": 31193,
+   "name": "ASUS ROG Crosshair X870E Glacial E-ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG CROSSHAIR",
+   "category": "mobo",
+   "part_number": "ROG CROSSHAIR X870E GLACIAL",
+   "upc": "199291392045",
+   "launch_price": null,
+   "week_low": 1299.99,
+   "week_high": 1299.99,
+   "week_open": 1299.99,
+   "week_close": 1299.99,
+   "typical_price_end": 1299.99,
+   "prev_week_close": 1299.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 2,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-rog-crosshair-x870e-glacial-e-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 1299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-01",
+     "low": 1299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-02",
+     "low": 1299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 1299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-04",
+     "low": 1299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-05",
+     "low": 1299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-06",
+     "low": 1299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    }
+   ]
+  },
+  {
+   "rank": 41,
+   "product_id": 29921,
+   "name": "ASUS B650E MAX GAMING WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "MAX GAMING",
+   "category": "mobo",
+   "part_number": "B650E MAX GAMING WIFI",
+   "upc": "197105932449",
+   "launch_price": null,
+   "week_low": 163.03,
+   "week_high": 164.99,
+   "week_open": 164.99,
+   "week_close": 163.03,
+   "typical_price_end": 164.99,
+   "prev_week_close": 161.09,
+   "change_vs_prev_week_pct": 1.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-b650e-max-gaming-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 163.03,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 163.03,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 42,
+   "product_id": 29929,
+   "name": "Gigabyte B550 AORUS ELITE AX V2 ATX AM4",
+   "maker": "Gigabyte",
+   "model": "AORUS ELITE",
+   "category": "mobo",
+   "part_number": "B550AORUS ELITE AXV2",
+   "upc": "889523023969",
+   "launch_price": null,
+   "week_low": 164.99,
+   "week_high": 167.99,
+   "week_open": 165.99,
+   "week_close": 165.99,
+   "typical_price_end": 168.98,
+   "prev_week_close": 167.99,
+   "change_vs_prev_week_pct": -1.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-b550-aorus-elite-ax-v2-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 165.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-01",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-02",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 164.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 167.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 165.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 165.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 43,
+   "product_id": 29951,
+   "name": "Gigabyte X870E AORUS PRO X3D ICE ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AORUS PRO",
+   "category": "mobo",
+   "part_number": "X870E AORUS PRO X3D ICE",
+   "upc": "889523053164",
+   "launch_price": null,
+   "week_low": 329.99,
+   "week_high": 369.99,
+   "week_open": 368.99,
+   "week_close": 329.99,
+   "typical_price_end": 368.99,
+   "prev_week_close": 368.99,
+   "change_vs_prev_week_pct": -10.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 17,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-x870e-aorus-pro-x3d-ice-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 368.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-01",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 369.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-03",
+     "low": 369.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-04",
+     "low": 329.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-05",
+     "low": 329.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-06",
+     "low": 329.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 17
+    }
+   ]
+  },
+  {
+   "rank": 44,
+   "product_id": 29970,
+   "name": "MSI MAG X870E TOMAHAWK MAX WIFI PZ ATX AM5",
+   "maker": "MSI",
+   "model": "MAG",
+   "category": "mobo",
+   "part_number": "MAG X870E TOMAHAWK MAX WIFI PZ",
+   "upc": "824142443835",
+   "launch_price": null,
+   "week_low": 298.99,
+   "week_high": 313.99,
+   "week_open": 313.99,
+   "week_close": 298.99,
+   "typical_price_end": 299.99,
+   "prev_week_close": 313.99,
+   "change_vs_prev_week_pct": -4.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 15,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-mag-x870e-tomahawk-max-wifi-pz-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 313.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-01",
+     "low": 299.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-02",
+     "low": 299.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-03",
+     "low": 299.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-04",
+     "low": 298.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-05",
+     "low": 298.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-06",
+     "low": 298.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 15
+    }
+   ]
+  },
+  {
+   "rank": 45,
+   "product_id": 29975,
+   "name": "Gigabyte X870E AERO X3D DARK WOOD ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AERO",
+   "category": "mobo",
+   "part_number": "X870E AERO X DK WOOD",
+   "upc": "889523058398",
+   "launch_price": null,
+   "week_low": 490.99,
+   "week_high": 496.99,
+   "week_open": 496.55,
+   "week_close": 490.99,
+   "typical_price_end": 490.99,
+   "prev_week_close": 496.99,
+   "change_vs_prev_week_pct": -1.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/gigabyte-x870e-aero-x3d-dark-wood-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 496.55,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 496.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 494.03,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 491.51,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 490.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 490.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 490.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 46,
+   "product_id": 30004,
+   "name": "Gigabyte B550 EAGLE WIFI6 ATX AM4",
+   "maker": "Gigabyte",
+   "model": "EAGLE",
+   "category": "mobo",
+   "part_number": "B550 Eagle WIFI6",
+   "upc": "889523047262",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 109.99,
+   "week_open": 99.99,
+   "week_close": 109.99,
+   "typical_price_end": 109.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 10.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b550-eagle-wifi6-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 47,
+   "product_id": 30029,
+   "name": "Gigabyte B850 AORUS STEALTH ICE ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AORUS STEALTH",
+   "category": "mobo",
+   "part_number": "B850 AORUS STEALTH ICE",
+   "upc": "889523051290",
+   "launch_price": null,
+   "week_low": 264.99,
+   "week_high": 264.99,
+   "week_open": 264.99,
+   "week_close": 264.99,
+   "typical_price_end": 264.99,
+   "prev_week_close": 264.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/gigabyte-b850-aorus-stealth-ice-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 264.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 264.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 264.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 264.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 264.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 264.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 264.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 48,
+   "product_id": 30057,
+   "name": "Gigabyte Z890 AORUS MASTER ATX LGA1851",
+   "maker": "Gigabyte",
+   "model": "AORUS MASTER",
+   "category": "mobo",
+   "part_number": "Z890 AORUS MASTER",
+   "upc": "889523045107",
+   "launch_price": null,
+   "week_low": 288.99,
+   "week_high": 328.36,
+   "week_open": 288.99,
+   "week_close": 325.99,
+   "typical_price_end": 327.97,
+   "prev_week_close": 288.99,
+   "change_vs_prev_week_pct": 12.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 20,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-z890-aorus-master-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 320.0,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-02",
+     "low": 328.36,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-03",
+     "low": 328.3,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-04",
+     "low": 325.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-05",
+     "low": 325.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-06",
+     "low": 325.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    }
+   ]
+  },
+  {
+   "rank": 49,
+   "product_id": 31273,
+   "name": "Gigabyte B850 AI Top ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AI TOP",
+   "category": "mobo",
+   "part_number": "B850AITOP",
+   "upc": "889523045893",
+   "launch_price": null,
+   "week_low": 338.99,
+   "week_high": 338.99,
+   "week_open": 338.99,
+   "week_close": 338.99,
+   "typical_price_end": 342.99,
+   "prev_week_close": 338.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 22,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b850-ai-top-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 338.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 338.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-02",
+     "low": 338.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-03",
+     "low": 338.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-04",
+     "low": 338.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-05",
+     "low": 338.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-06",
+     "low": 338.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    }
+   ]
+  },
+  {
+   "rank": 50,
+   "product_id": 31325,
+   "name": "ASRock X870 Riptide WiFi ATX AM5",
+   "maker": "ASRock",
+   "model": "Phantom Gaming",
+   "category": "mobo",
+   "part_number": "X870 Riptide WiFi",
+   "upc": "4710483949357",
+   "launch_price": null,
+   "week_low": 178.99,
+   "week_high": 178.99,
+   "week_open": 178.99,
+   "week_close": 178.99,
+   "typical_price_end": 179.99,
+   "prev_week_close": 178.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asrock-x870-riptide-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-02",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-04",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-05",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-06",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 51,
+   "product_id": 31386,
+   "name": "Gigabyte B550M DS3H AC R2 Micro-ATX AM4",
+   "maker": "Gigabyte",
+   "model": null,
+   "category": "mobo",
+   "part_number": "B550MDS3HACR2",
+   "upc": "889523048641",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b550m-ds3h-ac-r2-micro-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 52,
+   "product_id": 31454,
+   "name": "ASUS ROG STRIX X870-A GAMING WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX X870-A GAMING WIFI",
+   "upc": "197105737853",
+   "launch_price": null,
+   "week_low": 279.99,
+   "week_high": 299.99,
+   "week_open": 279.99,
+   "week_close": 299.48,
+   "typical_price_end": 299.99,
+   "prev_week_close": 279.99,
+   "change_vs_prev_week_pct": 7.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-x870-a-rog-strix-gaming-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 297.08,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 299.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 299.48,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 53,
+   "product_id": 29957,
+   "name": "MSI MAG B850 GAMING PLUS MAX WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "MAG",
+   "category": "mobo",
+   "part_number": "MAG B850 GAMING PLUS MAX WIFI",
+   "upc": "824142449363",
+   "launch_price": null,
+   "week_low": 179.99,
+   "week_high": 207.99,
+   "week_open": 207.99,
+   "week_close": 179.99,
+   "typical_price_end": 209.98,
+   "prev_week_close": 207.99,
+   "change_vs_prev_week_pct": -13.5,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 23,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/msi-mag-b850-gaming-plus-max-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 207.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 207.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-02",
+     "low": 207.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 207.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 207.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 207.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 179.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    }
+   ]
+  },
+  {
+   "rank": 54,
+   "product_id": 30009,
+   "name": "Gigabyte B650M GAMING PLUS WIFI Micro-ATX AM5",
+   "maker": "Gigabyte",
+   "model": "GAMING",
+   "category": "mobo",
+   "part_number": "B650M GAMING PLUS WIFI",
+   "upc": "889523042793",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 129.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 6,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b650m-gaming-plus-wifi-micro-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
+    }
+   ]
+  },
+  {
+   "rank": 55,
+   "product_id": 29945,
+   "name": "ASUS TUF GAMING B650E-PLUS WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING B650E-PLUS WIFI",
+   "upc": "197105995482",
+   "launch_price": null,
+   "week_low": 132.99,
+   "week_high": 132.99,
+   "week_open": 132.99,
+   "week_close": 132.99,
+   "typical_price_end": 132.99,
+   "prev_week_close": 132.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-b650e-plus-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 132.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-01",
+     "low": 132.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-02",
+     "low": 132.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 132.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 132.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 132.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-06",
+     "low": 132.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 56,
+   "product_id": 29946,
+   "name": "MSI PRO B850-V EVO WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO B850-V EVO WIFI",
+   "upc": "824142455326",
+   "launch_price": null,
+   "week_low": 178.99,
+   "week_high": 178.99,
+   "week_open": 178.99,
+   "week_close": 178.99,
+   "typical_price_end": 180.485,
+   "prev_week_close": 178.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 24,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-pro-b850-v-evo-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-02",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 24
+    }
+   ]
+  },
+  {
+   "rank": 57,
+   "product_id": 30027,
+   "name": "MSI PRO B850M-A WIFI Micro-ATX AM5",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO B850M-A WIFI",
+   "upc": "824142425459",
+   "launch_price": null,
+   "week_low": 159.99,
+   "week_high": 159.99,
+   "week_open": 159.99,
+   "week_close": 159.99,
+   "typical_price_end": 169.99,
+   "prev_week_close": 159.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 19,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/msi-pro-b850m-a-wifi-micro-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-02",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-03",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-04",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-06",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 19
+    }
+   ]
+  },
+  {
+   "rank": 58,
+   "product_id": 32642,
+   "name": "MSI PRO H610M-G WIFI DDR4 Micro-ATX LGA1700",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO H610M-G WIFI DDR4",
+   "upc": "824142299081",
+   "launch_price": null,
+   "week_low": 85.35,
+   "week_high": 107.99,
+   "week_open": 85.35,
+   "week_close": 107.99,
+   "typical_price_end": 112.49,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 20.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/msi-pro-h610m-g-wifi-ddr4-micro-atx-lga1700",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 85.35,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 106.91,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 105.36,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 107.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 107.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 107.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 107.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 59,
+   "product_id": 30002,
+   "name": "MSI B550 GAMING WIFI6E ATX AM4",
+   "maker": "MSI",
+   "model": null,
+   "category": "mobo",
+   "part_number": "B550 GAMING WIFI6E",
+   "upc": "824142464649",
+   "launch_price": null,
+   "week_low": 98.99,
+   "week_high": 119.99,
+   "week_open": 98.99,
+   "week_close": 109.99,
+   "typical_price_end": 114.99,
+   "prev_week_close": 98.99,
+   "change_vs_prev_week_pct": 11.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 15,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/msi-b550-gaming-wifi6e-sata-6gbs-1g-lan-m2-wi-fi-6e-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 98.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 98.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 98.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-03",
+     "low": 98.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-04",
+     "low": 119.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-05",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    },
+    {
+     "date": "2026-12-06",
+     "low": 109.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    }
+   ]
+  },
+  {
+   "rank": 60,
+   "product_id": 30005,
+   "name": "ASUS ROG STRIX X870E-E GAMING WIFI7 NEO ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX X870E-E GAMING WIFI7 NEO",
+   "upc": "199291407947",
+   "launch_price": null,
+   "week_low": 553.34,
+   "week_high": 599.99,
+   "week_open": 553.34,
+   "week_close": 599.99,
+   "typical_price_end": 599.99,
+   "prev_week_close": 556.82,
+   "change_vs_prev_week_pct": 7.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/asus-rog-strix-x870e-e-gaming-wifi7-neo-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 553.34,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-01",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-02",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-03",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-04",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-05",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-06",
+     "low": 599.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    }
+   ]
+  },
+  {
+   "rank": 61,
+   "product_id": 30025,
+   "name": "MSI MAG X870E TOMAHAWK MAX WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "MAG",
+   "category": "mobo",
+   "part_number": "MAG X870E TOMAHAWK MAX WIFI",
+   "upc": "824142449004",
+   "launch_price": null,
+   "week_low": 289.99,
+   "week_high": 323.99,
+   "week_open": 289.99,
+   "week_close": 323.99,
+   "typical_price_end": 326.99,
+   "prev_week_close": 289.99,
+   "change_vs_prev_week_pct": 11.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 11,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-mag-x870e-tomahawk-max-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 289.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-01",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-03",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 14
+    },
+    {
+     "date": "2026-12-04",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 13
+    },
+    {
+     "date": "2026-12-05",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 12
+    },
+    {
+     "date": "2026-12-06",
+     "low": 323.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 11
+    }
+   ]
+  },
+  {
+   "rank": 62,
+   "product_id": 30087,
+   "name": "MSI PRO H610M-G DDR4 Micro-ATX LGA1700",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO H610M-G DDR4",
+   "upc": "824142278789",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 104.02,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/msi-pro-h610m-g-ddr4-micro-atx-lga1700",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 63,
+   "product_id": 30088,
+   "name": "Gigabyte B860M AORUS ELITE WIFI6E ICE Micro-ATX LGA1851",
+   "maker": "Gigabyte",
+   "model": "AORUS ELITE",
+   "category": "mobo",
+   "part_number": "B860M A ELT WF6E ICE",
+   "upc": "889523046548",
+   "launch_price": null,
+   "week_low": 158.99,
+   "week_high": 169.99,
+   "week_open": 158.99,
+   "week_close": 168.99,
+   "typical_price_end": 169.49,
+   "prev_week_close": 158.99,
+   "change_vs_prev_week_pct": 6.3,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 15,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b860m-aorus-elite-wifi6e-ice-micro-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 158.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-03",
+     "low": 169.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-04",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-06",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 15
+    }
+   ]
+  },
+  {
+   "rank": 64,
+   "product_id": 30097,
+   "name": "Gigabyte B860M EAGLE PLUS WIFI6E Micro-ATX LGA1851",
+   "maker": "Gigabyte",
+   "model": "EAGLE",
+   "category": "mobo",
+   "part_number": "B860M EAGLE P WIFI6E",
+   "upc": "889523046371",
+   "launch_price": null,
+   "week_low": 138.99,
+   "week_high": 139.99,
+   "week_open": 138.99,
+   "week_close": 138.99,
+   "typical_price_end": 139.49,
+   "prev_week_close": 138.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 21,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b860m-eagle-plus-wifi6e-micro-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-01",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-02",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-03",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-04",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    },
+    {
+     "date": "2026-12-05",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-06",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 21
+    }
+   ]
+  },
+  {
+   "rank": 65,
+   "product_id": 30459,
+   "name": "ASUS Z890 AYW GAMING WIFI W ATX LGA1851",
+   "maker": "ASUS",
+   "model": "AYW",
+   "category": "mobo",
+   "part_number": "Z890 AYW GAMING WIFI W",
+   "upc": "197105752115",
+   "launch_price": null,
+   "week_low": 203.55,
+   "week_high": 209.99,
+   "week_open": 209.99,
+   "week_close": 203.55,
+   "typical_price_end": 204.27,
+   "prev_week_close": 209.99,
+   "change_vs_prev_week_pct": -3.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-z890-ayw-gaming-wifi-w-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-01",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 209.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-03",
+     "low": 204.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-04",
+     "low": 204.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-05",
+     "low": 204.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-06",
+     "low": 203.55,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 66,
+   "product_id": 30962,
+   "name": "ASUS TUF GAMING B850-E WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING B850-E WIFI",
+   "upc": "192876915141",
+   "launch_price": null,
+   "week_low": 229.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 229.99,
+   "typical_price_end": 234.99,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-b850-e-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-01",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-02",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-03",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 229.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 67,
+   "product_id": 31389,
+   "name": "Gigabyte B650 Gaming X AX V2 ATX AM5",
+   "maker": "Gigabyte",
+   "model": "GAMING X",
+   "category": "mobo",
+   "part_number": "B650 GAMING X AX V2",
+   "upc": "889523041376",
+   "launch_price": null,
+   "week_low": 184.32,
+   "week_high": 196.08,
+   "week_open": 196.08,
+   "week_close": 184.32,
+   "typical_price_end": 184.655,
+   "prev_week_close": 196.09,
+   "change_vs_prev_week_pct": -6.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 26,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-b650-gaming-x-ax-v2-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 196.08,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 184.32,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 184.32,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 184.32,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 184.32,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 184.32,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 184.32,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
+    }
+   ]
+  },
+  {
+   "rank": 68,
+   "product_id": 31460,
+   "name": "Gigabyte B860 DS3H WIFI6E ATX LGA1851",
+   "maker": "Gigabyte",
+   "model": null,
+   "category": "mobo",
+   "part_number": "B860DS3HWIFI6E",
+   "upc": "889523046326",
+   "launch_price": null,
+   "week_low": 153.56,
+   "week_high": 153.61,
+   "week_open": 153.57,
+   "week_close": 153.61,
+   "typical_price_end": 156.8,
+   "prev_week_close": 153.7,
+   "change_vs_prev_week_pct": -0.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-b860-ds3h-wifi6e-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 153.57,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    },
+    {
+     "date": "2026-12-01",
+     "low": 153.56,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-02",
+     "low": 153.56,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-03",
+     "low": 153.56,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 153.61,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-05",
+     "low": 153.61,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 153.61,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 4
+    }
+   ]
+  },
+  {
+   "rank": 69,
+   "product_id": 29924,
+   "name": "ASUS TUF GAMING X870-PRO WIFI7 W NEO ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "90MB1NY0-M0VAY0",
+   "upc": "199291425248",
+   "launch_price": null,
+   "week_low": 305.99,
+   "week_high": 307.99,
+   "week_open": 307.99,
+   "week_close": 305.99,
+   "typical_price_end": 328.49,
+   "prev_week_close": 307.99,
+   "change_vs_prev_week_pct": -0.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-x870-pro-wifi7-w-neo-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 307.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 306.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 306.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 306.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 305.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 305.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 305.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 70,
+   "product_id": 29941,
+   "name": "Gigabyte B850M GAMING X WIFI6E Micro-ATX AM5",
+   "maker": "Gigabyte",
+   "model": "GAMING X",
+   "category": "mobo",
+   "part_number": "B850M GAMING X WF6E",
+   "upc": "889523046166",
+   "launch_price": null,
+   "week_low": 148.99,
+   "week_high": 159.99,
+   "week_open": 148.99,
+   "week_close": 159.99,
+   "typical_price_end": 169.99,
+   "prev_week_close": 148.99,
+   "change_vs_prev_week_pct": 7.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 17,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b850m-gaming-x-wifi6e-micro-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 148.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-01",
+     "low": 148.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-02",
+     "low": 148.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-03",
+     "low": 148.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-04",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-05",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-06",
+     "low": 159.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 17
+    }
+   ]
+  },
+  {
+   "rank": 71,
+   "product_id": 29944,
+   "name": "ASUS ROG STRIX B850-F GAMING WIFI7 NEO ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG Strix B850-F GAMING WIFI7 NEO",
+   "upc": "199291434905",
+   "launch_price": null,
+   "week_low": 309.72,
+   "week_high": 319.99,
+   "week_open": 309.72,
+   "week_close": 319.99,
+   "typical_price_end": 319.99,
+   "prev_week_close": 299.99,
+   "change_vs_prev_week_pct": 6.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/asus-rog-strix-b850-f-gaming-wifi7-neo-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 309.72,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 319.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 319.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 319.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 319.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 319.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 319.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 72,
+   "product_id": 29981,
+   "name": "MSI MPG X870E CARBON WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "MPG",
+   "category": "mobo",
+   "part_number": "MPG X870E CARBON WIFI",
+   "upc": "824142382219",
+   "launch_price": null,
+   "week_low": 368.99,
+   "week_high": 379.99,
+   "week_open": 368.99,
+   "week_close": 379.99,
+   "typical_price_end": 389.99,
+   "prev_week_close": 368.99,
+   "change_vs_prev_week_pct": 3.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 17,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/msi-mpg-x870e-carbon-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 368.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-01",
+     "low": 368.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 16
+    },
+    {
+     "date": "2026-12-02",
+     "low": 368.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-03",
+     "low": 368.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-04",
+     "low": 379.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-05",
+     "low": 379.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-06",
+     "low": 379.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 6,
+     "shops_in_stock": 17
+    }
+   ]
+  },
+  {
+   "rank": 73,
+   "product_id": 29985,
+   "name": "ASUS TUF GAMING B550-PLUS WIFI II ATX AM4",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING B550-PLUS WIFI II",
+   "upc": "195553338516",
+   "launch_price": null,
+   "week_low": 118.99,
+   "week_high": 118.99,
+   "week_open": 118.99,
+   "week_close": 118.99,
+   "typical_price_end": 119.99,
+   "prev_week_close": 118.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 29,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-b550-plus-wifi-ii-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 118.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-01",
+     "low": 118.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-02",
+     "low": 118.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 8
+    },
+    {
+     "date": "2026-12-03",
+     "low": 118.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 9
+    },
+    {
+     "date": "2026-12-04",
+     "low": 118.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-05",
+     "low": 118.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 118.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    }
+   ]
+  },
+  {
+   "rank": 74,
+   "product_id": 29990,
+   "name": "Gigabyte X870 AORUS ELITE WIFI7 ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AORUS ELITE",
+   "category": "mobo",
+   "part_number": "X870 AORUS ELITE WIFI7",
+   "upc": "889523045213",
+   "launch_price": null,
+   "week_low": 228.99,
+   "week_high": 249.99,
+   "week_open": 228.99,
+   "week_close": 248.99,
+   "typical_price_end": 249.99,
+   "prev_week_close": 228.99,
+   "change_vs_prev_week_pct": 8.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 32,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-x870-aorus-elite-wifi7-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 228.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-01",
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-02",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-03",
+     "low": 249.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-04",
+     "low": 248.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-05",
+     "low": 248.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 248.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    }
+   ]
+  },
+  {
+   "rank": 75,
+   "product_id": 30105,
+   "name": "MSI PRO B760M-P DDR4 Micro-ATX LGA1700",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "PRO B760M-P DDR4",
+   "upc": "824142308240",
+   "launch_price": null,
+   "week_low": 108.99,
+   "week_high": 108.99,
+   "week_open": 108.99,
+   "week_close": 108.99,
+   "typical_price_end": 109.99,
+   "prev_week_close": 108.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-pro-b760m-p-ddr4-micro-atx-lga1700",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-01",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-02",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-03",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-04",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-05",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 108.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 76,
+   "product_id": 31275,
+   "name": "ASRock WRX90 WS EVO sTR5",
+   "maker": "ASRock",
+   "model": "WS",
+   "category": "mobo",
+   "part_number": "WRX90 WS EVO",
+   "upc": "4710483945199",
+   "launch_price": null,
+   "week_low": 1099.99,
+   "week_high": 1099.99,
+   "week_open": 1099.99,
+   "week_close": 1099.99,
+   "typical_price_end": 1099.99,
+   "prev_week_close": 1099.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asrock-wrx90-ws-evo-str5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 1099.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-01",
+     "low": 1099.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-02",
+     "low": 1099.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-03",
+     "low": 1099.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-04",
+     "low": 1099.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-05",
+     "low": 1099.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    },
+    {
+     "date": "2026-12-06",
+     "low": 1099.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 77,
+   "product_id": 31463,
+   "name": "ASUS ROG STRIX X870-I GAMING WIFI Mini-ITX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX X870-I GAMING WIFI",
+   "upc": "197105740303",
+   "launch_price": null,
+   "week_low": 349.99,
+   "week_high": 349.99,
+   "week_open": 349.99,
+   "week_close": 349.99,
+   "typical_price_end": 349.99,
+   "prev_week_close": 349.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 3,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-strix-x870-i-gaming-wifi-mini-itx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-01",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-02",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-03",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-04",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-05",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-06",
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 3
+    }
+   ]
+  },
+  {
+   "rank": 78,
+   "product_id": 29943,
+   "name": "Gigabyte A520M S2H Micro-ATX AM4",
+   "maker": "Gigabyte",
+   "model": null,
+   "category": "mobo",
+   "part_number": "A520M S2H",
+   "upc": "889523023594",
+   "launch_price": null,
+   "week_low": 71.99,
+   "week_high": 86.99,
+   "week_open": 86.99,
+   "week_close": 71.99,
+   "typical_price_end": 75.485,
+   "prev_week_close": 86.99,
+   "change_vs_prev_week_pct": -17.2,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-a520m-s2h-micro-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 86.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 71.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 71.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 71.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 71.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 71.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 71.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 79,
+   "product_id": 29978,
+   "name": "Gigabyte X870 AORUS STEALTH ICE ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AORUS STEALTH",
+   "category": "mobo",
+   "part_number": "X870 AORUS STEALTH ICE",
+   "upc": "889523051276",
+   "launch_price": null,
+   "week_low": 309.99,
+   "week_high": 309.99,
+   "week_open": 309.99,
+   "week_close": 309.99,
+   "typical_price_end": 309.99,
+   "prev_week_close": 309.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 19,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-x870-aorus-stealth-ice-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 309.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-01",
+     "low": 309.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-02",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-03",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-04",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 17
+    },
+    {
+     "date": "2026-12-05",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-06",
+     "low": 309.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 19
+    }
+   ]
+  },
+  {
+   "rank": 80,
+   "product_id": 29989,
+   "name": "ASUS ROG STRIX X870E-E GAMING WIFI ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "ROG STRIX X870E-E GAMING WIFI",
+   "upc": "197105724167",
+   "launch_price": null,
+   "week_low": 351.99,
+   "week_high": 399.99,
+   "week_open": 351.99,
+   "week_close": 399.99,
+   "typical_price_end": 409.99,
+   "prev_week_close": 351.99,
+   "change_vs_prev_week_pct": 13.6,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/asus-rog-strix-x870e-e-gaming-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 351.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 373.49,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 399.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 81,
+   "product_id": 30039,
+   "name": "MSI A520M-A PRO Micro-ATX AM4",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "A520M-A PRO",
+   "upc": "824142224007",
+   "launch_price": null,
+   "week_low": 69.99,
+   "week_high": 69.99,
+   "week_open": 69.99,
+   "week_close": 69.99,
+   "typical_price_end": 69.99,
+   "prev_week_close": 69.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 34,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-a520m-a-pro-micro-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-01",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-02",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-03",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-04",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-05",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 35
+    },
+    {
+     "date": "2026-12-06",
+     "low": 69.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 34
+    }
+   ]
+  },
+  {
+   "rank": 82,
+   "product_id": 30059,
+   "name": "ASUS Pro Q870I-C-CSM Mini-ITX LGA1851",
+   "maker": "ASUS",
+   "model": "Pro CSM",
+   "category": "mobo",
+   "part_number": "Pro Q870I-C-CSM",
+   "upc": "199291208858",
+   "launch_price": null,
+   "week_low": 219.99,
+   "week_high": 219.99,
+   "week_open": 219.99,
+   "week_close": 219.99,
+   "typical_price_end": 226.44,
+   "prev_week_close": 219.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/asus-pro-q870i-c-csm-mini-itx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 219.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 83,
+   "product_id": 30064,
+   "name": "MSI MAG Z890 TOMAHAWK WIFI II ATX LGA1851",
+   "maker": "MSI",
+   "model": "MAG",
+   "category": "mobo",
+   "part_number": "MAG Z890 TOMAHAWK WIFI II",
+   "upc": "824142456347",
+   "launch_price": null,
+   "week_low": 219.99,
+   "week_high": 219.99,
+   "week_open": 219.99,
+   "week_close": 219.99,
+   "typical_price_end": 229.99,
+   "prev_week_close": 219.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 23,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/msi-mag-z890-tomahawk-wifi-ii-gaming-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-03",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-05",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    },
+    {
+     "date": "2026-12-06",
+     "low": 219.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 23
+    }
+   ]
+  },
+  {
+   "rank": 84,
+   "product_id": 30406,
+   "name": "Gigabyte Z890 AORUS PRO ICE ATX LGA1851",
+   "maker": "Gigabyte",
+   "model": "AORUS PRO",
+   "category": "mobo",
+   "part_number": "Z890 AORUS PRO ICE",
+   "upc": "889523045084",
+   "launch_price": null,
+   "week_low": 378.26,
+   "week_high": 386.26,
+   "week_open": 383.95,
+   "week_close": 378.26,
+   "typical_price_end": 389.125,
+   "prev_week_close": 383.53,
+   "change_vs_prev_week_pct": -1.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-z890-aorus-pro-ice-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 383.95,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 386.14,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 386.18,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-03",
+     "low": 386.21,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 386.21,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-05",
+     "low": 386.26,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 378.26,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 85,
+   "product_id": 31969,
+   "name": "ASUS PRO H810M-CT-CSM Micro-ATX LGA1851",
+   "maker": "ASUS",
+   "model": "Pro CSM",
+   "category": "mobo",
+   "part_number": "90MB1MMM-MVAAYC",
+   "upc": "199291116146",
+   "launch_price": null,
+   "week_low": 139.99,
+   "week_high": 142.98,
+   "week_open": 142.98,
+   "week_close": 139.99,
+   "typical_price_end": 140.985,
+   "prev_week_close": 142.98,
+   "change_vs_prev_week_pct": -2.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/asus-pro-h810m-ct-csm-micro-atx-lga1851",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 142.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 142.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 142.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 141.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 141.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 139.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 139.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 0
+    }
+   ]
+  },
+  {
+   "rank": 86,
+   "product_id": 33936,
+   "name": "ASRock B650 PG LIGHTNING ATX AM5",
+   "maker": "ASRock",
+   "model": "Phantom Gaming",
+   "category": "mobo",
+   "part_number": "B650 PG LIGHTNING",
+   "upc": "4710483940910",
+   "launch_price": null,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 168.06,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/asrock-b650-pg-lightning-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-01",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-02",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-03",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-04",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-05",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    },
+    {
+     "date": "2026-12-06",
+     "low": 99.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 5
+    }
+   ]
+  },
+  {
+   "rank": 87,
+   "product_id": 29996,
+   "name": "MSI B550M PRO-VDH WIFI Micro-ATX AM4",
+   "maker": "MSI",
+   "model": "PRO",
+   "category": "mobo",
+   "part_number": "B550M PRO-VDH WIFI",
+   "upc": "824142219393",
+   "launch_price": null,
+   "week_low": 89.99,
+   "week_high": 89.99,
+   "week_open": 89.99,
+   "week_close": 89.99,
+   "typical_price_end": 99.99,
+   "prev_week_close": 89.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/msi-b550m-pro-vdh-wifi-micro-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-01",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-02",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-03",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-04",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-05",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 4
+    },
+    {
+     "date": "2026-12-06",
+     "low": 89.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 4
+    }
+   ]
+  },
+  {
+   "rank": 88,
+   "product_id": 30104,
+   "name": "MSI B760 GAMING PLUS WIFI ATX LGA1700",
+   "maker": "MSI",
+   "model": "GAMING PLUS",
+   "category": "mobo",
+   "part_number": "B760 GAMING PLUS WIFI",
+   "upc": "824142319420",
+   "launch_price": null,
+   "week_low": 139.99,
+   "week_high": 139.99,
+   "week_open": 139.99,
+   "week_close": 139.99,
+   "typical_price_end": 165.005,
+   "prev_week_close": 139.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 1,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/msi-b760-gaming-plus-wifi-atx-lga1700",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 139.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-01",
+     "low": 139.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-02",
+     "low": 139.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-03",
+     "low": 139.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 139.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 139.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-06",
+     "low": 139.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 1
+    }
+   ]
+  },
+  {
+   "rank": 89,
+   "product_id": 31361,
+   "name": "ASUS X870E-E ROG Strix Gaming R2/USBC WiFi ATX AM5",
+   "maker": "ASUS",
+   "model": "ROG STRIX",
+   "category": "mobo",
+   "part_number": "X870EEWFR2UBC",
+   "upc": "199291272057",
+   "launch_price": null,
+   "week_low": 529.99,
+   "week_high": 529.99,
+   "week_open": 529.99,
+   "week_close": 529.99,
+   "typical_price_end": 529.99,
+   "prev_week_close": 529.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 25,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-x870e-e-rog-strix-gaming-r2usbc-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 529.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-01",
+     "low": 529.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-02",
+     "low": 529.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 2
+    },
+    {
+     "date": "2026-12-03",
+     "low": 529.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-04",
+     "low": 529.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 1
+    },
+    {
+     "date": "2026-12-05",
+     "low": 529.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 18
+    },
+    {
+     "date": "2026-12-06",
+     "low": 529.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 25
+    }
+   ]
+  },
+  {
+   "rank": 90,
+   "product_id": 29913,
+   "name": "Gigabyte TRX50 AERO D E-ATX sTR5",
+   "maker": "Gigabyte",
+   "model": "AERO",
+   "category": "mobo",
+   "part_number": "TRX50 AERO D",
+   "upc": "889523040560",
+   "launch_price": null,
+   "week_low": 572.99,
+   "week_high": 572.99,
+   "week_open": 572.99,
+   "week_close": 572.99,
+   "typical_price_end": 573.99,
+   "prev_week_close": 572.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Newegg",
+   "url": "https://motherboards.live/motherboards/gigabyte-trx50-aero-d-e-atx-str5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 572.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 572.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-02",
+     "low": 572.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 572.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 572.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 572.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 572.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 91,
+   "product_id": 29956,
+   "name": "ASUS TUF GAMING B850-BTF WIFI W ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING B850-BTF WIFI W",
+   "upc": "197105941878",
+   "launch_price": null,
+   "week_low": 275.56,
+   "week_high": 279.99,
+   "week_open": 279.99,
+   "week_close": 279.99,
+   "typical_price_end": 281.555,
+   "prev_week_close": 279.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-b850-btf-wifi-w-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-02",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-03",
+     "low": 275.56,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-04",
+     "low": 278.08,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-05",
+     "low": 278.08,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 32
+    },
+    {
+     "date": "2026-12-06",
+     "low": 279.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    }
+   ]
+  },
+  {
+   "rank": 92,
+   "product_id": 29969,
+   "name": "Gigabyte A620I AX Mini-ITX AM5",
+   "maker": "Gigabyte",
+   "model": null,
+   "category": "mobo",
+   "part_number": "A620I AX",
+   "upc": "889523038376",
+   "launch_price": null,
+   "week_low": 138.99,
+   "week_high": 139.99,
+   "week_open": 138.99,
+   "week_close": 138.99,
+   "typical_price_end": 141.985,
+   "prev_week_close": 138.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-a620i-ax-mini-itx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 31
+    },
+    {
+     "date": "2026-12-01",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-02",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-03",
+     "low": 139.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-04",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-05",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-06",
+     "low": 138.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 93,
+   "product_id": 29976,
+   "name": "Gigabyte B850I AORUS PRO Mini-ITX AM5",
+   "maker": "Gigabyte",
+   "model": "AORUS PRO",
+   "category": "mobo",
+   "part_number": "B850I AORUS PRO",
+   "upc": "889523046364",
+   "launch_price": null,
+   "week_low": 288.99,
+   "week_high": 288.99,
+   "week_open": 288.99,
+   "week_close": 288.99,
+   "typical_price_end": 294.99,
+   "prev_week_close": 288.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 33,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-b850i-aorus-pro-mini-itx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-01",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-02",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-03",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-04",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-05",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    },
+    {
+     "date": "2026-12-06",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 33
+    }
+   ]
+  },
+  {
+   "rank": 94,
+   "product_id": 29997,
+   "name": "ASUS TUF GAMING X870E-PLUS WIFI7 ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING X870E-PLUS WIFI7",
+   "upc": "199291100343",
+   "launch_price": null,
+   "week_low": 288.99,
+   "week_high": 288.99,
+   "week_open": 288.99,
+   "week_close": 288.99,
+   "typical_price_end": 289.99,
+   "prev_week_close": 288.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 24,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-x870e-plus-wifi7-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-01",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-03",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-04",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 26
+    },
+    {
+     "date": "2026-12-05",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-06",
+     "low": 288.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 24
+    }
+   ]
+  },
+  {
+   "rank": 95,
+   "product_id": 30019,
+   "name": "Gigabyte X870E AERO X3D WOOD ATX AM5",
+   "maker": "Gigabyte",
+   "model": "AERO",
+   "category": "mobo",
+   "part_number": "X870E AERO X3D WOOD",
+   "upc": "889523056059",
+   "launch_price": null,
+   "week_low": 448.99,
+   "week_high": 449.99,
+   "week_open": 448.99,
+   "week_close": 448.99,
+   "typical_price_end": 449.99,
+   "prev_week_close": 448.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/gigabyte-x870e-aero-x3d-wood-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 448.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 449.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 449.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 449.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 448.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 448.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 448.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 96,
+   "product_id": 30020,
+   "name": "MSI B850 GAMING PLUS WIFI ATX AM5",
+   "maker": "MSI",
+   "model": "GAMING PLUS",
+   "category": "mobo",
+   "part_number": "B850 GAMING PLUS WIFI",
+   "upc": "824142392133",
+   "launch_price": null,
+   "week_low": 168.99,
+   "week_high": 178.99,
+   "week_open": 168.99,
+   "week_close": 178.99,
+   "typical_price_end": 184.99,
+   "prev_week_close": 168.99,
+   "change_vs_prev_week_pct": 5.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 20,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-b850-gaming-plus-wifi-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 20
+    },
+    {
+     "date": "2026-12-01",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-02",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-03",
+     "low": 168.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 24
+    },
+    {
+     "date": "2026-12-04",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
+     "shops_in_stock": 22
+    },
+    {
+     "date": "2026-12-05",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 19
+    },
+    {
+     "date": "2026-12-06",
+     "low": 178.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 20
+    }
+   ]
+  },
+  {
+   "rank": 97,
+   "product_id": 30023,
+   "name": "MSI MEG X870E GODLIKE E-ATX AM5",
+   "maker": "MSI",
+   "model": "MEG",
+   "category": "mobo",
+   "part_number": "MEG X870E GODLIKE",
+   "upc": "824142388747",
+   "launch_price": null,
+   "week_low": 898.99,
+   "week_high": 898.99,
+   "week_open": 898.99,
+   "week_close": 898.99,
+   "typical_price_end": 899.99,
+   "prev_week_close": 898.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/msi-meg-x870e-godlike-e-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 898.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 898.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 898.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 898.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-04",
+     "low": 898.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 898.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-06",
+     "low": 898.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 27
+    }
+   ]
+  },
+  {
+   "rank": 98,
+   "product_id": 30040,
+   "name": "ASUS PRIME B550-PLUS AC-HES ATX AM4",
+   "maker": "ASUS",
+   "model": "PRIME",
+   "category": "mobo",
+   "part_number": "PRIME B550-PLUS AC-HES",
+   "upc": "195553397162",
+   "launch_price": null,
+   "week_low": 109.99,
+   "week_high": 109.99,
+   "week_open": 109.99,
+   "week_close": 109.99,
+   "typical_price_end": 128.99,
+   "prev_week_close": 109.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
+   "url": "https://motherboards.live/motherboards/asus-prime-b550-plus-ac-hes-atx-am4",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-01",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 25
+    },
+    {
+     "date": "2026-12-02",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 29
+    },
+    {
+     "date": "2026-12-04",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-05",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    },
+    {
+     "date": "2026-12-06",
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 30
+    }
+   ]
+  },
+  {
+   "rank": 99,
+   "product_id": 30133,
+   "name": "ASUS TUF GAMING B850-PRO WIFI7 W NEO ATX AM5",
+   "maker": "ASUS",
+   "model": "TUF GAMING",
+   "category": "mobo",
+   "part_number": "TUF GAMING B850-PRO WIFI7 W NEO",
+   "upc": "199291435995",
+   "launch_price": null,
+   "week_low": 238.99,
+   "week_high": 238.99,
+   "week_open": 238.99,
+   "week_close": 238.99,
+   "typical_price_end": 249.99,
+   "prev_week_close": 238.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 28,
+   "lowest_store_end": "Central Computers (in store)",
+   "url": "https://motherboards.live/motherboards/asus-tuf-gaming-b850-pro-wifi7-w-neo-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 238.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-01",
+     "low": 238.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-02",
+     "low": 238.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-03",
+     "low": 238.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-04",
+     "low": 238.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 27
+    },
+    {
+     "date": "2026-12-05",
+     "low": 238.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    },
+    {
+     "date": "2026-12-06",
+     "low": 238.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
+     "shops_in_stock": 28
+    }
+   ]
+  },
+  {
+   "rank": 100,
+   "product_id": 31330,
+   "name": "Gigabyte B650 GAMING X AX ATX AM5",
+   "maker": "Gigabyte",
+   "model": "GAMING X",
+   "category": "mobo",
+   "part_number": "B650 GAMING X AX",
+   "upc": "889523034156",
+   "launch_price": null,
+   "week_low": 192.37,
+   "week_high": 198.28,
+   "week_open": 194.86,
+   "week_close": 198.28,
+   "typical_price_end": 198.28,
+   "prev_week_close": 195.0,
+   "change_vs_prev_week_pct": 1.7,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon",
+   "url": "https://motherboards.live/motherboards/gigabyte-b650-gaming-x-ax-atx-am5",
+   "daily": [
+    {
+     "date": "2026-11-30",
+     "low": 194.86,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-01",
+     "low": 195.36,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-02",
+     "low": 194.65,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-03",
+     "low": 198.27,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-04",
+     "low": 192.37,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-05",
+     "low": 192.37,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    },
+    {
+     "date": "2026-12-06",
+     "low": 198.28,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
+    }
+   ]
+  }
+ ],
+ "chipsets": [
+  {
+   "name": "B850 (AM5)",
+   "launch_price": null,
+   "products_tracked": 108,
+   "products_in_stock_end": 66,
+   "week_low": 119.99,
+   "week_high": 119.99,
+   "week_open": 119.99,
+   "week_close": 119.99,
+   "typical_price_end": 139.99,
+   "prev_week_close": 119.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 36,
+   "lowest_store_end": "Central Computers (in store)"
+  },
+  {
+   "name": "Z890 (LGA1851)",
+   "launch_price": null,
+   "products_tracked": 77,
+   "products_in_stock_end": 50,
+   "week_low": 159.99,
+   "week_high": 159.99,
+   "week_open": 159.99,
+   "week_close": 159.99,
+   "typical_price_end": 181.99,
+   "prev_week_close": 159.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "X870E (AM5)",
+   "launch_price": null,
+   "products_tracked": 57,
+   "products_in_stock_end": 47,
+   "week_low": 159.74,
+   "week_high": 169.99,
+   "week_open": 169.99,
+   "week_close": 169.99,
+   "typical_price_end": 189.99,
+   "prev_week_close": 169.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 36,
+   "lowest_store_end": "Walmart"
+  },
+  {
+   "name": "X870 (AM5)",
+   "launch_price": null,
+   "products_tracked": 43,
+   "products_in_stock_end": 33,
+   "week_low": 159.99,
+   "week_high": 159.99,
+   "week_open": 159.99,
+   "week_close": 159.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 159.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 7,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Central Computers (in store)"
+  },
+  {
+   "name": "B650 (AM5)",
+   "launch_price": null,
+   "products_tracked": 70,
+   "products_in_stock_end": 30,
+   "week_low": 99.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 128.99,
+   "prev_week_close": 99.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Central Computers (in store)"
+  },
+  {
+   "name": "B860 (LGA1851)",
+   "launch_price": null,
+   "products_tracked": 73,
+   "products_in_stock_end": 23,
+   "week_low": 129.99,
+   "week_high": 129.99,
+   "week_open": 129.99,
+   "week_close": 129.99,
+   "typical_price_end": 149.99,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 36,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "B760 (LGA1700)",
+   "launch_price": null,
+   "products_tracked": 124,
+   "products_in_stock_end": 21,
+   "week_low": 78.99,
+   "week_high": 95.98,
+   "week_open": 79.99,
+   "week_close": 95.98,
+   "typical_price_end": 99.99,
+   "prev_week_close": 79.99,
+   "change_vs_prev_week_pct": 20.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "H610 (LGA1700)",
+   "launch_price": null,
+   "products_tracked": 37,
+   "products_in_stock_end": 12,
+   "week_low": 58.94,
+   "week_high": 64.99,
+   "week_open": 62.31,
+   "week_close": 58.94,
+   "typical_price_end": 82.49,
+   "prev_week_close": 62.31,
+   "change_vs_prev_week_pct": -5.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 5,
+   "lowest_store_end": "Amazon"
+  },
+  {
+   "name": "Z790 (LGA1700)",
+   "launch_price": null,
+   "products_tracked": 94,
+   "products_in_stock_end": 11,
+   "week_low": 139.0,
+   "week_high": 149.99,
+   "week_open": 139.0,
+   "week_close": 149.99,
+   "typical_price_end": 172.49,
+   "prev_week_close": 139.0,
+   "change_vs_prev_week_pct": 7.9,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 6,
+   "shops_in_stock_end": 31,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "A620 (AM5)",
+   "launch_price": null,
+   "products_tracked": 19,
+   "products_in_stock_end": 9,
+   "week_low": 88.99,
+   "week_high": 89.99,
+   "week_open": 88.99,
+   "week_close": 88.99,
+   "typical_price_end": 89.99,
+   "prev_week_close": 88.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "H810 (LGA1851)",
+   "launch_price": null,
+   "products_tracked": 13,
+   "products_in_stock_end": 9,
+   "week_low": 100.99,
+   "week_high": 100.99,
+   "week_open": 100.99,
+   "week_close": 100.99,
+   "typical_price_end": 118.28,
+   "prev_week_close": 100.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "B840 (AM5)",
+   "launch_price": null,
+   "products_tracked": 14,
+   "products_in_stock_end": 8,
+   "week_low": 128.99,
+   "week_high": 129.99,
+   "week_open": 129.99,
+   "week_close": 128.99,
+   "typical_price_end": 133.98,
+   "prev_week_close": 129.99,
+   "change_vs_prev_week_pct": -0.8,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Amazon"
+  },
+  {
+   "name": "B650E (AM5)",
+   "launch_price": null,
+   "products_tracked": 14,
+   "products_in_stock_end": 7,
+   "week_low": 132.99,
+   "week_high": 132.99,
+   "week_open": 132.99,
+   "week_close": 132.99,
+   "typical_price_end": 138.99,
+   "prev_week_close": 132.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Amazon"
+  },
+  {
+   "name": "A520 (AM4)",
+   "launch_price": null,
+   "products_tracked": 19,
+   "products_in_stock_end": 6,
+   "week_low": 62.99,
+   "week_high": 62.99,
+   "week_open": 62.99,
+   "week_close": 62.99,
+   "typical_price_end": 69.99,
+   "prev_week_close": 62.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "TRX50 (sTR5)",
+   "launch_price": null,
+   "products_tracked": 5,
+   "products_in_stock_end": 5,
+   "week_low": 572.99,
+   "week_high": 572.99,
+   "week_open": 572.99,
+   "week_close": 572.99,
+   "typical_price_end": 574.99,
+   "prev_week_close": 572.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 5,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "Q870 (LGA1851)",
+   "launch_price": null,
+   "products_tracked": 3,
+   "products_in_stock_end": 3,
+   "week_low": 55.05,
+   "week_high": 55.05,
+   "week_open": 55.05,
+   "week_close": 55.05,
+   "typical_price_end": 190.22,
+   "prev_week_close": 55.05,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 3,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "W680 (LGA1700)",
+   "launch_price": null,
+   "products_tracked": 4,
+   "products_in_stock_end": 2,
+   "week_low": 335.0,
+   "week_high": 363.99,
+   "week_open": 339.99,
+   "week_close": 363.99,
+   "typical_price_end": 363.99,
+   "prev_week_close": 339.99,
+   "change_vs_prev_week_pct": 7.1,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "B&H Photo"
+  },
+  {
+   "name": "W790 (LGA4677)",
+   "launch_price": null,
+   "products_tracked": 2,
+   "products_in_stock_end": 2,
+   "week_low": 899.99,
+   "week_high": 899.99,
+   "week_open": 899.99,
+   "week_close": 899.99,
+   "typical_price_end": 995.49,
+   "prev_week_close": 899.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon"
+  },
+  {
+   "name": "W890 (LGA4710)",
+   "launch_price": null,
+   "products_tracked": 2,
+   "products_in_stock_end": 2,
+   "week_low": 944.99,
+   "week_high": 944.99,
+   "week_open": 944.99,
+   "week_close": 944.99,
+   "typical_price_end": 1072.49,
+   "prev_week_close": 944.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "WRX90 (sTR5)",
+   "launch_price": null,
+   "products_tracked": 2,
+   "products_in_stock_end": 2,
+   "week_low": 1099.99,
+   "week_high": 1099.99,
+   "week_open": 1099.99,
+   "week_close": 1099.99,
+   "typical_price_end": 1178.17,
+   "prev_week_close": 1099.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 4,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "B460 (LGA1200)",
+   "launch_price": null,
+   "products_tracked": 20,
+   "products_in_stock_end": 1,
+   "week_low": 75.99,
+   "week_high": 75.99,
+   "week_open": 75.99,
+   "week_close": 75.99,
+   "typical_price_end": 75.99,
+   "prev_week_close": 75.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "C741 (LGA4677)",
+   "launch_price": null,
+   "products_tracked": 3,
+   "products_in_stock_end": 1,
+   "week_low": 809.99,
+   "week_high": 809.99,
+   "week_open": 809.99,
+   "week_close": 809.99,
+   "typical_price_end": 809.99,
+   "prev_week_close": 809.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg"
+  },
+  {
+   "name": "Q670 (LGA1700)",
+   "launch_price": null,
+   "products_tracked": 1,
+   "products_in_stock_end": 1,
+   "week_low": 95.0,
+   "week_high": 95.0,
+   "week_open": 95.0,
+   "week_close": 95.0,
+   "typical_price_end": 112.495,
+   "prev_week_close": 95.0,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon"
+  },
+  {
+   "name": "W880 (LGA1851)",
+   "launch_price": null,
+   "products_tracked": 2,
+   "products_in_stock_end": 1,
+   "week_low": 587.66,
+   "week_high": 592.7,
+   "week_open": 592.7,
+   "week_close": 590.18,
+   "typical_price_end": 590.18,
+   "prev_week_close": 592.7,
+   "change_vs_prev_week_pct": -0.4,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Amazon"
+  },
+  {
+   "name": "X299 (LGA2066)",
+   "launch_price": null,
+   "products_tracked": 32,
+   "products_in_stock_end": 1,
+   "week_low": 259.99,
+   "week_high": 259.99,
+   "week_open": 259.99,
+   "week_close": 259.99,
+   "typical_price_end": 264.235,
+   "prev_week_close": 259.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)"
+  },
+  {
+   "name": "Z690 (LGA1700)",
+   "launch_price": null,
+   "products_tracked": 51,
+   "products_in_stock_end": 0,
+   "week_low": 290.0,
+   "week_high": 290.0,
+   "week_open": 290.0,
+   "week_close": null,
+   "typical_price_end": null,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 2,
+   "retailers_in_stock_end": 0,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": null
+  }
+ ]
+}
