@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T05:59:21Z",
+ "generated": "2026-12-12T16:03:06Z",
  "products": [
   {
    "rank": 1,
@@ -5186,80 +5186,6 @@
      "low": 449.99,
      "low_store": "Newegg",
      "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    }
-   ]
-  },
-  {
-   "rank": 71,
-   "product_id": 37508,
-   "name": "OWC 4GB DDR3-1066 SO-DIMM (8566D6R3S4GB)",
-   "maker": "OWC",
-   "model": "PC-8500",
-   "category": "ram",
-   "part_number": "8566D6R3S4GB",
-   "upc": "812437021301",
-   "launch_price": null,
-   "week_low": 14.75,
-   "week_high": 14.75,
-   "week_open": null,
-   "week_close": null,
-   "typical_price_end": null,
-   "prev_week_close": null,
-   "change_vs_prev_week_pct": null,
-   "days_in_stock": 1,
-   "retailers_in_stock_end": 0,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": null,
-   "url": "https://rams.live/memory/owc-4gb-ddr3-1066-so-dimm-8566d6r3s4gb",
-   "daily": [
-    {
-     "date": "2026-11-16",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-17",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-18",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-19",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-20",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-21",
-     "low": 14.75,
-     "low_store": "OWC",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-22",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
      "shops_in_stock": 0
     }
    ]

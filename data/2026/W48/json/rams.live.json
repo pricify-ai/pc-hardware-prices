@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T05:59:22Z",
+ "generated": "2026-12-12T16:03:07Z",
  "products": [
   {
    "rank": 1,
@@ -3633,80 +3633,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
      "shops_in_stock": 21
-    }
-   ]
-  },
-  {
-   "rank": 50,
-   "product_id": 37508,
-   "name": "OWC 4GB DDR3-1066 SO-DIMM (8566D6R3S4GB)",
-   "maker": "OWC",
-   "model": "PC-8500",
-   "category": "ram",
-   "part_number": "8566D6R3S4GB",
-   "upc": "812437021301",
-   "launch_price": null,
-   "week_low": 14.75,
-   "week_high": 14.75,
-   "week_open": null,
-   "week_close": 14.75,
-   "typical_price_end": 14.75,
-   "prev_week_close": null,
-   "change_vs_prev_week_pct": null,
-   "days_in_stock": 3,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "OWC",
-   "url": "https://rams.live/memory/owc-4gb-ddr3-1066-so-dimm-8566d6r3s4gb",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-24",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-25",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-26",
-     "low": 14.75,
-     "low_store": "OWC",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-27",
-     "low": 14.75,
-     "low_store": "OWC",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-28",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-11-29",
-     "low": 14.75,
-     "low_store": "OWC",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
     }
    ]
   },
