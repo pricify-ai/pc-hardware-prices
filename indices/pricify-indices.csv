@@ -73,6 +73,13 @@ cpu,Pricify CPU Index,,2026-12-10,93.4825,,91
 cpu,Pricify CPU Index,,2026-12-11,94.0460,,91
 cpu,Pricify CPU Index,,2026-12-12,94.0741,,92
 cpu,Pricify CPU Index,,2026-12-13,94.4871,,90
+cpu,Pricify CPU Index,,2026-12-14,94.3116,,87
+cpu,Pricify CPU Index,,2026-12-15,93.9092,,90
+cpu,Pricify CPU Index,,2026-12-16,94.4290,,91
+cpu,Pricify CPU Index,,2026-12-17,93.5537,,92
+cpu,Pricify CPU Index,,2026-12-18,92.1792,,90
+cpu,Pricify CPU Index,,2026-12-19,92.5843,,91
+cpu,Pricify CPU Index,,2026-12-20,92.0000,,92
 ddr4,DDR4 memory,$/GB,2026-10-01,100.0000,8.7494,250
 ddr4,DDR4 memory,$/GB,2026-10-02,99.7962,8.6869,253
 ddr4,DDR4 memory,$/GB,2026-10-03,99.9548,8.7494,252
@@ -147,6 +154,13 @@ ddr4,DDR4 memory,$/GB,2026-12-10,99.5879,7.7732,398
 ddr4,DDR4 memory,$/GB,2026-12-11,99.5869,7.7965,402
 ddr4,DDR4 memory,$/GB,2026-12-12,99.5409,7.5466,353
 ddr4,DDR4 memory,$/GB,2026-12-13,99.4691,7.5466,354
+ddr4,DDR4 memory,$/GB,2026-12-14,98.5012,7.5466,367
+ddr4,DDR4 memory,$/GB,2026-12-15,98.5072,7.7497,398
+ddr4,DDR4 memory,$/GB,2026-12-16,98.5939,7.7576,400
+ddr4,DDR4 memory,$/GB,2026-12-17,98.6110,7.7497,395
+ddr4,DDR4 memory,$/GB,2026-12-18,98.9459,7.8123,395
+ddr4,DDR4 memory,$/GB,2026-12-19,98.9788,7.8123,392
+ddr4,DDR4 memory,$/GB,2026-12-20,98.7399,7.8122,392
 ddr5,DDR5 memory,$/GB,2026-10-01,100.0000,16.8747,613
 ddr5,DDR5 memory,$/GB,2026-10-02,99.9570,16.9529,614
 ddr5,DDR5 memory,$/GB,2026-10-03,100.0124,16.8747,613
@@ -221,6 +235,13 @@ ddr5,DDR5 memory,$/GB,2026-12-10,105.8127,18.7498,539
 ddr5,DDR5 memory,$/GB,2026-12-11,105.7595,18.7497,559
 ddr5,DDR5 memory,$/GB,2026-12-12,105.7695,18.7497,558
 ddr5,DDR5 memory,$/GB,2026-12-13,105.8230,18.7497,553
+ddr5,DDR5 memory,$/GB,2026-12-14,105.1133,18.6517,566
+ddr5,DDR5 memory,$/GB,2026-12-15,104.9276,18.6403,568
+ddr5,DDR5 memory,$/GB,2026-12-16,105.0094,18.7494,555
+ddr5,DDR5 memory,$/GB,2026-12-17,104.9318,18.7497,554
+ddr5,DDR5 memory,$/GB,2026-12-18,104.9863,18.7497,555
+ddr5,DDR5 memory,$/GB,2026-12-19,105.0801,18.7497,550
+ddr5,DDR5 memory,$/GB,2026-12-20,105.3542,18.7498,550
 gpu,Pricify GPU Index,,2026-10-01,100.0000,,253
 gpu,Pricify GPU Index,,2026-10-02,100.1247,,258
 gpu,Pricify GPU Index,,2026-10-03,100.1220,,264
@@ -295,6 +316,13 @@ gpu,Pricify GPU Index,,2026-12-10,115.3147,,240
 gpu,Pricify GPU Index,,2026-12-11,114.7738,,244
 gpu,Pricify GPU Index,,2026-12-12,114.9925,,242
 gpu,Pricify GPU Index,,2026-12-13,115.2322,,242
+gpu,Pricify GPU Index,,2026-12-14,114.9281,,241
+gpu,Pricify GPU Index,,2026-12-15,114.6319,,237
+gpu,Pricify GPU Index,,2026-12-16,114.8113,,235
+gpu,Pricify GPU Index,,2026-12-17,114.6654,,238
+gpu,Pricify GPU Index,,2026-12-18,114.6836,,247
+gpu,Pricify GPU Index,,2026-12-19,114.5344,,248
+gpu,Pricify GPU Index,,2026-12-20,114.5185,,247
 gpu-launch,Graphics cards over launch price,% over launch price,2026-10-01,,30.2154,15
 gpu-launch,Graphics cards over launch price,% over launch price,2026-10-02,,24.4940,15
 gpu-launch,Graphics cards over launch price,% over launch price,2026-10-03,,30.2154,15
@@ -369,6 +397,13 @@ gpu-launch,Graphics cards over launch price,% over launch price,2026-12-10,,62.2
 gpu-launch,Graphics cards over launch price,% over launch price,2026-12-11,,60.5471,14
 gpu-launch,Graphics cards over launch price,% over launch price,2026-12-12,,62.1941,14
 gpu-launch,Graphics cards over launch price,% over launch price,2026-12-13,,64.2936,14
+gpu-launch,Graphics cards over launch price,% over launch price,2026-12-14,,64.6546,13
+gpu-launch,Graphics cards over launch price,% over launch price,2026-12-15,,64.6546,13
+gpu-launch,Graphics cards over launch price,% over launch price,2026-12-16,,64.6546,13
+gpu-launch,Graphics cards over launch price,% over launch price,2026-12-17,,64.6546,13
+gpu-launch,Graphics cards over launch price,% over launch price,2026-12-18,,64.6546,13
+gpu-launch,Graphics cards over launch price,% over launch price,2026-12-19,,64.6546,13
+gpu-launch,Graphics cards over launch price,% over launch price,2026-12-20,,64.6546,13
 hdd,Hard drives (desktop and NAS),$/TB,2026-10-01,100.0000,43.8591,78
 hdd,Hard drives (desktop and NAS),$/TB,2026-10-02,99.9829,43.6447,80
 hdd,Hard drives (desktop and NAS),$/TB,2026-10-03,100.0785,43.5707,79
@@ -443,6 +478,13 @@ hdd,Hard drives (desktop and NAS),$/TB,2026-12-10,102.3653,47.4979,94
 hdd,Hard drives (desktop and NAS),$/TB,2026-12-11,102.4880,47.4983,93
 hdd,Hard drives (desktop and NAS),$/TB,2026-12-12,102.4846,47.4983,93
 hdd,Hard drives (desktop and NAS),$/TB,2026-12-13,102.4700,47.4987,94
+hdd,Hard drives (desktop and NAS),$/TB,2026-12-14,102.0506,47.4983,93
+hdd,Hard drives (desktop and NAS),$/TB,2026-12-15,101.5815,47.4979,94
+hdd,Hard drives (desktop and NAS),$/TB,2026-12-16,101.6139,47.4975,93
+hdd,Hard drives (desktop and NAS),$/TB,2026-12-17,101.0055,45.8162,94
+hdd,Hard drives (desktop and NAS),$/TB,2026-12-18,101.4737,46.8112,94
+hdd,Hard drives (desktop and NAS),$/TB,2026-12-19,101.2177,45.8162,94
+hdd,Hard drives (desktop and NAS),$/TB,2026-12-20,101.3692,45.9581,94
 nvme,NVMe SSDs,$/TB,2026-10-01,100.0000,189.9900,325
 nvme,NVMe SSDs,$/TB,2026-10-02,100.0783,189.9925,330
 nvme,NVMe SSDs,$/TB,2026-10-03,99.7574,189.9900,337
@@ -517,3 +559,10 @@ nvme,NVMe SSDs,$/TB,2026-12-10,100.4105,194.9900,285
 nvme,NVMe SSDs,$/TB,2026-12-11,100.2990,192.8625,280
 nvme,NVMe SSDs,$/TB,2026-12-12,100.1639,195.2832,276
 nvme,NVMe SSDs,$/TB,2026-12-13,100.2734,195.9950,271
+nvme,NVMe SSDs,$/TB,2026-12-14,97.5269,189.9900,266
+nvme,NVMe SSDs,$/TB,2026-12-15,96.6004,189.9850,272
+nvme,NVMe SSDs,$/TB,2026-12-16,96.8306,189.9900,280
+nvme,NVMe SSDs,$/TB,2026-12-17,96.8213,189.9900,277
+nvme,NVMe SSDs,$/TB,2026-12-18,96.5838,189.9850,276
+nvme,NVMe SSDs,$/TB,2026-12-19,96.4618,189.9900,275
+nvme,NVMe SSDs,$/TB,2026-12-20,96.9332,189.9900,276
