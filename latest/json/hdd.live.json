@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-21T06:49:28Z",
+ "generated": "2026-12-25T12:13:15Z",
  "products": [
   {
    "rank": 1,
@@ -1797,12 +1797,12 @@
    "upc": "763649160657",
    "launch_price": null,
    "week_low": 249.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
+   "week_high": 249.99,
+   "week_open": null,
    "week_close": 249.99,
    "typical_price_end": 249.99,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": -10.7,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 5,
@@ -1811,29 +1811,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 1,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-15",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 1,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-16",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-17",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
@@ -2833,12 +2833,12 @@
    "upc": "763649138168",
    "launch_price": null,
    "week_low": 199.99,
-   "week_high": 219.99,
-   "week_open": 218.82,
+   "week_high": 199.99,
+   "week_open": null,
    "week_close": 199.99,
    "typical_price_end": 219.99,
-   "prev_week_close": 219.99,
-   "change_vs_prev_week_pct": -9.1,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 6,
@@ -2847,29 +2847,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 218.82,
-     "low_store": "B&H Photo",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
     {
      "date": "2026-12-15",
-     "low": 218.82,
-     "low_store": "B&H Photo",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
     {
      "date": "2026-12-16",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 7
     },
     {
      "date": "2026-12-17",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 6
     },

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-03T04:32:43Z",
+ "generated": "2026-12-25T12:13:02Z",
  "products": [
   {
    "rank": 1,
@@ -1183,7 +1183,7 @@
      "low": 129.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 20
+     "shops_in_stock": 19
     },
     {
      "date": "2026-11-01",
@@ -4314,11 +4314,11 @@
    "launch_price": null,
    "week_low": 358.85,
    "week_high": 358.96,
-   "week_open": 358.86,
+   "week_open": null,
    "week_close": 358.96,
    "typical_price_end": 358.96,
-   "prev_week_close": 358.86,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 6,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -5201,16 +5201,16 @@
    "upc": "840440438649",
    "launch_price": null,
    "week_low": 479.99,
-   "week_high": 529.99,
+   "week_high": 479.99,
    "week_open": 479.99,
-   "week_close": 529.99,
-   "typical_price_end": 529.99,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": 479.99,
-   "change_vs_prev_week_pct": 10.4,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 4,
-   "lowest_store_end": "Central Computers (in store)",
+   "lowest_store_end": null,
    "url": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl38-7",
    "daily": [
     {
@@ -5257,8 +5257,8 @@
     },
     {
      "date": "2026-11-01",
-     "low": 529.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 1,
      "shops_in_stock": 4
     }

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-21T06:49:28Z",
+ "generated": "2026-12-25T12:13:15Z",
  "products": [
   {
    "rank": 1,
@@ -6533,12 +6533,12 @@
    "upc": "850066255667",
    "launch_price": null,
    "week_low": 79.99,
-   "week_high": 86.68,
-   "week_open": 86.68,
+   "week_high": 79.99,
+   "week_open": null,
    "week_close": 79.99,
    "typical_price_end": 108.865,
-   "prev_week_close": 86.68,
-   "change_vs_prev_week_pct": -7.7,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 31,
@@ -6547,29 +6547,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 86.68,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 32
     },
     {
      "date": "2026-12-15",
-     "low": 82.05,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 32
     },
     {
      "date": "2026-12-16",
-     "low": 82.05,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 32
     },
     {
      "date": "2026-12-17",
-     "low": 82.05,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 32
     },

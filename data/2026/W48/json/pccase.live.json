@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:07Z",
+ "generated": "2026-12-25T12:13:10Z",
  "products": [
   {
    "rank": 1,
@@ -1935,80 +1935,6 @@
    ]
   },
   {
-   "rank": 27,
-   "product_id": 30717,
-   "name": "TRYX FLOVA F50 Mid Tower White",
-   "maker": "TRYX",
-   "model": null,
-   "category": "case",
-   "part_number": "C-F500F-FM1E-G0W",
-   "upc": "850066255667",
-   "launch_price": null,
-   "week_low": 86.45,
-   "week_high": 99.99,
-   "week_open": 99.99,
-   "week_close": 86.45,
-   "typical_price_end": 99.99,
-   "prev_week_close": 99.99,
-   "change_vs_prev_week_pct": -13.5,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 34,
-   "lowest_store_end": "Amazon",
-   "url": "https://pccase.live/cases/tryx-flova-f50-mid-tower-white",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-11-24",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-11-25",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-11-26",
-     "low": 91.53,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-27",
-     "low": 91.53,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-11-28",
-     "low": 86.45,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-11-29",
-     "low": 86.45,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
-    }
-   ]
-  },
-  {
    "rank": 28,
    "product_id": 30833,
    "name": "ASUS ProArt PA602 Mid Tower Black",
@@ -2022,7 +1948,7 @@
    "week_high": 237.99,
    "week_open": 237.99,
    "week_close": 237.99,
-   "typical_price_end": 243.99,
+   "typical_price_end": 237.99,
    "prev_week_close": 237.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -3167,14 +3093,14 @@
      "low": 199.99,
      "low_store": "Newegg",
      "retailers_in_stock": 3,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-11-27",
      "low": 199.99,
      "low_store": "Newegg",
      "retailers_in_stock": 3,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     },
     {
      "date": "2026-11-28",
@@ -3502,7 +3428,7 @@
    "week_high": 79.99,
    "week_open": 79.99,
    "week_close": 79.99,
-   "typical_price_end": 99.99,
+   "typical_price_end": 89.99,
    "prev_week_close": 79.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -3655,7 +3581,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 27,
+   "shops_in_stock_end": 26,
    "lowest_store_end": "Newegg",
    "url": "https://pccase.live/cases/corsair-the-corsair-3200d-rs-argb-is-a-spacious-and-fully-loaded-mid-tower-black",
    "daily": [
@@ -3678,7 +3604,7 @@
      "low": 64.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-26",
@@ -3706,7 +3632,7 @@
      "low": 64.99,
      "low_store": "Newegg",
      "retailers_in_stock": 3,
-     "shops_in_stock": 27
+     "shops_in_stock": 26
     }
    ]
   },
@@ -5209,7 +5135,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 12,
+   "shops_in_stock_end": 11,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://pccase.live/cases/thermaltake-view-380-argb-mid-tower-pink",
    "daily": [
@@ -5218,49 +5144,49 @@
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-11-24",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-11-25",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 21
+     "shops_in_stock": 20
     },
     {
      "date": "2026-11-26",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 18
+     "shops_in_stock": 17
     },
     {
      "date": "2026-11-27",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 18
+     "shops_in_stock": 17
     },
     {
      "date": "2026-11-28",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 14
+     "shops_in_stock": 13
     },
     {
      "date": "2026-11-29",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 12
+     "shops_in_stock": 11
     }
    ]
   },
@@ -5352,7 +5278,7 @@
    "week_high": 89.99,
    "week_open": 89.99,
    "week_close": 89.99,
-   "typical_price_end": 99.99,
+   "typical_price_end": 89.99,
    "prev_week_close": 89.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -5440,14 +5366,14 @@
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 27
+     "shops_in_stock": 26
     },
     {
      "date": "2026-11-24",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 25
+     "shops_in_stock": 24
     },
     {
      "date": "2026-11-25",
@@ -5483,80 +5409,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
      "shops_in_stock": 21
-    }
-   ]
-  },
-  {
-   "rank": 75,
-   "product_id": 31082,
-   "name": "ASUS ROG Cronox Full Tower Black",
-   "maker": "ASUS",
-   "model": "ROG Cronox",
-   "category": "case",
-   "part_number": "ROGCRONOXGR801B",
-   "upc": "199291280595",
-   "launch_price": null,
-   "week_low": 399.99,
-   "week_high": 399.99,
-   "week_open": 399.99,
-   "week_close": 399.99,
-   "typical_price_end": 399.99,
-   "prev_week_close": 399.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 26,
-   "lowest_store_end": "Newegg",
-   "url": "https://pccase.live/cases/asus-rog-cronox-full-tower-black",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 399.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-24",
-     "low": 399.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-25",
-     "low": 399.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 27
-    },
-    {
-     "date": "2026-11-26",
-     "low": 399.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 27
-    },
-    {
-     "date": "2026-11-27",
-     "low": 399.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 27
-    },
-    {
-     "date": "2026-11-28",
-     "low": 399.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 26
-    },
-    {
-     "date": "2026-11-29",
-     "low": 399.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 26
     }
    ]
   },
@@ -7216,7 +7068,7 @@
      "low": 69.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 17
+     "shops_in_stock": 16
     },
     {
      "date": "2026-11-24",
@@ -7413,23 +7265,6 @@
  ],
  "types": [
   {
-   "name": "Mid tower",
-   "launch_price": null,
-   "products_tracked": 713,
-   "products_in_stock_end": 523,
-   "week_low": 35.83,
-   "week_high": 35.98,
-   "week_open": 35.83,
-   "week_close": 35.98,
-   "typical_price_end": 49.99,
-   "prev_week_close": 35.98,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Newegg"
-  },
-  {
    "name": "Mini tower",
    "launch_price": null,
    "products_tracked": 120,
@@ -7443,7 +7278,7 @@
    "change_vs_prev_week_pct": 9.4,
    "days_in_stock": 7,
    "retailers_in_stock_end": 7,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "B&H Photo"
   },
   {
@@ -7460,7 +7295,7 @@
    "change_vs_prev_week_pct": 9.7,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
   {

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:06Z",
+ "generated": "2026-12-25T12:13:08Z",
  "products": [
   {
    "rank": 1,
@@ -2184,35 +2184,35 @@
      "low": 1329.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-17",
      "low": 1329.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-18",
      "low": 1329.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-19",
      "low": 1329.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-20",
      "low": 1329.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-21",
@@ -3220,7 +3220,7 @@
      "low": 629.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-11-17",
@@ -3337,80 +3337,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
      "shops_in_stock": 30
-    }
-   ]
-  },
-  {
-   "rank": 46,
-   "product_id": 4758,
-   "name": "Seagate Expansion 8TB External Hard Drive (STKP8000400)",
-   "maker": "Seagate",
-   "model": "Expansion",
-   "category": "hdd",
-   "part_number": "STKP8000400",
-   "upc": "763649160657",
-   "launch_price": null,
-   "week_low": 259.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
-   "week_close": 259.99,
-   "typical_price_end": 269.99,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": -7.1,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Amazon",
-   "url": "https://hdd.live/drives/seagate-expansion-8tb-external-hard-drive",
-   "daily": [
-    {
-     "date": "2026-11-16",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-17",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-18",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-19",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-20",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-21",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-22",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
     }
    ]
   },
@@ -5783,80 +5709,6 @@
    ]
   },
   {
-   "rank": 79,
-   "product_id": 3539,
-   "name": "Seagate Portable 5TB External Hard Drive",
-   "maker": "Seagate",
-   "model": null,
-   "category": "hdd",
-   "part_number": "STGX5000400",
-   "upc": "763649138168",
-   "launch_price": null,
-   "week_low": 218.75,
-   "week_high": 219.99,
-   "week_open": 218.75,
-   "week_close": 219.99,
-   "typical_price_end": 219.99,
-   "prev_week_close": 199.99,
-   "change_vs_prev_week_pct": 10.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 10,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://hdd.live/drives/seagate-portable-5tb-external-hard-drive",
-   "daily": [
-    {
-     "date": "2026-11-16",
-     "low": 218.75,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 10
-    },
-    {
-     "date": "2026-11-17",
-     "low": 219.43,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 10
-    },
-    {
-     "date": "2026-11-18",
-     "low": 219.88,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 10
-    },
-    {
-     "date": "2026-11-19",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 10
-    },
-    {
-     "date": "2026-11-20",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 10
-    },
-    {
-     "date": "2026-11-21",
-     "low": 219.96,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 10
-    },
-    {
-     "date": "2026-11-22",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 10
-    }
-   ]
-  },
-  {
    "rank": 80,
    "product_id": 3545,
    "name": "Seagate Portable 4TB External Hard Drive",
@@ -7142,42 +6994,42 @@
      "low": 174.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-17",
      "low": 174.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-18",
      "low": 174.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 27
+     "shops_in_stock": 26
     },
     {
      "date": "2026-11-19",
      "low": 174.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-20",
      "low": 174.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-21",
      "low": 174.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-22",
@@ -7426,7 +7278,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 11,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Saitech"
   },
   {
@@ -7443,7 +7295,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
@@ -7528,7 +7380,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
@@ -7545,7 +7397,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Seagate Store"
   }
  ]

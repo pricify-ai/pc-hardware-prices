@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:07Z",
+ "generated": "2026-12-25T12:13:10Z",
  "products": [
   {
    "rank": 1,
@@ -81,80 +81,6 @@
      "low_store": "Newegg",
      "retailers_in_stock": 2,
      "shops_in_stock": 30
-    }
-   ]
-  },
-  {
-   "rank": 2,
-   "product_id": 6925,
-   "name": "Western Digital WD_BLACK SN850X 1TB M.2 2280 NVMe PCIe 4.0",
-   "maker": "Western Digital",
-   "model": "WD_BLACK SN850X",
-   "category": "ssd",
-   "part_number": "WDS100T2X0E",
-   "upc": "718037891392",
-   "launch_price": null,
-   "week_low": 239.99,
-   "week_high": 239.99,
-   "week_open": 239.99,
-   "week_close": 239.99,
-   "typical_price_end": 239.99,
-   "prev_week_close": 239.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://ssd.live/ssds/western-digital-wd_black-sn850x-1tb-m2-2280-nvme-pcie-40",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-24",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-25",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-26",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-27",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-28",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-29",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
     }
    ]
   },
@@ -4821,80 +4747,6 @@
    ]
   },
   {
-   "rank": 66,
-   "product_id": 2498,
-   "name": "Western Digital WD_BLACK SN7100 4TB M.2 2280 NVMe PCIe 4.0",
-   "maker": "Western Digital",
-   "model": "WD_BLACK SN7100",
-   "category": "ssd",
-   "part_number": "WDS400T4X0E-00CJA0",
-   "upc": "718037902982",
-   "launch_price": null,
-   "week_low": 589.0,
-   "week_high": 599.99,
-   "week_open": 599.99,
-   "week_close": 589.0,
-   "typical_price_end": 599.99,
-   "prev_week_close": 599.99,
-   "change_vs_prev_week_pct": -1.8,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 4,
-   "lowest_store_end": "Amazon",
-   "url": "https://ssd.live/ssds/sandisk-wd_black-sn7100-4tb-m2-2280-nvme-pcie-40",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-24",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-25",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-26",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-27",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-28",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-11-29",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 4
-    }
-   ]
-  },
-  {
    "rank": 67,
    "product_id": 2717,
    "name": "TEAMGROUP T-FORCE VULCAN Z 4TB 2.5\" SATA",
@@ -6920,7 +6772,7 @@
      "low": 279.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 18
+     "shops_in_stock": 17
     },
     {
      "date": "2026-11-24",
@@ -7413,23 +7265,6 @@
  ],
  "sizes": [
   {
-   "name": "PCIe 5.0",
-   "launch_price": null,
-   "products_tracked": 231,
-   "products_in_stock_end": 121,
-   "week_low": 179.99,
-   "week_high": 179.99,
-   "week_open": 179.99,
-   "week_close": 179.99,
-   "typical_price_end": 279.99,
-   "prev_week_close": 179.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 11,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Central Computers (in store)"
-  },
-  {
    "name": "1TB NVMe",
    "launch_price": null,
    "products_tracked": 232,
@@ -7489,7 +7324,7 @@
    "week_high": 479.99,
    "week_open": 399.99,
    "week_close": 479.99,
-   "typical_price_end": 599.99,
+   "typical_price_end": 594.495,
    "prev_week_close": 399.99,
    "change_vs_prev_week_pct": 20.0,
    "days_in_stock": 7,

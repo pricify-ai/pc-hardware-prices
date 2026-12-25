@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-03T04:32:43Z",
+ "generated": "2026-12-25T12:13:02Z",
  "products": [
   {
    "rank": 1,
@@ -621,7 +621,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 30,
+   "shops_in_stock_end": 29,
    "lowest_store_end": "Newegg",
    "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-4tb-m2-2280-nvme-pcie-40",
    "daily": [
@@ -630,49 +630,49 @@
      "low": 979.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-27",
      "low": 1029.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-28",
      "low": 1029.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-29",
      "low": 1029.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-30",
      "low": 1029.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-31",
      "low": 1029.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-01",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     }
    ]
   },
@@ -3204,11 +3204,11 @@
    "launch_price": null,
    "week_low": 149.99,
    "week_high": 149.99,
-   "week_open": 149.99,
+   "week_open": null,
    "week_close": 149.99,
    "typical_price_end": 149.99,
-   "prev_week_close": 149.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 2,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -3573,16 +3573,16 @@
    "upc": "718037891392",
    "launch_price": null,
    "week_low": 149.99,
-   "week_high": 239.99,
+   "week_high": 149.99,
    "week_open": 149.99,
-   "week_close": 239.99,
-   "typical_price_end": 243.49,
-   "prev_week_close": 239.99,
-   "change_vs_prev_week_pct": 0.0,
+   "week_close": null,
+   "typical_price_end": 246.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
+   "lowest_store_end": null,
    "url": "https://ssd.live/ssds/western-digital-wd_black-sn850x-1tb-m2-2280-nvme-pcie-40",
    "daily": [
     {
@@ -3594,43 +3594,43 @@
     },
     {
      "date": "2026-10-27",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-28",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-29",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-30",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-31",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-11-01",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 5
     }
@@ -7413,23 +7413,6 @@
  ],
  "sizes": [
   {
-   "name": "PCIe 5.0",
-   "launch_price": null,
-   "products_tracked": 284,
-   "products_in_stock_end": 111,
-   "week_low": 179.99,
-   "week_high": 179.99,
-   "week_open": 179.99,
-   "week_close": 179.99,
-   "typical_price_end": 229.99,
-   "prev_week_close": 179.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Central Computers (in store)"
-  },
-  {
    "name": "1TB Portable",
    "launch_price": null,
    "products_tracked": 200,
@@ -7455,7 +7438,7 @@
    "week_high": 149.99,
    "week_open": 144.99,
    "week_close": 149.99,
-   "typical_price_end": 179.99,
+   "typical_price_end": 179.98,
    "prev_week_close": 139.99,
    "change_vs_prev_week_pct": 7.1,
    "days_in_stock": 7,
@@ -7511,7 +7494,7 @@
    "change_vs_prev_week_pct": 6.7,
    "days_in_stock": 7,
    "retailers_in_stock_end": 11,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
   {

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-14T06:45:07Z",
+ "generated": "2026-12-25T12:13:14Z",
  "products": [
   {
    "rank": 1,
@@ -2749,80 +2749,6 @@
    ]
   },
   {
-   "rank": 38,
-   "product_id": 3539,
-   "name": "Seagate Portable 5TB External Hard Drive",
-   "maker": "Seagate",
-   "model": null,
-   "category": "hdd",
-   "part_number": "STGX5000400",
-   "upc": "763649138168",
-   "launch_price": null,
-   "week_low": 219.43,
-   "week_high": 219.99,
-   "week_open": 219.99,
-   "week_close": 219.99,
-   "typical_price_end": 224.99,
-   "prev_week_close": 219.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 7,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://hdd.live/drives/seagate-portable-5tb-external-hard-drive",
-   "daily": [
-    {
-     "date": "2026-12-07",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-12-08",
-     "low": 219.43,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-12-09",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-12-10",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-12-11",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-12-12",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-12-13",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 7
-    }
-   ]
-  },
-  {
    "rank": 39,
    "product_id": 4733,
    "name": "Seagate One Touch 24TB External Hard Drive",
@@ -4521,80 +4447,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
      "shops_in_stock": 28
-    }
-   ]
-  },
-  {
-   "rank": 62,
-   "product_id": 4758,
-   "name": "Seagate Expansion 8TB External Hard Drive (STKP8000400)",
-   "maker": "Seagate",
-   "model": "Expansion",
-   "category": "hdd",
-   "part_number": "STKP8000400",
-   "upc": "763649160657",
-   "launch_price": null,
-   "week_low": 279.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
-   "week_close": 279.99,
-   "typical_price_end": 303.995,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://hdd.live/drives/seagate-expansion-8tb-external-hard-drive",
-   "daily": [
-    {
-     "date": "2026-12-07",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-08",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-12-09",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-12-10",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-11",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-12",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-13",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
     }
    ]
   },

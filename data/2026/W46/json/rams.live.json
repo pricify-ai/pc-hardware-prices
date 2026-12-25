@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T05:59:20Z",
+ "generated": "2026-12-25T12:13:06Z",
  "products": [
   {
    "rank": 1,
@@ -3500,11 +3500,11 @@
    "launch_price": null,
    "week_low": 1049.99,
    "week_high": 1049.99,
-   "week_open": 1049.99,
+   "week_open": null,
    "week_close": 1049.99,
    "typical_price_end": 1059.99,
-   "prev_week_close": 1049.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 30,
@@ -3513,29 +3513,29 @@
    "daily": [
     {
      "date": "2026-11-09",
-     "low": 1049.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
     {
      "date": "2026-11-10",
-     "low": 1049.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
      "date": "2026-11-11",
-     "low": 1049.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
      "date": "2026-11-12",
-     "low": 1049.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
@@ -3650,7 +3650,7 @@
    "week_high": 489.99,
    "week_open": 489.99,
    "week_close": 489.99,
-   "typical_price_end": 529.99,
+   "typical_price_end": 524.99,
    "prev_week_close": 489.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -4099,7 +4099,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 28,
+   "shops_in_stock_end": 27,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/teamgroup-t-force-vulcan-z-16gb-2x8gb-ddr4-3200-cl16",
    "daily": [
@@ -4108,49 +4108,49 @@
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-10",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-11",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-12",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-13",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 27
+     "shops_in_stock": 26
     },
     {
      "date": "2026-11-14",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-15",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     }
    ]
   },
@@ -4936,14 +4936,14 @@
      "low": 267.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 25
+     "shops_in_stock": 24
     },
     {
      "date": "2026-11-12",
      "low": 267.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 25
+     "shops_in_stock": 24
     },
     {
      "date": "2026-11-13",
@@ -7443,7 +7443,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 35,
+   "shops_in_stock_end": 34,
    "lowest_store_end": "Memory.NET"
   },
   {

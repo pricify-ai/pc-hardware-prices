@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T05:59:20Z",
+ "generated": "2026-12-25T12:13:06Z",
  "products": [
   {
    "rank": 1,
@@ -616,7 +616,7 @@
    "week_high": 109.99,
    "week_open": 109.99,
    "week_close": 109.99,
-   "typical_price_end": 110.985,
+   "typical_price_end": 109.99,
    "prev_week_close": 109.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -1427,12 +1427,12 @@
    "upc": "199291165038",
    "launch_price": null,
    "week_low": 89.99,
-   "week_high": 99.99,
-   "week_open": 99.99,
+   "week_high": 89.99,
+   "week_open": null,
    "week_close": 89.99,
-   "typical_price_end": 97.49,
-   "prev_week_close": 99.99,
-   "change_vs_prev_week_pct": -10.0,
+   "typical_price_end": 89.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 27,
@@ -1441,29 +1441,29 @@
    "daily": [
     {
      "date": "2026-11-09",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-11-10",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-11-11",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-11-12",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
@@ -1652,7 +1652,7 @@
    "week_high": 69.11,
    "week_open": 69.11,
    "week_close": 69.11,
-   "typical_price_end": 112.66,
+   "typical_price_end": 110.33,
    "prev_week_close": 86.39,
    "change_vs_prev_week_pct": -20.0,
    "days_in_stock": 7,
@@ -3951,7 +3951,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 29,
+   "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://pccase.live/cases/corsair-air-5400-rs-r-argb-mid-tower-white",
    "daily": [
@@ -3960,49 +3960,49 @@
      "low": 229.0,
      "low_store": "Amazon",
      "retailers_in_stock": 2,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-10",
      "low": 188.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-11",
      "low": 188.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-12",
      "low": 188.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-13",
      "low": 188.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-14",
      "low": 188.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-15",
      "low": 188.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     }
    ]
   },
@@ -4839,7 +4839,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 31,
+   "shops_in_stock_end": 30,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://pccase.live/cases/fractal-design-focus-g-acrylic-window-mid-tower-black",
    "daily": [
@@ -4848,7 +4848,7 @@
      "low": 59.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-10",
@@ -4890,7 +4890,7 @@
      "low": 59.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     }
    ]
   },
@@ -6301,80 +6301,6 @@
    ]
   },
   {
-   "rank": 86,
-   "product_id": 30806,
-   "name": "NZXT H6 Flow Mid Tower Black",
-   "maker": "NZXT",
-   "model": "H6",
-   "category": "case",
-   "part_number": "CC-H61FB-01",
-   "upc": "810074844147",
-   "launch_price": null,
-   "week_low": 99.99,
-   "week_high": 99.99,
-   "week_open": 99.99,
-   "week_close": 99.99,
-   "typical_price_end": 109.99,
-   "prev_week_close": 99.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 9,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://pccase.live/cases/nzxt-h6-flow-mid-tower-black",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 9
-    },
-    {
-     "date": "2026-11-10",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 9
-    },
-    {
-     "date": "2026-11-11",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 9
-    },
-    {
-     "date": "2026-11-12",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 9
-    },
-    {
-     "date": "2026-11-13",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 9
-    },
-    {
-     "date": "2026-11-14",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 9
-    },
-    {
-     "date": "2026-11-15",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 9
-    }
-   ]
-  },
-  {
    "rank": 87,
    "product_id": 30881,
    "name": "ARCTIC Xtender Full Tower White",
@@ -6615,7 +6541,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 22,
+   "shops_in_stock_end": 21,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://pccase.live/cases/hyte-y50-rgb-essential-aesthetic-mid-tower-black",
    "daily": [
@@ -6659,14 +6585,14 @@
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 26
+     "shops_in_stock": 25
     },
     {
      "date": "2026-11-15",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     }
    ]
   },
@@ -7413,23 +7339,6 @@
  ],
  "types": [
   {
-   "name": "Mid tower",
-   "launch_price": null,
-   "products_tracked": 701,
-   "products_in_stock_end": 536,
-   "week_low": 35.83,
-   "week_high": 35.83,
-   "week_open": 35.83,
-   "week_close": 35.83,
-   "typical_price_end": 49.99,
-   "prev_week_close": 35.97,
-   "change_vs_prev_week_pct": -0.4,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Micro Center (in store)"
-  },
-  {
    "name": "Mini tower",
    "launch_price": null,
    "products_tracked": 114,
@@ -7460,7 +7369,7 @@
    "change_vs_prev_week_pct": -2.5,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {

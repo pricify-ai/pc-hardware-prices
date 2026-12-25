@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-26T06:12:04Z",
+ "generated": "2026-12-25T12:13:00Z",
  "products": [
   {
    "rank": 1,
@@ -1065,7 +1065,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 17,
+   "shops_in_stock_end": 16,
    "lowest_store_end": "Newegg",
    "url": "https://hdd.live/drives/western-digital-wd-purple-pro-8tb-35-7200-rpm-sata",
    "daily": [
@@ -1116,7 +1116,7 @@
      "low": 414.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 17
+     "shops_in_stock": 16
     }
    ]
   },
@@ -4747,80 +4747,6 @@
    ]
   },
   {
-   "rank": 65,
-   "product_id": 4758,
-   "name": "Seagate Expansion 8TB External Hard Drive (STKP8000400)",
-   "maker": "Seagate",
-   "model": "Expansion",
-   "category": "hdd",
-   "part_number": "STKP8000400",
-   "upc": "763649160657",
-   "launch_price": null,
-   "week_low": 279.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
-   "week_close": 279.99,
-   "typical_price_end": 297.99,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://hdd.live/drives/seagate-expansion-8tb-external-hard-drive",
-   "daily": [
-    {
-     "date": "2026-10-19",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-20",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-21",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-22",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-23",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-24",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-25",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    }
-   ]
-  },
-  {
    "rank": 66,
    "product_id": 5736,
    "name": "Seagate EXOS X24 20TB 3.5\"",
@@ -7426,7 +7352,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7443,7 +7369,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7477,7 +7403,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "B&H Photo"
   },
   {
@@ -7511,7 +7437,7 @@
    "change_vs_prev_week_pct": -7.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
@@ -7528,7 +7454,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
   {
@@ -7545,7 +7471,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   }
  ]

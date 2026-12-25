@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:08Z",
+ "generated": "2026-12-25T12:13:12Z",
  "products": [
   {
    "rank": 1,
@@ -155,80 +155,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
      "shops_in_stock": 1
-    }
-   ]
-  },
-  {
-   "rank": 3,
-   "product_id": 6925,
-   "name": "Western Digital WD_BLACK SN850X 1TB M.2 2280 NVMe PCIe 4.0",
-   "maker": "Western Digital",
-   "model": "WD_BLACK SN850X",
-   "category": "ssd",
-   "part_number": "WDS100T2X0E",
-   "upc": "718037891392",
-   "launch_price": null,
-   "week_low": 239.99,
-   "week_high": 239.99,
-   "week_open": 239.99,
-   "week_close": 239.99,
-   "typical_price_end": 239.99,
-   "prev_week_close": 239.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://ssd.live/ssds/western-digital-wd_black-sn850x-1tb-m2-2280-nvme-pcie-40",
-   "daily": [
-    {
-     "date": "2026-11-30",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-01",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-02",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-03",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-04",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-05",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-06",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
     }
    ]
   },
@@ -747,80 +673,6 @@
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 2,
      "shops_in_stock": 11
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "product_id": 2498,
-   "name": "Western Digital WD_BLACK SN7100 4TB M.2 2280 NVMe PCIe 4.0",
-   "maker": "Western Digital",
-   "model": "WD_BLACK SN7100",
-   "category": "ssd",
-   "part_number": "WDS400T4X0E-00CJA0",
-   "upc": "718037902982",
-   "launch_price": null,
-   "week_low": 589.0,
-   "week_high": 589.0,
-   "week_open": 589.0,
-   "week_close": 589.0,
-   "typical_price_end": 594.99,
-   "prev_week_close": 589.0,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Amazon",
-   "url": "https://ssd.live/ssds/sandisk-wd_black-sn7100-4tb-m2-2280-nvme-pcie-40",
-   "daily": [
-    {
-     "date": "2026-11-30",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-12-01",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-12-02",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-03",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-04",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-05",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-12-06",
-     "low": 589.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
     }
    ]
   },
@@ -3359,7 +3211,7 @@
    "change_vs_prev_week_pct": 2.7,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 27,
+   "shops_in_stock_end": 26,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/sandisk-optimus-gx-7100m-2tb-m2-2230-nvme-pcie-40",
    "daily": [
@@ -3403,14 +3255,14 @@
      "low": 379.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-12-06",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 27
+     "shops_in_stock": 26
     }
    ]
   },
@@ -3433,7 +3285,7 @@
    "change_vs_prev_week_pct": 10.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 29,
+   "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-4tb-m2-2280-nvme-pcie-40",
    "daily": [
@@ -3470,21 +3322,21 @@
      "low": 799.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 4,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-12-05",
      "low": 799.99,
      "low_store": "B&H Photo",
      "retailers_in_stock": 4,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-12-06",
      "low": 879.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     }
    ]
   },
@@ -7413,23 +7265,6 @@
  ],
  "sizes": [
   {
-   "name": "PCIe 5.0",
-   "launch_price": null,
-   "products_tracked": 260,
-   "products_in_stock_end": 137,
-   "week_low": 179.99,
-   "week_high": 179.99,
-   "week_open": 179.99,
-   "week_close": 179.99,
-   "typical_price_end": 309.99,
-   "prev_week_close": 179.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 11,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Central Computers (in store)"
-  },
-  {
    "name": "1TB NVMe",
    "launch_price": null,
    "products_tracked": 241,
@@ -7438,12 +7273,12 @@
    "week_high": 124.99,
    "week_open": 124.99,
    "week_close": 124.99,
-   "typical_price_end": 189.99,
+   "typical_price_end": 199.99,
    "prev_week_close": 124.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
   {
@@ -7477,7 +7312,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 11,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Samsung Store"
   },
   {
@@ -7506,12 +7341,12 @@
    "week_high": 479.99,
    "week_open": 479.99,
    "week_close": 399.99,
-   "typical_price_end": 599.99,
+   "typical_price_end": 594.495,
    "prev_week_close": 479.99,
    "change_vs_prev_week_pct": -16.7,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {

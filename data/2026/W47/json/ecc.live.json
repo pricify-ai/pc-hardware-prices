@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:06Z",
+ "generated": "2026-12-25T12:13:08Z",
  "products": [
   {
    "rank": 1,
@@ -391,16 +391,16 @@
    "upc": null,
    "launch_price": null,
    "week_low": 1699.99,
-   "week_high": 1749.99,
+   "week_high": 1699.99,
    "week_open": 1699.99,
-   "week_close": 1749.99,
-   "typical_price_end": 1749.99,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": 1799.99,
-   "change_vs_prev_week_pct": -2.8,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 1,
-   "lowest_store_end": "Central Computers (in store)",
+   "lowest_store_end": null,
    "url": "https://ecc.live/memory/micron-32gb-ddr5-6400-cl52-ecc-rdimm-mtc20f2085s1rc64br",
    "daily": [
     {
@@ -440,15 +440,15 @@
     },
     {
      "date": "2026-11-21",
-     "low": 1749.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 1,
      "shops_in_stock": 1
     },
     {
      "date": "2026-11-22",
-     "low": 1749.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 1,
      "shops_in_stock": 1
     }
@@ -5487,80 +5487,6 @@
    ]
   },
   {
-   "rank": 75,
-   "product_id": 9023,
-   "name": "Micron 64GB DDR5-5600 CL46 ECC RDIMM (MTC40F2046S1RC56BR)",
-   "maker": "Micron",
-   "model": null,
-   "category": "ram",
-   "part_number": "MTC40F2046S1RC56BR",
-   "upc": "649528938831",
-   "launch_price": null,
-   "week_low": 2999.99,
-   "week_high": 2999.99,
-   "week_open": 2999.99,
-   "week_close": 2999.99,
-   "typical_price_end": 2999.99,
-   "prev_week_close": 2999.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 1,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://ecc.live/memory/micron-64gb-ddr5-5600-cl46-ecc-rdimm-mtc40f2046s1rc56br",
-   "daily": [
-    {
-     "date": "2026-11-16",
-     "low": 2999.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-17",
-     "low": 2999.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-18",
-     "low": 2999.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-19",
-     "low": 2999.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-20",
-     "low": 2999.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-21",
-     "low": 2999.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-22",
-     "low": 2999.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 1
-    }
-   ]
-  },
-  {
    "rank": 76,
    "product_id": 9025,
    "name": "Micron 16GB DDR5-5600 CL46 ECC RDIMM (MTC10F1084S1RC56BR)",
@@ -7489,7 +7415,7 @@
    "week_high": 2349.99,
    "week_open": 2349.99,
    "week_close": 2349.99,
-   "typical_price_end": 2790.495,
+   "typical_price_end": 2781.0,
    "prev_week_close": 2349.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-03T04:32:43Z",
+ "generated": "2026-12-25T12:13:02Z",
  "products": [
   {
    "rank": 1,
@@ -2797,7 +2797,7 @@
      "low": 329.99,
      "low_store": "Newegg",
      "retailers_in_stock": 3,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-10-30",
@@ -2850,7 +2850,7 @@
      "low": 594.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     },
     {
      "date": "2026-10-27",
@@ -5117,80 +5117,6 @@
    ]
   },
   {
-   "rank": 70,
-   "product_id": 4758,
-   "name": "Seagate Expansion 8TB External Hard Drive (STKP8000400)",
-   "maker": "Seagate",
-   "model": "Expansion",
-   "category": "hdd",
-   "part_number": "STKP8000400",
-   "upc": "763649160657",
-   "launch_price": null,
-   "week_low": 279.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
-   "week_close": 279.99,
-   "typical_price_end": 290.63,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://hdd.live/drives/seagate-expansion-8tb-external-hard-drive",
-   "daily": [
-    {
-     "date": "2026-10-26",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-27",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-28",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-29",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-30",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-31",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-01",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    }
-   ]
-  },
-  {
    "rank": 71,
    "product_id": 5971,
    "name": "Western Digital WD Gold 16TB 3.5\" 7200 RPM SATA",
@@ -5868,10 +5794,10 @@
    "launch_price": null,
    "week_low": 359.99,
    "week_high": 369.99,
-   "week_open": 359.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
-   "prev_week_close": 329.99,
+   "prev_week_close": null,
    "change_vs_prev_week_pct": null,
    "days_in_stock": 3,
    "retailers_in_stock_end": 0,
@@ -6090,11 +6016,11 @@
    "launch_price": null,
    "week_low": 199.99,
    "week_high": 199.99,
-   "week_open": 199.99,
+   "week_open": null,
    "week_close": 199.99,
    "typical_price_end": 199.99,
-   "prev_week_close": 169.99,
-   "change_vs_prev_week_pct": 17.6,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 5,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -6254,7 +6180,7 @@
      "low": 399.99,
      "low_store": "Amazon",
      "retailers_in_stock": 5,
-     "shops_in_stock": 14
+     "shops_in_stock": 13
     },
     {
      "date": "2026-10-27",
@@ -7290,7 +7216,7 @@
      "low": 479.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     },
     {
      "date": "2026-10-27",
@@ -7426,7 +7352,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7443,7 +7369,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7545,7 +7471,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   }
  ]

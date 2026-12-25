@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-26T06:12:04Z",
+ "generated": "2026-12-25T12:13:00Z",
  "products": [
   {
    "rank": 1,
@@ -172,11 +172,11 @@
    "week_high": 1229.99,
    "week_open": 1126.99,
    "week_close": 1229.99,
-   "typical_price_end": 1261.49,
+   "typical_price_end": 1229.99,
    "prev_week_close": 1126.99,
    "change_vs_prev_week_pct": 9.1,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-64gb-2x32gb-ddr5-6400-cl32",
@@ -185,49 +185,49 @@
      "date": "2026-10-19",
      "low": 1126.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-20",
      "low": 1126.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-21",
      "low": 1126.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-22",
      "low": 1126.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-23",
      "low": 1126.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-24",
      "low": 1229.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 1229.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -250,7 +250,7 @@
    "prev_week_close": 479.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 4,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl38-7",
@@ -259,49 +259,49 @@
      "date": "2026-10-19",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-20",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-21",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-22",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-23",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-24",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-25",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 4
     }
    ]
@@ -333,28 +333,28 @@
      "date": "2026-10-19",
      "low": 459.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-20",
      "low": 459.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-21",
      "low": 459.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-22",
      "low": 459.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
@@ -703,35 +703,35 @@
      "date": "2026-10-19",
      "low": 259.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-20",
      "low": 259.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-21",
      "low": 259.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-22",
      "low": 259.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-23",
      "low": 259.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 20
     },
     {
@@ -1080,7 +1080,7 @@
      "date": "2026-10-20",
      "low": 559.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
@@ -1434,7 +1434,7 @@
    "prev_week_close": 475.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-4800-cl40-so-dimm",
@@ -1443,49 +1443,49 @@
      "date": "2026-10-19",
      "low": 475.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 475.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-21",
      "low": 475.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 475.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 475.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 475.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 475.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -1508,7 +1508,7 @@
    "prev_week_close": 509.99,
    "change_vs_prev_week_pct": -2.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl36-4",
@@ -1517,49 +1517,49 @@
      "date": "2026-10-19",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-21",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -1582,7 +1582,7 @@
    "prev_week_close": 509.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl36-5",
@@ -1591,14 +1591,14 @@
      "date": "2026-10-19",
      "low": 509.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 509.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -1612,28 +1612,28 @@
      "date": "2026-10-22",
      "low": 509.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 509.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 509.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 509.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -1726,11 +1726,11 @@
    "week_high": 269.99,
    "week_open": 269.99,
    "week_close": 269.99,
-   "typical_price_end": 331.99,
+   "typical_price_end": 329.99,
    "prev_week_close": 266.91,
    "change_vs_prev_week_pct": 1.2,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon",
    "url": "https://rams.live/memory/corsair-vengeance-rgb-pro-32gb-2x16gb-ddr4-3200-cl16-2",
@@ -1739,49 +1739,49 @@
      "date": "2026-10-19",
      "low": 269.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 269.97,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-21",
      "low": 269.97,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 269.97,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 269.97,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 269.97,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 269.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -1804,7 +1804,7 @@
    "prev_week_close": 1259.99,
    "change_vs_prev_week_pct": 3.2,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-rgb-64gb-2x32gb-ddr5-6400-cl32-2",
@@ -1813,49 +1813,49 @@
      "date": "2026-10-19",
      "low": 1259.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 1259.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-21",
      "low": 1299.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 1299.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 1299.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 1299.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 1299.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -2453,80 +2453,6 @@
    ]
   },
   {
-   "rank": 34,
-   "product_id": 27742,
-   "name": "Supermicro MB DDR5",
-   "maker": "Supermicro",
-   "model": null,
-   "category": "ram",
-   "part_number": "MBD-X14SAE-B",
-   "upc": "672042948208",
-   "launch_price": null,
-   "week_low": 559.96,
-   "week_high": 576.36,
-   "week_open": 567.76,
-   "week_close": 559.96,
-   "typical_price_end": 559.96,
-   "prev_week_close": null,
-   "change_vs_prev_week_pct": null,
-   "days_in_stock": 6,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
-   "url": "https://rams.live/memory/supermicro-mb-ddr5",
-   "daily": [
-    {
-     "date": "2026-10-19",
-     "low": null,
-     "low_store": null,
-     "retailers_in_stock": 0,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-20",
-     "low": 567.76,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-21",
-     "low": 576.36,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-22",
-     "low": 565.03,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-23",
-     "low": 560.08,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-24",
-     "low": 559.96,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-25",
-     "low": 559.96,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    }
-   ]
-  },
-  {
    "rank": 35,
    "product_id": 1886,
    "name": "Corsair Vengeance 32GB (2x16GB) DDR5-5600 CL48 SO-DIMM",
@@ -2553,14 +2479,14 @@
      "date": "2026-10-19",
      "low": 459.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 479.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -2930,28 +2856,28 @@
      "date": "2026-10-20",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-21",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-22",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-23",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -3136,7 +3062,7 @@
    "prev_week_close": 507.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-5200-cl40-3",
@@ -3145,49 +3071,49 @@
      "date": "2026-10-19",
      "low": 507.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 507.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-21",
      "low": 507.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 507.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 507.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 507.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 507.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -3206,11 +3132,11 @@
    "week_high": 459.99,
    "week_open": 459.99,
    "week_close": 459.99,
-   "typical_price_end": 554.99,
+   "typical_price_end": 549.99,
    "prev_week_close": 459.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 2,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl30-3",
@@ -3233,35 +3159,35 @@
      "date": "2026-10-21",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-22",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-23",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-24",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-25",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     }
    ]
@@ -3589,14 +3515,14 @@
      "date": "2026-10-19",
      "low": 294.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-20",
      "low": 294.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 20
     },
     {
@@ -3705,80 +3631,6 @@
      "date": "2026-10-25",
      "low": 1424.35,
      "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    }
-   ]
-  },
-  {
-   "rank": 51,
-   "product_id": 12512,
-   "name": "Corsair WS 128GB (4x32GB) DDR5-5600 CL40 ECC RDIMM",
-   "maker": "Corsair",
-   "model": "WS",
-   "category": "ram",
-   "part_number": "CMA128GX5M4B5600Z40",
-   "upc": "840006690153",
-   "launch_price": null,
-   "week_low": 2433.99,
-   "week_high": 2506.99,
-   "week_open": 2433.99,
-   "week_close": 2506.99,
-   "typical_price_end": 2506.99,
-   "prev_week_close": 2433.99,
-   "change_vs_prev_week_pct": 3.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Corsair Store",
-   "url": "https://rams.live/memory/corsair-ws-128gb-4x32gb-ddr5-5600-cl40-ecc-rdimm",
-   "daily": [
-    {
-     "date": "2026-10-19",
-     "low": 2433.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-20",
-     "low": 2506.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-21",
-     "low": 2506.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-22",
-     "low": 2506.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-23",
-     "low": 2506.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-24",
-     "low": 2506.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-25",
-     "low": 2506.99,
-     "low_store": "Corsair Store",
      "retailers_in_stock": 1,
      "shops_in_stock": 0
     }
@@ -4550,7 +4402,7 @@
     {
      "date": "2026-10-19",
      "low": 239.99,
-     "low_store": "Corsair Store",
+     "low_store": "Best Buy",
      "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
@@ -4760,11 +4612,11 @@
    "week_high": 993.99,
    "week_open": 827.99,
    "week_close": 993.99,
-   "typical_price_end": 994.99,
+   "typical_price_end": 994.49,
    "prev_week_close": 827.99,
    "change_vs_prev_week_pct": 20.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Best Buy",
    "url": "https://rams.live/memory/corsair-vengeance-64gb-2x32gb-ddr5-5200-cl40",
@@ -4787,35 +4639,35 @@
      "date": "2026-10-21",
      "low": 993.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 993.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 993.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 993.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 993.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -4906,11 +4758,11 @@
    "launch_price": null,
    "week_low": 1432.45,
    "week_high": 1464.08,
-   "week_open": 1464.08,
+   "week_open": null,
    "week_close": 1432.45,
    "typical_price_end": 1432.45,
-   "prev_week_close": 1296.58,
-   "change_vs_prev_week_pct": 10.5,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 2,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -5060,7 +4912,7 @@
    "prev_week_close": 139.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-lpx-16gb-2x8gb-ddr4-3200-cl16",
@@ -5068,50 +4920,50 @@
     {
      "date": "2026-10-19",
      "low": 139.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 3,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-20",
      "low": 139.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 3,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-21",
      "low": 139.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 3,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-22",
      "low": 139.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 3,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-23",
      "low": 139.99,
-     "low_store": "Corsair Store",
-     "retailers_in_stock": 3,
+     "low_store": "Amazon",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-24",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-25",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     }
    ]
@@ -5276,11 +5128,11 @@
    "launch_price": null,
    "week_low": 1338.99,
    "week_high": 1449.99,
-   "week_open": 1449.99,
+   "week_open": null,
    "week_close": 1338.99,
    "typical_price_end": 1338.99,
-   "prev_week_close": 1299.99,
-   "change_vs_prev_week_pct": 3.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 5,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -5352,11 +5204,11 @@
    "week_high": 219.99,
    "week_open": 219.99,
    "week_close": 219.99,
-   "typical_price_end": 251.99,
+   "typical_price_end": 245.99,
    "prev_week_close": 199.99,
    "change_vs_prev_week_pct": 10.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Best Buy",
    "url": "https://rams.live/memory/corsair-vengeance-16gb-ddr5-4800-cl40-so-dimm",
@@ -5379,35 +5231,35 @@
      "date": "2026-10-21",
      "low": 219.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 219.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 219.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 219.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 219.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -5948,7 +5800,7 @@
    "prev_week_close": 489.99,
    "change_vs_prev_week_pct": 2.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl36-4",
@@ -5978,28 +5830,28 @@
      "date": "2026-10-22",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -6832,11 +6684,11 @@
    "week_high": 499.99,
    "week_open": 499.99,
    "week_close": 499.99,
-   "typical_price_end": 577.99,
+   "typical_price_end": 538.99,
    "prev_week_close": 499.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-32gb-2x16gb-ddr5-6000-cl38-5",
@@ -6845,7 +6697,7 @@
      "date": "2026-10-19",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6859,35 +6711,35 @@
      "date": "2026-10-21",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 499.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -6906,11 +6758,11 @@
    "week_high": 639.99,
    "week_open": 639.99,
    "week_close": 639.99,
-   "typical_price_end": 648.99,
-   "prev_week_close": 559.99,
-   "change_vs_prev_week_pct": 14.3,
+   "typical_price_end": 639.99,
+   "prev_week_close": 639.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl30",
@@ -6919,49 +6771,49 @@
      "date": "2026-10-19",
      "low": 639.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-20",
      "low": 639.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-21",
      "low": 639.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-22",
      "low": 639.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 639.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 639.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 639.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     }
    ]
@@ -7274,13 +7126,13 @@
    "launch_price": null,
    "week_low": 132.99,
    "week_high": 136.99,
-   "week_open": 132.99,
+   "week_open": null,
    "week_close": 132.99,
-   "typical_price_end": 136.99,
-   "prev_week_close": 132.99,
-   "change_vs_prev_week_pct": 0.0,
+   "typical_price_end": 134.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 6,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Best Buy",
    "url": "https://rams.live/memory/corsair-vengeance-8gb-ddr5-4800-cl40-so-dimm",
@@ -7310,28 +7162,28 @@
      "date": "2026-10-22",
      "low": 136.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-23",
      "low": 132.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
      "low": 132.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-25",
      "low": 132.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -7378,21 +7230,21 @@
      "low": 259.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     },
     {
      "date": "2026-10-22",
      "low": 259.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-10-23",
      "low": 259.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     },
     {
      "date": "2026-10-24",
@@ -7417,17 +7269,17 @@
    "launch_price": null,
    "products_tracked": 651,
    "products_in_stock_end": 343,
-   "week_low": 229.99,
-   "week_high": 229.99,
-   "week_open": 229.99,
-   "week_close": 229.99,
-   "typical_price_end": 419.99,
-   "prev_week_close": 229.99,
+   "week_low": 399.99,
+   "week_high": 399.99,
+   "week_open": 399.99,
+   "week_close": 399.99,
+   "typical_price_end": 434.495,
+   "prev_week_close": 399.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
-   "lowest_store_end": "Corsair Store"
+   "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "64GB DDR5",
@@ -7438,11 +7290,11 @@
    "week_high": 799.99,
    "week_open": 799.99,
    "week_close": 799.99,
-   "typical_price_end": 993.99,
+   "typical_price_end": 971.99,
    "prev_week_close": 799.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7450,16 +7302,16 @@
    "name": "16GB DDR4",
    "launch_price": null,
    "products_tracked": 683,
-   "products_in_stock_end": 91,
+   "products_in_stock_end": 62,
    "week_low": 38.49,
    "week_high": 38.49,
    "week_open": 38.49,
    "week_close": 38.49,
-   "typical_price_end": 139.99,
+   "typical_price_end": 132.49,
    "prev_week_close": 38.49,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
+   "retailers_in_stock_end": 8,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7472,11 +7324,11 @@
    "week_high": 189.99,
    "week_open": 189.99,
    "week_close": 184.0,
-   "typical_price_end": 249.99,
+   "typical_price_end": 244.99,
    "prev_week_close": 189.99,
    "change_vs_prev_week_pct": -3.2,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
+   "retailers_in_stock_end": 8,
    "shops_in_stock_end": 34,
    "lowest_store_end": "B&H Photo"
   },
@@ -7485,15 +7337,15 @@
    "launch_price": null,
    "products_tracked": 212,
    "products_in_stock_end": 67,
-   "week_low": 199.99,
+   "week_low": 229.99,
    "week_high": 239.99,
-   "week_open": 199.99,
+   "week_open": 229.99,
    "week_close": 239.99,
-   "typical_price_end": 259.99,
-   "prev_week_close": 199.99,
-   "change_vs_prev_week_pct": 20.0,
+   "typical_price_end": 254.99,
+   "prev_week_close": 229.99,
+   "change_vs_prev_week_pct": 4.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 30,
    "lowest_store_end": "B&H Photo"
   },
@@ -7510,7 +7362,7 @@
    "prev_week_close": 99.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 8,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 35,
    "lowest_store_end": "B&H Photo"
   },
@@ -7518,18 +7370,18 @@
    "name": "48GB DDR5",
    "launch_price": null,
    "products_tracked": 102,
-   "products_in_stock_end": 38,
+   "products_in_stock_end": 26,
    "week_low": 549.99,
-   "week_high": 599.99,
+   "week_high": 639.99,
    "week_open": 599.99,
-   "week_close": 599.99,
-   "typical_price_end": 674.99,
+   "week_close": 639.99,
+   "typical_price_end": 709.99,
    "prev_week_close": 599.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 6.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 29,
-   "lowest_store_end": "Corsair Store"
+   "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "32GB DDR5 laptop",
@@ -7544,7 +7396,7 @@
    "prev_week_close": 399.99,
    "change_vs_prev_week_pct": 7.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 17,
    "lowest_store_end": "Central Computers (in store)"
   },
@@ -7552,16 +7404,16 @@
    "name": "64GB DDR4",
    "launch_price": null,
    "products_tracked": 160,
-   "products_in_stock_end": 18,
+   "products_in_stock_end": 11,
    "week_low": 490.0,
    "week_high": 499.99,
    "week_open": 499.99,
    "week_close": 490.0,
-   "typical_price_end": 599.99,
+   "typical_price_end": 549.99,
    "prev_week_close": 489.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 34,
    "lowest_store_end": "B&H Photo"
   },
@@ -7569,16 +7421,16 @@
    "name": "96GB DDR5",
    "launch_price": null,
    "products_tracked": 82,
-   "products_in_stock_end": 13,
+   "products_in_stock_end": 8,
    "week_low": 1419.99,
-   "week_high": 1492.99,
-   "week_open": 1437.99,
+   "week_high": 1549.99,
+   "week_open": 1479.99,
    "week_close": 1419.99,
-   "typical_price_end": 1492.99,
+   "typical_price_end": 1496.99,
    "prev_week_close": 1419.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 1,
    "lowest_store_end": "Newegg"
   }

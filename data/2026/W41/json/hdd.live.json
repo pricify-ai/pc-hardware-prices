@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-19T00:30:02Z",
+ "generated": "2026-12-25T12:12:57Z",
  "products": [
   {
    "rank": 1,
@@ -95,7 +95,7 @@
    "upc": "763649185377",
    "launch_price": null,
    "week_low": 509.99,
-   "week_high": 509.99,
+   "week_high": 559.99,
    "week_open": 509.99,
    "week_close": 509.99,
    "typical_price_end": 534.99,
@@ -104,7 +104,7 @@
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Best Buy",
    "url": "https://hdd.live/drives/seagate-one-touch-16tb-external-hard-drive",
    "daily": [
     {
@@ -123,36 +123,36 @@
     },
     {
      "date": "2026-10-07",
-     "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 559.99,
+     "low_store": "Seagate Store",
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-08",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-09",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-10",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-11",
      "low": 509.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 4,
      "shops_in_stock": 0
     }
@@ -176,7 +176,7 @@
    "prev_week_close": 649.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 4,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/seagate-one-touch-20tb-external-hard-drive",
@@ -220,14 +220,14 @@
      "date": "2026-10-10",
      "low": 649.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-11",
      "low": 649.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     }
    ]
@@ -324,7 +324,7 @@
    "prev_week_close": 249.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 21,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-my-passport-4tb-external-hard-drive",
@@ -333,14 +333,14 @@
      "date": "2026-10-05",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-06",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 22
     },
     {
@@ -352,30 +352,30 @@
     },
     {
      "date": "2026-10-08",
-     "low": 184.5,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-09",
-     "low": 184.5,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-10",
-     "low": 184.5,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-11",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 21
     }
    ]
@@ -555,14 +555,14 @@
      "date": "2026-10-05",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-06",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 24
     },
     {
@@ -1060,11 +1060,11 @@
    "week_high": 329.99,
    "week_open": 329.99,
    "week_close": 329.99,
-   "typical_price_end": 379.99,
+   "typical_price_end": 397.49,
    "prev_week_close": 329.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://hdd.live/drives/western-digital-wd-black-8tb-35-7200-rpm-sata",
@@ -1094,28 +1094,28 @@
      "date": "2026-10-08",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-09",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-10",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-11",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     }
    ]
@@ -1302,7 +1302,7 @@
      "date": "2026-10-06",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
@@ -1316,7 +1316,7 @@
      "date": "2026-10-08",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
@@ -2100,7 +2100,7 @@
    "prev_week_close": 199.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 15,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://hdd.live/drives/seagate-portable-5tb-external-hard-drive",
@@ -2109,49 +2109,49 @@
      "date": "2026-10-05",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-06",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-07",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-08",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 15
     },
     {
      "date": "2026-10-09",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 15
     },
     {
      "date": "2026-10-10",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 15
     },
     {
      "date": "2026-10-11",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 15
     }
    ]
@@ -3129,7 +3129,7 @@
    "upc": "718037905778",
    "launch_price": null,
    "week_low": 194.99,
-   "week_high": 194.99,
+   "week_high": 209.99,
    "week_open": 194.99,
    "week_close": 194.99,
    "typical_price_end": 209.99,
@@ -3138,7 +3138,7 @@
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
    "shops_in_stock_end": 1,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Best Buy",
    "url": "https://hdd.live/drives/western-digital-wd-purple-surveillance-4tb-35-5400-rpm-sata-2",
    "daily": [
     {
@@ -3150,9 +3150,9 @@
     },
     {
      "date": "2026-10-06",
-     "low": 194.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 209.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
@@ -3165,28 +3165,28 @@
     {
      "date": "2026-10-08",
      "low": 194.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-09",
      "low": 194.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-10",
      "low": 194.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-11",
      "low": 194.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 5,
      "shops_in_stock": 1
     }
@@ -3455,7 +3455,7 @@
      "date": "2026-10-07",
      "low": 154.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 28
     },
     {
@@ -3737,14 +3737,14 @@
      "date": "2026-10-05",
      "low": 314.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-06",
      "low": 314.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
@@ -3869,23 +3869,23 @@
    "upc": "763649127315",
    "launch_price": null,
    "week_low": 157.73,
-   "week_high": 159.99,
+   "week_high": 189.99,
    "week_open": 159.99,
-   "week_close": 157.73,
+   "week_close": 189.99,
    "typical_price_end": 189.99,
    "prev_week_close": 159.99,
-   "change_vs_prev_week_pct": -1.4,
+   "change_vs_prev_week_pct": 18.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 17,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Central Computers (in store)",
    "url": "https://hdd.live/drives/seagate-portable-4tb-external-hard-drive",
    "daily": [
     {
      "date": "2026-10-05",
      "low": 159.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 30
     },
     {
@@ -3911,23 +3911,23 @@
     },
     {
      "date": "2026-10-09",
-     "low": 157.73,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-10",
-     "low": 157.73,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 159.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 17
     },
     {
      "date": "2026-10-11",
-     "low": 157.73,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 17
     }
    ]
@@ -4558,7 +4558,7 @@
      "date": "2026-10-06",
      "low": 1059.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 20
     },
     {
@@ -4572,14 +4572,14 @@
      "date": "2026-10-08",
      "low": 1059.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 18
     },
     {
      "date": "2026-10-09",
      "low": 1059.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 17
     },
     {
@@ -4612,11 +4612,11 @@
    "week_high": 354.99,
    "week_open": 354.99,
    "week_close": 354.99,
-   "typical_price_end": 379.99,
+   "typical_price_end": 399.99,
    "prev_week_close": 354.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 6,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-purple-8tb-35-5640-rpm-sata",
@@ -4625,35 +4625,35 @@
      "date": "2026-10-05",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-06",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-07",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-08",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-09",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 4
     },
     {
@@ -4667,7 +4667,7 @@
      "date": "2026-10-11",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 6
     }
    ]
@@ -4686,11 +4686,11 @@
    "week_high": 329.99,
    "week_open": 329.99,
    "week_close": 329.99,
-   "typical_price_end": 398.99,
+   "typical_price_end": 467.99,
    "prev_week_close": 329.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon",
    "url": "https://hdd.live/drives/western-digital-my-book-8tb-external-hard-drive",
@@ -4706,42 +4706,42 @@
      "date": "2026-10-06",
      "low": 329.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-07",
      "low": 329.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-08",
      "low": 329.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-09",
      "low": 329.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-10",
      "low": 329.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-11",
      "low": 329.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -4834,11 +4834,11 @@
    "week_high": 289.99,
    "week_open": 289.99,
    "week_close": 289.99,
-   "typical_price_end": 296.985,
+   "typical_price_end": 299.99,
    "prev_week_close": 289.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 2,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-wd-purple-6tb-35-5400-rpm-sata",
@@ -4854,42 +4854,42 @@
      "date": "2026-10-06",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-07",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-08",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-09",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-10",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-11",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 2
     }
    ]
@@ -5069,35 +5069,35 @@
      "date": "2026-10-05",
      "low": 219.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-06",
      "low": 219.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-07",
      "low": 219.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-08",
      "low": 219.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-09",
      "low": 219.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
@@ -5499,14 +5499,14 @@
    "week_low": 166.14,
    "week_high": 239.99,
    "week_open": 166.14,
-   "week_close": 166.14,
+   "week_close": 239.99,
    "typical_price_end": 239.99,
    "prev_week_close": 166.14,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 44.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 25,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-elements-4tb-external-hard-drive-2",
    "daily": [
     {
@@ -5546,16 +5546,16 @@
     },
     {
      "date": "2026-10-10",
-     "low": 166.14,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 239.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-11",
-     "low": 166.14,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 239.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     }
    ]
@@ -5720,11 +5720,11 @@
    "launch_price": null,
    "week_low": 327.09,
    "week_high": 334.99,
-   "week_open": 330.06,
+   "week_open": 334.99,
    "week_close": 327.09,
    "typical_price_end": 334.99,
-   "prev_week_close": 330.06,
-   "change_vs_prev_week_pct": -0.9,
+   "prev_week_close": 334.99,
+   "change_vs_prev_week_pct": -2.4,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
@@ -5733,9 +5733,9 @@
    "daily": [
     {
      "date": "2026-10-05",
-     "low": 330.06,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 334.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -6018,11 +6018,11 @@
    "week_high": 149.99,
    "week_open": 149.99,
    "week_close": 149.99,
-   "typical_price_end": 149.99,
+   "typical_price_end": 159.99,
    "prev_week_close": 149.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Best Buy",
    "url": "https://hdd.live/drives/seagate-rugged-2tb",
@@ -6038,7 +6038,7 @@
      "date": "2026-10-06",
      "low": 149.99,
      "low_store": "Seagate Store",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 0
     },
     {
@@ -6066,14 +6066,14 @@
      "date": "2026-10-10",
      "low": 149.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-11",
      "low": 149.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -6288,7 +6288,7 @@
      "date": "2026-10-10",
      "low": 251.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 8
     },
     {
@@ -6389,8 +6389,8 @@
    "week_open": 299.99,
    "week_close": 299.99,
    "typical_price_end": 309.99,
-   "prev_week_close": 294.99,
-   "change_vs_prev_week_pct": 1.7,
+   "prev_week_close": 319.99,
+   "change_vs_prev_week_pct": -6.3,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 20,
@@ -6489,28 +6489,28 @@
      "date": "2026-10-07",
      "low": 529.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 10
     },
     {
      "date": "2026-10-08",
      "low": 529.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-09",
      "low": 529.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-10",
      "low": 529.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 24
     },
     {
@@ -6615,7 +6615,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 29,
+   "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-elements-port-5tb-external-hard-drive",
    "daily": [
@@ -6645,28 +6645,28 @@
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-09",
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-10",
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-11",
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     }
    ]
   },
@@ -6967,80 +6967,6 @@
    ]
   },
   {
-   "rank": 95,
-   "product_id": 4758,
-   "name": "Seagate Expansion 8TB External Hard Drive (STKP8000400)",
-   "maker": "Seagate",
-   "model": "Expansion",
-   "category": "hdd",
-   "part_number": "STKP8000400",
-   "upc": "763649160657",
-   "launch_price": null,
-   "week_low": 279.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
-   "week_close": 279.99,
-   "typical_price_end": 279.99,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 6,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://hdd.live/drives/seagate-expansion-8tb-external-hard-drive",
-   "daily": [
-    {
-     "date": "2026-10-05",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 9
-    },
-    {
-     "date": "2026-10-06",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-10-07",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-10-08",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 8
-    },
-    {
-     "date": "2026-10-09",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 7
-    },
-    {
-     "date": "2026-10-10",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 6
-    },
-    {
-     "date": "2026-10-11",
-     "low": 279.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 6
-    }
-   ]
-  },
-  {
    "rank": 96,
    "product_id": 6109,
    "name": "Seagate SkyHawk AI 8TB 3.5\" 7200 RPM SATA (ST8000VE001)",
@@ -7125,7 +7051,7 @@
    "upc": "718037901763",
    "launch_price": null,
    "week_low": 529.99,
-   "week_high": 534.99,
+   "week_high": 559.99,
    "week_open": 534.99,
    "week_close": 529.99,
    "typical_price_end": 534.99,
@@ -7153,9 +7079,9 @@
     },
     {
      "date": "2026-10-07",
-     "low": 529.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 559.99,
+     "low_store": "Adorama",
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -7426,7 +7352,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7443,7 +7369,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7494,7 +7420,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7511,14 +7437,14 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "16TB",
    "launch_price": null,
    "products_tracked": 74,
-   "products_in_stock_end": 17,
+   "products_in_stock_end": 16,
    "week_low": 529.99,
    "week_high": 559.99,
    "week_open": 529.99,

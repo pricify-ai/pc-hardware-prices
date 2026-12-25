@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:07Z",
+ "generated": "2026-12-25T12:13:10Z",
  "products": [
   {
    "rank": 1,
@@ -391,12 +391,12 @@
    "upc": "840006667506",
    "launch_price": null,
    "week_low": 129.99,
-   "week_high": 139.99,
-   "week_open": 139.99,
+   "week_high": 129.99,
+   "week_open": null,
    "week_close": 129.99,
-   "typical_price_end": 139.99,
-   "prev_week_close": 139.99,
-   "change_vs_prev_week_pct": -7.1,
+   "typical_price_end": 134.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
    "shops_in_stock_end": 29,
@@ -405,15 +405,15 @@
    "daily": [
     {
      "date": "2026-11-23",
-     "low": 139.99,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-24",
-     "low": 139.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
@@ -673,80 +673,6 @@
      "low_store": "Newegg",
      "retailers_in_stock": 5,
      "shops_in_stock": 10
-    }
-   ]
-  },
-  {
-   "rank": 10,
-   "product_id": 23900,
-   "name": "Seasonic Prime TX-1600 1600W 80+ Titanium Fully Modular ATX 3.1",
-   "maker": "Seasonic",
-   "model": "PRIME TX",
-   "category": "psu",
-   "part_number": "SSR-1600TR2",
-   "upc": "4711173878018",
-   "launch_price": null,
-   "week_low": 559.99,
-   "week_high": 559.99,
-   "week_open": 559.99,
-   "week_close": 559.99,
-   "typical_price_end": 559.99,
-   "prev_week_close": 559.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 32,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://psu.live/psus/seasonic-prime-tx-1600-160w-80-titanium-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-24",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-11-25",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-26",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-11-27",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-11-28",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-29",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 32
     }
    ]
   },
@@ -1081,7 +1007,7 @@
      "low": 78.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 25
+     "shops_in_stock": 24
     },
     {
      "date": "2026-11-25",
@@ -1222,7 +1148,7 @@
      "low": 79.99,
      "low_store": "Newegg",
      "retailers_in_stock": 4,
-     "shops_in_stock": 35
+     "shops_in_stock": 34
     },
     {
      "date": "2026-11-24",
@@ -2022,7 +1948,7 @@
    "week_high": 121.59,
    "week_open": 121.59,
    "week_close": 121.59,
-   "typical_price_end": 139.99,
+   "typical_price_end": 130.79,
    "prev_week_close": 121.59,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -2561,14 +2487,14 @@
      "low": 779.99,
      "low_store": "Newegg",
      "retailers_in_stock": 6,
-     "shops_in_stock": 35
+     "shops_in_stock": 34
     },
     {
      "date": "2026-11-25",
      "low": 779.93,
      "low_store": "Amazon",
      "retailers_in_stock": 6,
-     "shops_in_stock": 35
+     "shops_in_stock": 34
     },
     {
      "date": "2026-11-26",
@@ -5003,28 +4929,28 @@
      "low": 239.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-25",
      "low": 239.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-26",
      "low": 239.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-27",
      "low": 239.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-28",
@@ -5261,80 +5187,6 @@
      "low_store": "Amazon",
      "retailers_in_stock": 3,
      "shops_in_stock": 0
-    }
-   ]
-  },
-  {
-   "rank": 72,
-   "product_id": 25958,
-   "name": "ASUS TUF 1200W 80+ Platinum Fully Modular ATX 3.1",
-   "maker": "ASUS",
-   "model": "TUF",
-   "category": "psu",
-   "part_number": "TUF-GAMING-1200P",
-   "upc": "199291489677",
-   "launch_price": null,
-   "week_low": 219.99,
-   "week_high": 219.99,
-   "week_open": 219.99,
-   "week_close": 219.99,
-   "typical_price_end": 219.99,
-   "prev_week_close": 219.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 29,
-   "lowest_store_end": "Newegg",
-   "url": "https://psu.live/psus/asus-tuf-1200w-80-platinum-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 219.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-11-24",
-     "low": 219.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-11-25",
-     "low": 219.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-26",
-     "low": 219.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 24
-    },
-    {
-     "date": "2026-11-27",
-     "low": 219.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 23
-    },
-    {
-     "date": "2026-11-28",
-     "low": 219.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 23
-    },
-    {
-     "date": "2026-11-29",
-     "low": 219.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
     }
    ]
   },
@@ -6092,9 +5944,9 @@
    "week_high": 49.99,
    "week_open": 49.99,
    "week_close": 49.99,
-   "typical_price_end": 52.49,
-   "prev_week_close": 54.99,
-   "change_vs_prev_week_pct": -9.1,
+   "typical_price_end": 49.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 5,
@@ -6597,80 +6449,6 @@
    ]
   },
   {
-   "rank": 90,
-   "product_id": 23281,
-   "name": "Lian Li RB 550W 80+ Bronze ATX 3.1",
-   "maker": "Lian Li",
-   "model": "RB",
-   "category": "psu",
-   "part_number": "RB0550B",
-   "upc": "840353050075",
-   "launch_price": null,
-   "week_low": 49.99,
-   "week_high": 49.99,
-   "week_open": 49.99,
-   "week_close": 49.99,
-   "typical_price_end": 49.99,
-   "prev_week_close": 49.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 13,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://psu.live/psus/lian-li-rb-550w-80-bronze-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 23
-    },
-    {
-     "date": "2026-11-24",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 24
-    },
-    {
-     "date": "2026-11-25",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 19
-    },
-    {
-     "date": "2026-11-26",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 19
-    },
-    {
-     "date": "2026-11-27",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 19
-    },
-    {
-     "date": "2026-11-28",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 17
-    },
-    {
-     "date": "2026-11-29",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 13
-    }
-   ]
-  },
-  {
    "rank": 91,
    "product_id": 23408,
    "name": "Super Flower Leadex 1700W 80+ Titanium Fully Modular ATX 3.1",
@@ -6719,14 +6497,14 @@
      "low": 389.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 33
+     "shops_in_stock": 32
     },
     {
      "date": "2026-11-27",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 32
+     "shops_in_stock": 31
     },
     {
      "date": "2026-11-28",
@@ -7421,7 +7199,7 @@
    "week_high": 59.99,
    "week_open": 54.99,
    "week_close": 59.99,
-   "typical_price_end": 72.49,
+   "typical_price_end": 74.99,
    "prev_week_close": 54.99,
    "change_vs_prev_week_pct": 9.1,
    "days_in_stock": 7,
@@ -7438,7 +7216,7 @@
    "week_high": 69.99,
    "week_open": 69.99,
    "week_close": 69.99,
-   "typical_price_end": 108.79,
+   "typical_price_end": 114.39,
    "prev_week_close": 69.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7506,7 +7284,7 @@
    "week_high": 44.99,
    "week_open": 44.99,
    "week_close": 44.99,
-   "typical_price_end": 49.99,
+   "typical_price_end": 60.28,
    "prev_week_close": 44.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-21T06:49:28Z",
+ "generated": "2026-12-25T12:13:15Z",
  "products": [
   {
    "rank": 1,
@@ -613,12 +613,12 @@
    "upc": "840006667506",
    "launch_price": null,
    "week_low": 129.99,
-   "week_high": 134.99,
-   "week_open": 134.99,
+   "week_high": 129.99,
+   "week_open": null,
    "week_close": 129.99,
    "typical_price_end": 134.99,
-   "prev_week_close": 134.99,
-   "change_vs_prev_week_pct": -3.7,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
    "shops_in_stock_end": 35,
@@ -627,29 +627,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 134.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-12-15",
-     "low": 134.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-12-16",
-     "low": 134.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-12-17",
-     "low": 134.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
@@ -835,12 +835,12 @@
    "upc": "199291451322",
    "launch_price": null,
    "week_low": 229.99,
-   "week_high": 252.89,
-   "week_open": 252.89,
+   "week_high": 229.99,
+   "week_open": null,
    "week_close": 229.99,
    "typical_price_end": 229.99,
-   "prev_week_close": 252.89,
-   "change_vs_prev_week_pct": -9.1,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
    "shops_in_stock_end": 35,
@@ -849,29 +849,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 252.89,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 32
     },
     {
      "date": "2026-12-15",
-     "low": 252.89,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 33
     },
     {
      "date": "2026-12-16",
-     "low": 252.89,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-12-17",
-     "low": 252.89,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
@@ -1353,12 +1353,12 @@
    "upc": "4711173878018",
    "launch_price": null,
    "week_low": 539.99,
-   "week_high": 559.99,
-   "week_open": 559.99,
+   "week_high": 539.99,
+   "week_open": null,
    "week_close": 539.99,
    "typical_price_end": 559.99,
-   "prev_week_close": 559.99,
-   "change_vs_prev_week_pct": -3.6,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
    "shops_in_stock_end": 20,
@@ -1367,29 +1367,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 23
     },
     {
      "date": "2026-12-15",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 22
     },
     {
      "date": "2026-12-16",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 22
     },
     {
      "date": "2026-12-17",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 22
     },
@@ -1797,12 +1797,12 @@
    "upc": "195553722049",
    "launch_price": null,
    "week_low": 264.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
+   "week_high": 264.99,
+   "week_open": null,
    "week_close": 264.99,
    "typical_price_end": 264.99,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": -5.4,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 34,
@@ -1811,29 +1811,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
      "date": "2026-12-15",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
      "date": "2026-12-16",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 32
     },
     {
      "date": "2026-12-17",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
@@ -2537,12 +2537,12 @@
    "upc": "840353050075",
    "launch_price": null,
    "week_low": 44.99,
-   "week_high": 49.99,
-   "week_open": 49.99,
+   "week_high": 44.99,
+   "week_open": null,
    "week_close": 44.99,
    "typical_price_end": 49.99,
-   "prev_week_close": 49.99,
-   "change_vs_prev_week_pct": -10.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 33,
@@ -2551,29 +2551,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 18
     },
     {
      "date": "2026-12-15",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 19
     },
     {
      "date": "2026-12-16",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 19
     },
     {
      "date": "2026-12-17",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
@@ -2907,12 +2907,12 @@
    "upc": "199291489837",
    "launch_price": null,
    "week_low": 179.99,
-   "week_high": 189.08,
-   "week_open": 189.08,
+   "week_high": 179.99,
+   "week_open": null,
    "week_close": 179.99,
    "typical_price_end": 179.99,
-   "prev_week_close": 189.08,
-   "change_vs_prev_week_pct": -4.8,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 5,
@@ -2921,29 +2921,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 189.08,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-15",
-     "low": 189.08,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-16",
-     "low": 189.08,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-17",
-     "low": 189.08,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
@@ -4165,12 +4165,12 @@
    "upc": "840006696308",
    "launch_price": null,
    "week_low": 179.99,
-   "week_high": 209.99,
-   "week_open": 209.99,
+   "week_high": 179.99,
+   "week_open": null,
    "week_close": 179.99,
    "typical_price_end": 184.99,
-   "prev_week_close": 209.99,
-   "change_vs_prev_week_pct": -14.3,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 35,
@@ -4179,15 +4179,15 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 209.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 35
     },
     {
      "date": "2026-12-15",
-     "low": 209.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 35
     },
@@ -5941,12 +5941,12 @@
    "upc": "840006691242",
    "launch_price": null,
    "week_low": 99.99,
-   "week_high": 109.99,
-   "week_open": 109.99,
+   "week_high": 99.99,
+   "week_open": null,
    "week_close": 99.99,
    "typical_price_end": 109.99,
-   "prev_week_close": 109.99,
-   "change_vs_prev_week_pct": -9.1,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 5,
@@ -5955,29 +5955,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 109.99,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-15",
-     "low": 109.8,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-16",
-     "low": 109.8,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-12-17",
-     "low": 109.99,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
@@ -7051,12 +7051,12 @@
    "upc": "841501190230",
    "launch_price": null,
    "week_low": 599.99,
-   "week_high": 629.99,
-   "week_open": 629.99,
+   "week_high": 599.99,
+   "week_open": null,
    "week_close": 599.99,
    "typical_price_end": 627.49,
-   "prev_week_close": 629.99,
-   "change_vs_prev_week_pct": -4.8,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 29,
@@ -7065,29 +7065,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 629.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 31
     },
     {
      "date": "2026-12-15",
-     "low": 629.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-12-16",
-     "low": 629.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-12-17",
-     "low": 629.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
@@ -7469,8 +7469,8 @@
    "products_tracked": 41,
    "products_in_stock_end": 13,
    "week_low": 44.99,
-   "week_high": 45.57,
-   "week_open": 45.57,
+   "week_high": 44.99,
+   "week_open": null,
    "week_close": 44.99,
    "typical_price_end": 45.57,
    "prev_week_close": 44.99,

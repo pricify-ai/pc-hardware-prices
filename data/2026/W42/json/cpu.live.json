@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-19T06:08:02Z",
+ "generated": "2026-12-25T12:12:59Z",
  "products": [
   {
    "rank": 1,
@@ -28,7 +28,7 @@
    "prev_week_close": 439.99,
    "change_vs_prev_week_pct": 4.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-7-9850x3d",
@@ -37,123 +37,49 @@
      "date": "2026-10-12",
      "low": 439.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-13",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-14",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-15",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
-     "shops_in_stock": 35
-    }
-   ]
-  },
-  {
-   "rank": 2,
-   "product_id": 1716,
-   "name": "Intel Core Ultra 5 250K Plus",
-   "maker": "Intel",
-   "model": "Core Ultra 5 250K Plus",
-   "category": "cpu",
-   "part_number": "BX80768250K",
-   "upc": "735858553209",
-   "launch_price": 229.0,
-   "week_low": 199.99,
-   "week_high": 199.99,
-   "week_open": 199.99,
-   "week_close": 199.99,
-   "typical_price_end": 219.99,
-   "prev_week_close": 199.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://cpu.live/cpus/intel-core-ultra-5-250k-plus",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 199.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-10-13",
-     "low": 199.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-10-14",
-     "low": 199.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-10-15",
-     "low": 199.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-10-16",
-     "low": 199.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-10-17",
-     "low": 199.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-10-18",
-     "low": 199.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     }
    ]
@@ -167,7 +93,7 @@
    "category": "cpu",
    "part_number": "BX80768270K",
    "upc": "735858553308",
-   "launch_price": 349.0,
+   "launch_price": 299.0,
    "week_low": 279.99,
    "week_high": 279.99,
    "week_open": 279.99,
@@ -176,7 +102,7 @@
    "prev_week_close": 279.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/intel-core-ultra-7-270k-plus",
@@ -185,49 +111,49 @@
      "date": "2026-10-12",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-14",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-15",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     }
    ]
@@ -250,7 +176,7 @@
    "prev_week_close": 399.99,
    "change_vs_prev_week_pct": 7.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-7-9800x3d",
@@ -259,49 +185,49 @@
      "date": "2026-10-12",
      "low": 399.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-13",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-14",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-15",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     }
    ]
@@ -542,11 +468,11 @@
    "week_high": 1399.99,
    "week_open": 1399.99,
    "week_close": 1399.99,
-   "typical_price_end": 1435.3,
+   "typical_price_end": 1417.99,
    "prev_week_close": 1399.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 27,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-threadripper-9960x",
@@ -597,7 +523,7 @@
      "date": "2026-10-18",
      "low": 1399.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 27
     }
    ]
@@ -616,11 +542,11 @@
    "week_high": 2799.99,
    "week_open": 2794.0,
    "week_close": 2699.99,
-   "typical_price_end": 2846.995,
+   "typical_price_end": 2794.0,
    "prev_week_close": 2794.0,
    "change_vs_prev_week_pct": -3.4,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 25,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-threadripper-pro-9965wx",
@@ -629,49 +555,49 @@
      "date": "2026-10-12",
      "low": 2794.0,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-13",
      "low": 2794.0,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-14",
      "low": 2799.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-15",
      "low": 2794.0,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-16",
      "low": 2794.0,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-17",
      "low": 2699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-18",
      "low": 2699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     }
    ]
@@ -764,11 +690,11 @@
    "week_high": 289.99,
    "week_open": 289.99,
    "week_close": 289.99,
-   "typical_price_end": 339.0,
+   "typical_price_end": 309.99,
    "prev_week_close": 289.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-7-9700x",
@@ -777,49 +703,49 @@
      "date": "2026-10-12",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-14",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-15",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-16",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-17",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-18",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     }
    ]
@@ -838,7 +764,7 @@
    "week_high": 319.99,
    "week_open": 309.99,
    "week_close": 319.99,
-   "typical_price_end": 379.0,
+   "typical_price_end": 363.705,
    "prev_week_close": 309.99,
    "change_vs_prev_week_pct": 3.2,
    "days_in_stock": 7,
@@ -981,7 +907,7 @@
    "category": "cpu",
    "part_number": "BX8071514700",
    "upc": "735858547673",
-   "launch_price": 394.0,
+   "launch_price": 384.0,
    "week_low": 349.99,
    "week_high": 349.99,
    "week_open": 349.99,
@@ -1055,7 +981,7 @@
    "category": "cpu",
    "part_number": "BX80768225",
    "upc": "735858550826",
-   "launch_price": 183.0,
+   "launch_price": null,
    "week_low": 159.99,
    "week_high": 178.55,
    "week_open": 178.55,
@@ -1203,7 +1129,7 @@
    "category": "cpu",
    "part_number": "BX80768225F",
    "upc": "735858550840",
-   "launch_price": 165.0,
+   "launch_price": null,
    "week_low": 159.99,
    "week_high": 159.99,
    "week_open": 159.99,
@@ -1277,12 +1203,12 @@
    "category": "cpu",
    "part_number": "BX80768250KF",
    "upc": "735858553216",
-   "launch_price": 214.0,
+   "launch_price": null,
    "week_low": 179.99,
    "week_high": 179.99,
    "week_open": 179.99,
    "week_close": 179.99,
-   "typical_price_end": 199.99,
+   "typical_price_end": 189.99,
    "prev_week_close": 179.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -1351,7 +1277,7 @@
    "category": "cpu",
    "part_number": "BX80768235",
    "upc": "735858551397",
-   "launch_price": 257.0,
+   "launch_price": null,
    "week_low": 277.53,
    "week_high": 299.99,
    "week_open": 288.02,
@@ -1499,7 +1425,7 @@
    "category": "cpu",
    "part_number": "BX80768265",
    "upc": "735858550987",
-   "launch_price": 394.0,
+   "launch_price": null,
    "week_low": 359.76,
    "week_high": 369.6,
    "week_open": 359.78,
@@ -1573,7 +1499,7 @@
    "category": "cpu",
    "part_number": "BX80720654",
    "upc": "735858552585",
-   "launch_price": 1329.0,
+   "launch_price": null,
    "week_low": 1299.99,
    "week_high": 1299.99,
    "week_open": 1299.99,
@@ -1665,35 +1591,35 @@
      "date": "2026-10-12",
      "low": 7499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-13",
      "low": 7499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-14",
      "low": 7499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-15",
      "low": 7499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-16",
      "low": 7499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     },
     {
@@ -1800,11 +1726,11 @@
    "week_high": 329.99,
    "week_open": 329.99,
    "week_close": 329.99,
-   "typical_price_end": 348.0,
+   "typical_price_end": 347.99,
    "prev_week_close": 329.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-7-7800x3d",
@@ -1813,49 +1739,49 @@
      "date": "2026-10-12",
      "low": 329.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-13",
      "low": 329.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-14",
      "low": 329.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
      "low": 329.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 329.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 329.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 329.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     }
    ]
@@ -1869,7 +1795,7 @@
    "category": "cpu",
    "part_number": "BX80768285K",
    "upc": "735858550383",
-   "launch_price": 599.0,
+   "launch_price": 589.0,
    "week_low": 419.99,
    "week_high": 449.99,
    "week_open": 419.99,
@@ -2017,14 +1943,14 @@
    "category": "cpu",
    "part_number": "BX8071514500",
    "upc": "735858547611",
-   "launch_price": 242.0,
+   "launch_price": 232.0,
    "week_low": 247.97,
-   "week_high": 247.99,
-   "week_open": 247.99,
+   "week_high": 269.1,
+   "week_open": 269.1,
    "week_close": 247.97,
    "typical_price_end": 247.99,
-   "prev_week_close": 247.99,
-   "change_vs_prev_week_pct": -0.0,
+   "prev_week_close": 269.1,
+   "change_vs_prev_week_pct": -7.9,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
@@ -2033,37 +1959,37 @@
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 247.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 269.1,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 247.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 247.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 247.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 247.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -2096,7 +2022,7 @@
    "week_high": 219.99,
    "week_open": 219.99,
    "week_close": 219.99,
-   "typical_price_end": 249.0,
+   "typical_price_end": 234.99,
    "prev_week_close": 219.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -2174,7 +2100,7 @@
    "prev_week_close": 189.0,
    "change_vs_prev_week_pct": -0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon",
    "url": "https://cpu.live/cpus/amd-ryzen-7-5700x",
@@ -2183,49 +2109,49 @@
      "date": "2026-10-12",
      "low": 189.0,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 189.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 189.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 188.98,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 189.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
      "low": 188.98,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
      "low": 188.98,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -2244,11 +2170,11 @@
    "week_high": 194.95,
    "week_open": 194.95,
    "week_close": 194.95,
-   "typical_price_end": 197.47,
+   "typical_price_end": 194.95,
    "prev_week_close": 194.95,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 3,
    "lowest_store_end": "B&H Photo",
    "url": "https://cpu.live/cpus/amd-ryzen-5-8600g",
@@ -2257,49 +2183,49 @@
      "date": "2026-10-12",
      "low": 194.95,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-13",
      "low": 194.95,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-14",
      "low": 194.95,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-15",
      "low": 185.98,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-16",
      "low": 194.95,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-17",
      "low": 194.95,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-18",
      "low": 194.95,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 3
     }
    ]
@@ -2313,16 +2239,16 @@
    "category": "cpu",
    "part_number": "BX8071514700K",
    "upc": "735858546928",
-   "launch_price": 419.0,
+   "launch_price": 409.0,
    "week_low": 279.99,
    "week_high": 279.99,
    "week_open": 279.99,
    "week_close": 279.99,
-   "typical_price_end": 344.495,
+   "typical_price_end": 389.99,
    "prev_week_close": 279.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 5,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/intel-core-i7-14700k",
@@ -2331,49 +2257,49 @@
      "date": "2026-10-12",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-13",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-14",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-15",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-16",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-17",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-18",
      "low": 279.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     }
    ]
@@ -2461,7 +2387,7 @@
    "category": "cpu",
    "part_number": "BX8071512900K",
    "upc": "735858499613",
-   "launch_price": 658.0,
+   "launch_price": 589.0,
    "week_low": 399.99,
    "week_high": 399.99,
    "week_open": 399.99,
@@ -2479,7 +2405,7 @@
      "date": "2026-10-12",
      "low": 399.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     },
     {
@@ -2609,7 +2535,7 @@
    "category": "cpu",
    "part_number": "BX8071512700KF",
    "upc": "735858498982",
-   "launch_price": 432.0,
+   "launch_price": 384.0,
    "week_low": 265.0,
    "week_high": 284.99,
    "week_open": 284.99,
@@ -2683,16 +2609,16 @@
    "category": "cpu",
    "part_number": "BX8071514700KF",
    "upc": "735858546942",
-   "launch_price": 394.0,
+   "launch_price": 384.0,
    "week_low": 345.99,
    "week_high": 354.99,
    "week_open": 354.99,
    "week_close": 348.37,
-   "typical_price_end": 359.99,
+   "typical_price_end": 354.18,
    "prev_week_close": 354.99,
    "change_vs_prev_week_pct": -1.9,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon",
    "url": "https://cpu.live/cpus/intel-core-i7-14700kf",
@@ -2701,49 +2627,49 @@
      "date": "2026-10-12",
      "low": 354.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 345.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 350.91,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 348.39,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 350.89,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
      "low": 353.78,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
      "low": 348.37,
      "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
    ]
@@ -2757,7 +2683,7 @@
    "category": "cpu",
    "part_number": "BX8071512700K",
    "upc": "735858498920",
-   "launch_price": 460.0,
+   "launch_price": 409.0,
    "week_low": 294.99,
    "week_high": 299.99,
    "week_open": 294.99,
@@ -2831,7 +2757,7 @@
    "category": "cpu",
    "part_number": "BX8071514900",
    "upc": "735858547635",
-   "launch_price": 579.0,
+   "launch_price": 549.0,
    "week_low": 559.99,
    "week_high": 559.99,
    "week_open": 559.99,
@@ -2910,11 +2836,11 @@
    "week_high": 1499.99,
    "week_open": 1499.99,
    "week_close": 1499.99,
-   "typical_price_end": 1591.64,
+   "typical_price_end": 1574.99,
    "prev_week_close": 1499.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 31,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-threadripper-pro-9955wx",
@@ -2930,42 +2856,42 @@
      "date": "2026-10-13",
      "low": 1499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-14",
      "low": 1499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-15",
      "low": 1499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-16",
      "low": 1499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-17",
      "low": 1499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 1499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 31
     }
    ]
@@ -3053,7 +2979,7 @@
    "category": "cpu",
    "part_number": "BX8071514600K",
    "upc": "735858546881",
-   "launch_price": 329.0,
+   "launch_price": 319.0,
    "week_low": 249.97,
    "week_high": 249.99,
    "week_open": 249.97,
@@ -3145,14 +3071,14 @@
      "date": "2026-10-12",
      "low": 1099.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-13",
      "low": 1099.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 30
     },
     {
@@ -3166,14 +3092,14 @@
      "date": "2026-10-15",
      "low": 1099.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 31
     },
     {
      "date": "2026-10-16",
      "low": 1099.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 31
     },
     {
@@ -3280,7 +3206,7 @@
    "week_high": 319.99,
    "week_open": 319.99,
    "week_close": 319.99,
-   "typical_price_end": 344.475,
+   "typical_price_end": 339.95,
    "prev_week_close": 319.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -3423,7 +3349,7 @@
    "category": "cpu",
    "part_number": "100-000001460",
    "upc": "618996800100",
-   "launch_price": 10588.0,
+   "launch_price": null,
    "week_low": 5499.99,
    "week_high": 5999.99,
    "week_open": 5999.99,
@@ -3571,7 +3497,7 @@
    "category": "cpu",
    "part_number": "BX8071514400",
    "upc": "735858547574",
-   "launch_price": 231.0,
+   "launch_price": 221.0,
    "week_low": 199.99,
    "week_high": 199.99,
    "week_open": 199.99,
@@ -3793,7 +3719,7 @@
    "category": "cpu",
    "part_number": "BX80720676X",
    "upc": "735858552936",
-   "launch_price": 2759.0,
+   "launch_price": null,
    "week_low": 2999.99,
    "week_high": 2999.99,
    "week_open": 2999.99,
@@ -3867,7 +3793,7 @@
    "category": "cpu",
    "part_number": "BX8071514400F",
    "upc": "735858547581",
-   "launch_price": 206.0,
+   "launch_price": 196.0,
    "week_low": 161.08,
    "week_high": 161.1,
    "week_open": 161.1,
@@ -3941,7 +3867,7 @@
    "category": "cpu",
    "part_number": "BX8071514100F",
    "upc": "735858547536",
-   "launch_price": 119.0,
+   "launch_price": 109.0,
    "week_low": 99.99,
    "week_high": 99.99,
    "week_open": 99.99,
@@ -4015,7 +3941,7 @@
    "category": "cpu",
    "part_number": "BX8071514600KF",
    "upc": "735858546904",
-   "launch_price": 304.0,
+   "launch_price": 294.0,
    "week_low": 229.1,
    "week_high": 237.38,
    "week_open": 237.38,
@@ -4089,7 +4015,7 @@
    "category": "cpu",
    "part_number": "BX80720658X",
    "upc": "735858552530",
-   "launch_price": 1879.0,
+   "launch_price": null,
    "week_low": 1999.99,
    "week_high": 1999.99,
    "week_open": 1999.99,
@@ -4163,16 +4089,16 @@
    "category": "cpu",
    "part_number": "BX8071514900K",
    "upc": "735858546966",
-   "launch_price": 599.0,
+   "launch_price": 589.0,
    "week_low": 379.99,
    "week_high": 379.99,
    "week_open": 379.99,
    "week_close": 379.99,
-   "typical_price_end": 474.495,
+   "typical_price_end": 549.99,
    "prev_week_close": 379.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/intel-core-i9-14900k",
@@ -4181,49 +4107,49 @@
      "date": "2026-10-12",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-13",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-14",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-15",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-16",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-17",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-18",
      "low": 379.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     }
    ]
@@ -4237,7 +4163,7 @@
    "category": "cpu",
    "part_number": "PK8072007045600",
    "upc": null,
-   "launch_price": 2419.0,
+   "launch_price": null,
    "week_low": 2701.2,
    "week_high": 2801.2,
    "week_open": 2801.2,
@@ -4385,7 +4311,7 @@
    "category": "cpu",
    "part_number": "100-100001558WOF",
    "upc": "730143317306",
-   "launch_price": 399.0,
+   "launch_price": null,
    "week_low": 427.99,
    "week_high": 427.99,
    "week_open": 427.99,
@@ -4403,35 +4329,35 @@
      "date": "2026-10-12",
      "low": 427.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-13",
      "low": 427.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-14",
      "low": 427.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-15",
      "low": 427.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-16",
      "low": 427.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
@@ -4459,7 +4385,7 @@
    "category": "cpu",
    "part_number": "100-000001554",
    "upc": "618996800049",
-   "launch_price": 9238.0,
+   "launch_price": null,
    "week_low": 4950.0,
    "week_high": 4950.0,
    "week_open": 4950.0,
@@ -4533,7 +4459,7 @@
    "category": "cpu",
    "part_number": "BX8071514100",
    "upc": "735858547512",
-   "launch_price": 144.0,
+   "launch_price": 134.0,
    "week_low": 139.99,
    "week_high": 139.99,
    "week_open": 139.99,
@@ -4686,11 +4612,11 @@
    "week_high": 159.99,
    "week_open": 159.99,
    "week_close": 159.99,
-   "typical_price_end": 186.955,
+   "typical_price_end": 159.99,
    "prev_week_close": 159.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 3,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-5-7600",
@@ -4713,35 +4639,35 @@
      "date": "2026-10-14",
      "low": 159.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-15",
      "low": 159.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-16",
      "low": 159.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-17",
      "low": 159.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-18",
      "low": 159.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     }
    ]
@@ -4829,7 +4755,7 @@
    "category": "cpu",
    "part_number": "CD8067304126200",
    "upc": "715663083924",
-   "launch_price": 989.0,
+   "launch_price": null,
    "week_low": 534.94,
    "week_high": 574.45,
    "week_open": 534.94,
@@ -4977,7 +4903,7 @@
    "category": "cpu",
    "part_number": "BX80720678X",
    "upc": "735858552882",
-   "launch_price": 4139.0,
+   "launch_price": null,
    "week_low": 4589.99,
    "week_high": 4589.99,
    "week_open": 4589.99,
@@ -5199,7 +5125,7 @@
    "category": "cpu",
    "part_number": "BX80768265KF",
    "upc": "735858550444",
-   "launch_price": 389.0,
+   "launch_price": 379.0,
    "week_low": 269.99,
    "week_high": 269.99,
    "week_open": 269.99,
@@ -5245,14 +5171,14 @@
      "date": "2026-10-16",
      "low": 269.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-17",
      "low": 269.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 8
     },
     {
@@ -5273,7 +5199,7 @@
    "category": "cpu",
    "part_number": "100-000000837",
    "upc": "465283206943",
-   "launch_price": 11053.0,
+   "launch_price": null,
    "week_low": 7499.99,
    "week_high": 7499.99,
    "week_open": 7499.99,
@@ -5365,35 +5291,35 @@
      "date": "2026-10-12",
      "low": 239.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 239.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 239.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 239.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 239.0,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -5430,7 +5356,7 @@
    "prev_week_close": 129.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 1,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-5-8400f-phoenix-am5",
@@ -5481,7 +5407,7 @@
      "date": "2026-10-18",
      "low": 129.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 1
     }
    ]
@@ -5495,7 +5421,7 @@
    "category": "cpu",
    "part_number": "BX80768245K",
    "upc": "735858550543",
-   "launch_price": 319.0,
+   "launch_price": 309.0,
    "week_low": 169.99,
    "week_high": 169.99,
    "week_open": 169.99,
@@ -5573,14 +5499,14 @@
    "week_low": 249.99,
    "week_high": 249.99,
    "week_open": 249.99,
-   "week_close": 249.99,
-   "typical_price_end": 249.99,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": 249.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 3,
+   "retailers_in_stock_end": 0,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": null,
    "url": "https://cpu.live/cpus/amd-ryzen-7-5800x-3",
    "daily": [
     {
@@ -5606,30 +5532,30 @@
     },
     {
      "date": "2026-10-15",
-     "low": 249.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
-     "low": 249.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
-     "low": 249.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
-     "low": 249.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
      "shops_in_stock": 0
     }
    ]
@@ -5643,16 +5569,16 @@
    "category": "cpu",
    "part_number": "BX80768245KF",
    "upc": "735858550567",
-   "launch_price": 304.0,
+   "launch_price": 294.0,
    "week_low": 179.99,
    "week_high": 179.99,
    "week_open": 179.99,
    "week_close": 179.99,
-   "typical_price_end": 189.99,
-   "prev_week_close": 177.0,
-   "change_vs_prev_week_pct": 1.7,
+   "typical_price_end": 179.99,
+   "prev_week_close": 179.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 4,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://cpu.live/cpus/intel-core-ultra-5-245kf",
@@ -5668,42 +5594,42 @@
      "date": "2026-10-13",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-14",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-15",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-16",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-17",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-18",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 4
     }
    ]
@@ -5791,7 +5717,7 @@
    "category": "cpu",
    "part_number": "BX8071512900KF",
    "upc": "735858499163",
-   "launch_price": 630.0,
+   "launch_price": 564.0,
    "week_low": 333.99,
    "week_high": 334.99,
    "week_open": 334.99,
@@ -5939,7 +5865,7 @@
    "category": "cpu",
    "part_number": "BX80720696X",
    "upc": "735858552486",
-   "launch_price": 6169.0,
+   "launch_price": null,
    "week_low": 6999.0,
    "week_high": 6999.0,
    "week_open": 6999.0,
@@ -6024,55 +5950,55 @@
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Walmart",
+   "lowest_store_end": "Amazon",
    "url": "https://cpu.live/cpus/amd-ryzen-threadripper-pro-5995wx",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 6049.99,
-     "low_store": "Walmart",
+     "low_store": "Amazon",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 6049.99,
-     "low_store": "Walmart",
+     "low_store": "Amazon",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 6049.99,
-     "low_store": "Walmart",
+     "low_store": "Amazon",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 6049.99,
-     "low_store": "Walmart",
+     "low_store": "Amazon",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 6049.99,
-     "low_store": "Walmart",
+     "low_store": "Amazon",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
      "low": 6049.99,
-     "low_store": "Walmart",
+     "low_store": "Amazon",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
      "low": 6049.99,
-     "low_store": "Walmart",
+     "low_store": "Amazon",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     }
@@ -6265,23 +6191,23 @@
     },
     {
      "date": "2026-10-14",
-     "low": 7404.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 7404.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
-     "low": 7404.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 7404.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
-     "low": 7404.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 7404.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -6310,66 +6236,66 @@
    "part_number": "100-100000644BOX",
    "upc": "730143314169",
    "launch_price": 129.0,
-   "week_low": 79.99,
-   "week_high": 79.99,
-   "week_open": 79.99,
-   "week_close": 79.99,
-   "typical_price_end": 99.11,
-   "prev_week_close": 79.99,
+   "week_low": 118.23,
+   "week_high": 118.23,
+   "week_open": null,
+   "week_close": 118.23,
+   "typical_price_end": 118.23,
+   "prev_week_close": 118.23,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "days_in_stock": 6,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Walmart",
    "url": "https://cpu.live/cpus/amd-ryzen-5-4500-2",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 79.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
-     "low": 79.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 118.23,
+     "low_store": "Walmart",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
-     "low": 79.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 118.23,
+     "low_store": "Walmart",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
-     "low": 79.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 118.23,
+     "low_store": "Walmart",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
-     "low": 79.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 118.23,
+     "low_store": "Walmart",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
-     "low": 79.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 118.23,
+     "low_store": "Walmart",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
-     "low": 79.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 118.23,
+     "low_store": "Walmart",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     }
    ]
@@ -6383,14 +6309,14 @@
    "category": "cpu",
    "part_number": "PK8072006347500",
    "upc": "612192623433",
-   "launch_price": 1554.0,
+   "launch_price": null,
    "week_low": 1495.99,
    "week_high": 1495.99,
-   "week_open": 1495.99,
+   "week_open": null,
    "week_close": 1495.99,
    "typical_price_end": 1495.99,
-   "prev_week_close": 1495.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 6,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -6457,10 +6383,10 @@
    "category": "cpu",
    "part_number": "PK8072006270000",
    "upc": null,
-   "launch_price": 8739.0,
+   "launch_price": null,
    "week_low": 6848.99,
    "week_high": 6848.99,
-   "week_open": 6848.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
    "prev_week_close": null,
@@ -6531,7 +6457,7 @@
    "category": "cpu",
    "part_number": "PK8072006269900",
    "upc": null,
-   "launch_price": 10746.0,
+   "launch_price": null,
    "week_low": 8999.0,
    "week_high": 8999.0,
    "week_open": 8999.0,
@@ -6605,7 +6531,7 @@
    "category": "cpu",
    "part_number": "BX8071514700F",
    "upc": "735858547680",
-   "launch_price": 369.0,
+   "launch_price": 359.0,
    "week_low": 329.99,
    "week_high": 329.99,
    "week_open": 329.99,
@@ -6671,80 +6597,6 @@
    ]
   },
   {
-   "rank": 91,
-   "product_id": 8013,
-   "name": "Intel Core i9-14900KF",
-   "maker": "Intel",
-   "model": "Core i9-14900KF",
-   "category": "cpu",
-   "part_number": "BX8071514900KF",
-   "upc": "735858546980",
-   "launch_price": 574.0,
-   "week_low": 429.94,
-   "week_high": 429.94,
-   "week_open": 429.94,
-   "week_close": 429.94,
-   "typical_price_end": 429.94,
-   "prev_week_close": 429.94,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
-   "url": "https://cpu.live/cpus/intel-core-i9-14900kf",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 429.94,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-13",
-     "low": 429.94,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-14",
-     "low": 429.94,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-15",
-     "low": 429.94,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-16",
-     "low": 429.94,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-17",
-     "low": 429.94,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-18",
-     "low": 429.94,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    }
-   ]
-  },
-  {
    "rank": 92,
    "product_id": 2242,
    "name": "AMD EPYC 4585PX",
@@ -6753,7 +6605,7 @@
    "category": "cpu",
    "part_number": "100-100001561WOF",
    "upc": "730143317337",
-   "launch_price": 699.0,
+   "launch_price": null,
    "week_low": 699.99,
    "week_high": 699.99,
    "week_open": 699.99,
@@ -6827,7 +6679,7 @@
    "category": "cpu",
    "part_number": "BX80768285",
    "upc": "675902155471",
-   "launch_price": 579.0,
+   "launch_price": null,
    "week_low": 639.99,
    "week_high": 662.99,
    "week_open": 639.99,
@@ -6967,80 +6819,6 @@
    ]
   },
   {
-   "rank": 95,
-   "product_id": 7337,
-   "name": "AMD Ryzen 7 9800X3D (Tray)",
-   "maker": "AMD",
-   "model": "Ryzen 7 9800X3D",
-   "category": "cpu",
-   "part_number": "100-000001084",
-   "upc": "000473679710",
-   "launch_price": 479.0,
-   "week_low": 449.99,
-   "week_high": 449.99,
-   "week_open": 449.99,
-   "week_close": 449.99,
-   "typical_price_end": 449.99,
-   "prev_week_close": 449.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://cpu.live/cpus/amd-ryzen-7-9800x3d-tray",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 449.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-13",
-     "low": 449.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-14",
-     "low": 449.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-15",
-     "low": 449.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-10-16",
-     "low": 449.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-10-17",
-     "low": 449.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-18",
-     "low": 449.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    }
-   ]
-  },
-  {
    "rank": 96,
    "product_id": 10492,
    "name": "Intel Xeon 6530P (Tray)",
@@ -7049,7 +6827,7 @@
    "category": "cpu",
    "part_number": "PK8072006347400",
    "upc": "612192603350",
-   "launch_price": 2502.0,
+   "launch_price": null,
    "week_low": 4099.99,
    "week_high": 4099.99,
    "week_open": 4099.99,
@@ -7123,7 +6901,7 @@
    "category": "cpu",
    "part_number": "100-000001561",
    "upc": null,
-   "launch_price": 699.0,
+   "launch_price": null,
    "week_low": 729.0,
    "week_high": 729.0,
    "week_open": 729.0,
@@ -7189,80 +6967,6 @@
    ]
   },
   {
-   "rank": 98,
-   "product_id": 7928,
-   "name": "AMD Ryzen 7 7800X3D (Tray)",
-   "maker": "AMD",
-   "model": "Ryzen 7 7800X3D",
-   "category": "cpu",
-   "part_number": "100-000000910",
-   "upc": null,
-   "launch_price": 449.0,
-   "week_low": 399.99,
-   "week_high": 399.99,
-   "week_open": 399.99,
-   "week_close": 399.99,
-   "typical_price_end": 399.99,
-   "prev_week_close": 399.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://cpu.live/cpus/amd-ryzen-7-7800x3d-tray",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 399.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 4
-    },
-    {
-     "date": "2026-10-13",
-     "low": 399.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-14",
-     "low": 399.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-15",
-     "low": 399.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-16",
-     "low": 399.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-17",
-     "low": 399.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-10-18",
-     "low": 399.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    }
-   ]
-  },
-  {
    "rank": 99,
    "product_id": 2104,
    "name": "Intel Xeon 658X (Tray)",
@@ -7271,7 +6975,7 @@
    "category": "cpu",
    "part_number": "PK8072007045700",
    "upc": "675902237788",
-   "launch_price": 1879.0,
+   "launch_price": null,
    "week_low": 2199.0,
    "week_high": 2199.0,
    "week_open": 2199.0,
@@ -7345,7 +7049,7 @@
    "category": "cpu",
    "part_number": "PK8072007045400",
    "upc": "675902237764",
-   "launch_price": 4139.0,
+   "launch_price": null,
    "week_low": 4699.0,
    "week_high": 4699.0,
    "week_open": 4699.0,
@@ -7413,25 +7117,8 @@
  ],
  "models": [
   {
-   "name": "Core Ultra 5 250K Plus",
-   "launch_price": 229.0,
-   "products_tracked": 2,
-   "products_in_stock_end": 2,
-   "week_low": 199.99,
-   "week_high": 199.99,
-   "week_open": 199.99,
-   "week_close": 199.99,
-   "typical_price_end": 219.99,
-   "prev_week_close": 199.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)"
-  },
-  {
    "name": "Core i9-13900KS",
-   "launch_price": 689.0,
+   "launch_price": 699.0,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 519.99,
@@ -7448,7 +7135,7 @@
   },
   {
    "name": "EPYC 4465P",
-   "launch_price": 399.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 427.99,
@@ -7465,18 +7152,18 @@
   },
   {
    "name": "EPYC 4545P",
-   "launch_price": 549.0,
+   "launch_price": null,
    "products_tracked": 2,
-   "products_in_stock_end": 2,
+   "products_in_stock_end": 1,
    "week_low": 519.99,
    "week_high": 519.99,
    "week_open": 519.99,
    "week_close": 519.99,
-   "typical_price_end": 556.49,
+   "typical_price_end": 519.99,
    "prev_week_close": 519.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg"
   },
@@ -7489,11 +7176,11 @@
    "week_high": 129.99,
    "week_open": 129.99,
    "week_close": 129.99,
-   "typical_price_end": 169.0,
+   "typical_price_end": 159.495,
    "prev_week_close": 129.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 6,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7523,11 +7210,11 @@
    "week_high": 219.99,
    "week_open": 219.99,
    "week_close": 219.99,
-   "typical_price_end": 244.0,
+   "typical_price_end": 239.0,
    "prev_week_close": 219.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7557,11 +7244,11 @@
    "week_high": 329.99,
    "week_open": 329.99,
    "week_close": 329.99,
-   "typical_price_end": 348.0,
+   "typical_price_end": 347.99,
    "prev_week_close": 329.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7574,11 +7261,11 @@
    "week_high": 289.99,
    "week_open": 289.99,
    "week_close": 289.99,
-   "typical_price_end": 339.0,
+   "typical_price_end": 309.99,
    "prev_week_close": 289.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7595,7 +7282,7 @@
    "prev_week_close": 399.99,
    "change_vs_prev_week_pct": 7.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7605,16 +7292,16 @@
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 439.99,
-   "week_high": 459.99,
+   "week_high": 439.99,
    "week_open": 439.99,
-   "week_close": 459.99,
+   "week_close": null,
    "typical_price_end": 484.0,
    "prev_week_close": 439.99,
-   "change_vs_prev_week_pct": 4.5,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)"
+   "lowest_store_end": null
   },
   {
    "name": "Ryzen 9 9950X",
@@ -7622,37 +7309,20 @@
    "products_tracked": 3,
    "products_in_stock_end": 2,
    "week_low": 479.99,
-   "week_high": 519.99,
+   "week_high": 479.99,
    "week_open": 479.99,
-   "week_close": 519.99,
+   "week_close": null,
    "typical_price_end": 539.0,
    "prev_week_close": 479.99,
-   "change_vs_prev_week_pct": 8.3,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)"
-  },
-  {
-   "name": "Ryzen 9 9950X3D",
-   "launch_price": 699.0,
-   "products_tracked": 2,
-   "products_in_stock_end": 2,
-   "week_low": 649.99,
-   "week_high": 649.99,
-   "week_open": 649.99,
-   "week_close": 649.99,
-   "typical_price_end": 695.495,
-   "prev_week_close": 649.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)"
+   "lowest_store_end": null
   },
   {
    "name": "Xeon 654",
-   "launch_price": 1329.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 1299.99,
@@ -7669,7 +7339,7 @@
   },
   {
    "name": "Xeon 658X",
-   "launch_price": 1879.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 1999.99,
@@ -7686,7 +7356,7 @@
   },
   {
    "name": "Xeon 676X",
-   "launch_price": 2759.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 2999.99,
@@ -7703,7 +7373,7 @@
   },
   {
    "name": "Xeon 678X",
-   "launch_price": 4139.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 4589.99,
@@ -7720,7 +7390,7 @@
   },
   {
    "name": "Xeon 696X",
-   "launch_price": 6169.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 6999.0,
@@ -7737,7 +7407,7 @@
   },
   {
    "name": "Xeon Silver 4208",
-   "launch_price": 481.0,
+   "launch_price": null,
    "products_tracked": 5,
    "products_in_stock_end": 2,
    "week_low": 459.99,
@@ -7754,7 +7424,7 @@
   },
   {
    "name": "Xeon W7-3565X",
-   "launch_price": 2968.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 3499.0,
@@ -7771,7 +7441,7 @@
   },
   {
    "name": "Xeon w5-2455X",
-   "launch_price": 1153.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 2,
    "week_low": 839.99,
@@ -7788,7 +7458,7 @@
   },
   {
    "name": "Core Ultra 5 225",
-   "launch_price": 183.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 159.99,
@@ -7805,7 +7475,7 @@
   },
   {
    "name": "Core Ultra 5 225F",
-   "launch_price": 165.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 159.99,
@@ -7822,7 +7492,7 @@
   },
   {
    "name": "Core Ultra 5 235",
-   "launch_price": 257.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 277.53,
@@ -7839,7 +7509,7 @@
   },
   {
    "name": "Core Ultra 5 245K",
-   "launch_price": 319.0,
+   "launch_price": 309.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 169.99,
@@ -7856,7 +7526,24 @@
   },
   {
    "name": "Core Ultra 5 245KF",
-   "launch_price": 304.0,
+   "launch_price": 294.0,
+   "products_tracked": 1,
+   "products_in_stock_end": 1,
+   "week_low": 179.99,
+   "week_high": 179.99,
+   "week_open": 179.99,
+   "week_close": 179.99,
+   "typical_price_end": 179.99,
+   "prev_week_close": 179.99,
+   "change_vs_prev_week_pct": 0.0,
+   "days_in_stock": 7,
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 4,
+   "lowest_store_end": "Central Computers (in store)"
+  },
+  {
+   "name": "Core Ultra 5 250KF Plus",
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 179.99,
@@ -7864,23 +7551,6 @@
    "week_open": 179.99,
    "week_close": 179.99,
    "typical_price_end": 189.99,
-   "prev_week_close": 177.0,
-   "change_vs_prev_week_pct": 1.7,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 4,
-   "lowest_store_end": "Central Computers (in store)"
-  },
-  {
-   "name": "Core Ultra 5 250KF Plus",
-   "launch_price": 214.0,
-   "products_tracked": 1,
-   "products_in_stock_end": 1,
-   "week_low": 179.99,
-   "week_high": 179.99,
-   "week_open": 179.99,
-   "week_close": 179.99,
-   "typical_price_end": 199.99,
    "prev_week_close": 179.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7890,7 +7560,7 @@
   },
   {
    "name": "Core Ultra 7 265",
-   "launch_price": 394.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 359.76,
@@ -7907,7 +7577,7 @@
   },
   {
    "name": "Core Ultra 7 265K",
-   "launch_price": 404.0,
+   "launch_price": 394.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 289.99,
@@ -7924,7 +7594,7 @@
   },
   {
    "name": "Core Ultra 7 265KF",
-   "launch_price": 389.0,
+   "launch_price": 379.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 269.99,
@@ -7941,7 +7611,7 @@
   },
   {
    "name": "Core Ultra 7 270K Plus",
-   "launch_price": 349.0,
+   "launch_price": 299.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 279.99,
@@ -7952,13 +7622,13 @@
    "prev_week_close": 279.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "Core Ultra 9 285",
-   "launch_price": 579.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 639.99,
@@ -7975,7 +7645,7 @@
   },
   {
    "name": "Core Ultra 9 285K",
-   "launch_price": 599.0,
+   "launch_price": 589.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 419.99,
@@ -7992,7 +7662,7 @@
   },
   {
    "name": "Core i3-14100",
-   "launch_price": 144.0,
+   "launch_price": 134.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 139.99,
@@ -8009,7 +7679,7 @@
   },
   {
    "name": "Core i3-14100F",
-   "launch_price": 119.0,
+   "launch_price": 109.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 99.99,
@@ -8026,58 +7696,41 @@
   },
   {
    "name": "Core i5-12400",
-   "launch_price": 221.0,
+   "launch_price": 192.0,
    "products_tracked": 1,
-   "products_in_stock_end": 1,
+   "products_in_stock_end": 0,
    "week_low": 183.13,
    "week_high": 183.13,
-   "week_open": 183.13,
-   "week_close": 183.13,
-   "typical_price_end": 183.13,
+   "week_open": null,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": null,
    "change_vs_prev_week_pct": null,
-   "days_in_stock": 2,
-   "retailers_in_stock_end": 1,
+   "days_in_stock": 1,
+   "retailers_in_stock_end": 0,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
-  },
-  {
-   "name": "Core i5-12400F",
-   "launch_price": 194.0,
-   "products_tracked": 1,
-   "products_in_stock_end": 1,
-   "week_low": 155.89,
-   "week_high": 155.89,
-   "week_open": 155.89,
-   "week_close": 155.89,
-   "typical_price_end": 155.89,
-   "prev_week_close": 155.89,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": null
   },
   {
    "name": "Core i5-12600KF",
-   "launch_price": 300.0,
+   "launch_price": 264.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 179.99,
    "week_high": 179.99,
    "week_open": 179.99,
    "week_close": 179.99,
-   "typical_price_end": 189.98,
+   "typical_price_end": 179.99,
    "prev_week_close": 179.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 1,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
    "name": "Core i5-14400",
-   "launch_price": 231.0,
+   "launch_price": 221.0,
    "products_tracked": 3,
    "products_in_stock_end": 1,
    "week_low": 199.99,
@@ -8094,7 +7747,7 @@
   },
   {
    "name": "Core i5-14400F",
-   "launch_price": 206.0,
+   "launch_price": 196.0,
    "products_tracked": 3,
    "products_in_stock_end": 1,
    "week_low": 161.08,
@@ -8111,16 +7764,16 @@
   },
   {
    "name": "Core i5-14500",
-   "launch_price": 242.0,
+   "launch_price": 232.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 247.97,
-   "week_high": 247.99,
-   "week_open": 247.99,
+   "week_high": 269.1,
+   "week_open": 269.1,
    "week_close": 247.97,
    "typical_price_end": 247.99,
-   "prev_week_close": 247.99,
-   "change_vs_prev_week_pct": -0.0,
+   "prev_week_close": 269.1,
+   "change_vs_prev_week_pct": -7.9,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
@@ -8128,7 +7781,7 @@
   },
   {
    "name": "Core i5-14600K",
-   "launch_price": 329.0,
+   "launch_price": 319.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 249.97,
@@ -8145,7 +7798,7 @@
   },
   {
    "name": "Core i5-14600KF",
-   "launch_price": 304.0,
+   "launch_price": 294.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 229.1,
@@ -8162,7 +7815,7 @@
   },
   {
    "name": "Core i7-12700",
-   "launch_price": 383.0,
+   "launch_price": 339.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 336.5,
@@ -8179,7 +7832,7 @@
   },
   {
    "name": "Core i7-12700K",
-   "launch_price": 460.0,
+   "launch_price": 409.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 294.99,
@@ -8196,7 +7849,7 @@
   },
   {
    "name": "Core i7-12700KF",
-   "launch_price": 432.0,
+   "launch_price": 384.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 265.0,
@@ -8230,7 +7883,7 @@
   },
   {
    "name": "Core i7-14700",
-   "launch_price": 394.0,
+   "launch_price": 384.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 349.99,
@@ -8247,7 +7900,7 @@
   },
   {
    "name": "Core i7-14700F",
-   "launch_price": 369.0,
+   "launch_price": 359.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 329.99,
@@ -8264,41 +7917,41 @@
   },
   {
    "name": "Core i7-14700K",
-   "launch_price": 419.0,
+   "launch_price": 409.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 279.99,
    "week_high": 279.99,
    "week_open": 279.99,
    "week_close": 279.99,
-   "typical_price_end": 344.495,
+   "typical_price_end": 389.99,
    "prev_week_close": 279.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 5,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "Core i7-14700KF",
-   "launch_price": 394.0,
+   "launch_price": 384.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 345.99,
    "week_high": 354.99,
    "week_open": 354.99,
    "week_close": 348.37,
-   "typical_price_end": 359.99,
+   "typical_price_end": 354.18,
    "prev_week_close": 354.99,
    "change_vs_prev_week_pct": -1.9,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon"
   },
   {
    "name": "Core i7-2700K",
-   "launch_price": 342.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 289.28,
@@ -8315,24 +7968,24 @@
   },
   {
    "name": "Core i9-11900K",
-   "launch_price": 593.0,
+   "launch_price": null,
    "products_tracked": 2,
-   "products_in_stock_end": 1,
+   "products_in_stock_end": 0,
    "week_low": 542.58,
    "week_high": 546.65,
    "week_open": 546.65,
-   "week_close": 542.58,
-   "typical_price_end": 542.58,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": 546.61,
-   "change_vs_prev_week_pct": -0.7,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 5,
+   "retailers_in_stock_end": 0,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": null
   },
   {
    "name": "Core i9-12900K",
-   "launch_price": 658.0,
+   "launch_price": 589.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 399.99,
@@ -8349,7 +8002,7 @@
   },
   {
    "name": "Core i9-12900KF",
-   "launch_price": 630.0,
+   "launch_price": 564.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 333.99,
@@ -8365,25 +8018,8 @@
    "lowest_store_end": "Amazon"
   },
   {
-   "name": "Core i9-13900K",
-   "launch_price": 589.0,
-   "products_tracked": 2,
-   "products_in_stock_end": 1,
-   "week_low": 627.99,
-   "week_high": 627.99,
-   "week_open": 627.99,
-   "week_close": 627.99,
-   "typical_price_end": 627.99,
-   "prev_week_close": 627.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
-  },
-  {
    "name": "Core i9-14900",
-   "launch_price": 579.0,
+   "launch_price": 549.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 559.99,
@@ -8400,7 +8036,7 @@
   },
   {
    "name": "Core i9-14900F",
-   "launch_price": 554.0,
+   "launch_price": 524.0,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 564.99,
@@ -8417,37 +8053,20 @@
   },
   {
    "name": "Core i9-14900K",
-   "launch_price": 599.0,
+   "launch_price": 589.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 379.99,
    "week_high": 379.99,
    "week_open": 379.99,
    "week_close": 379.99,
-   "typical_price_end": 474.495,
+   "typical_price_end": 549.99,
    "prev_week_close": 379.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)"
-  },
-  {
-   "name": "Core i9-14900KF",
-   "launch_price": 574.0,
-   "products_tracked": 1,
-   "products_in_stock_end": 1,
-   "week_low": 429.94,
-   "week_high": 429.94,
-   "week_open": 429.94,
-   "week_close": 429.94,
-   "typical_price_end": 429.94,
-   "prev_week_close": 429.94,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
   },
   {
    "name": "Core i9-14900KS",
@@ -8468,7 +8087,7 @@
   },
   {
    "name": "Core i9-9900X",
-   "launch_price": 989.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 534.94,
@@ -8485,7 +8104,7 @@
   },
   {
    "name": "EPYC 4245P",
-   "launch_price": 239.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 319.0,
@@ -8502,7 +8121,7 @@
   },
   {
    "name": "EPYC 4345P",
-   "launch_price": 329.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 350.99,
@@ -8519,7 +8138,7 @@
   },
   {
    "name": "EPYC 4565P",
-   "launch_price": 589.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 619.99,
@@ -8536,7 +8155,7 @@
   },
   {
    "name": "EPYC 4585PX",
-   "launch_price": 699.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 699.99,
@@ -8550,23 +8169,6 @@
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 1,
    "lowest_store_end": "Central Computers (in store)"
-  },
-  {
-   "name": "EPYC 9124",
-   "launch_price": 1083.0,
-   "products_tracked": 2,
-   "products_in_stock_end": 1,
-   "week_low": 1429.91,
-   "week_high": 1429.91,
-   "week_open": 1429.91,
-   "week_close": 1429.91,
-   "typical_price_end": 1429.91,
-   "prev_week_close": 1429.91,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
   },
   {
    "name": "EPYC 9255",
@@ -8655,7 +8257,7 @@
   },
   {
    "name": "EPYC 9455P",
-   "launch_price": 4366.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 3599.99,
@@ -8672,7 +8274,7 @@
   },
   {
    "name": "EPYC 9555",
-   "launch_price": 7973.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 5699.99,
@@ -8689,7 +8291,7 @@
   },
   {
    "name": "EPYC 9565",
-   "launch_price": 8233.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 5499.99,
@@ -8706,7 +8308,7 @@
   },
   {
    "name": "EPYC 9575F",
-   "launch_price": 9238.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 4950.0,
@@ -8740,7 +8342,7 @@
   },
   {
    "name": "EPYC 9745",
-   "launch_price": 10588.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 5499.99,
@@ -8757,7 +8359,7 @@
   },
   {
    "name": "EPYC 9825",
-   "launch_price": 11053.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 7499.99,
@@ -8773,38 +8375,21 @@
    "lowest_store_end": "Central Computers (in store)"
   },
   {
-   "name": "Pentium Gold G5420",
-   "launch_price": 64.0,
-   "products_tracked": 1,
-   "products_in_stock_end": 1,
-   "week_low": 27.0,
-   "week_high": 27.0,
-   "week_open": 27.0,
-   "week_close": 27.0,
-   "typical_price_end": 27.0,
-   "prev_week_close": 27.0,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
-  },
-  {
    "name": "Ryzen 5 4500",
    "launch_price": 129.0,
    "products_tracked": 1,
    "products_in_stock_end": 1,
-   "week_low": 79.99,
-   "week_high": 79.99,
-   "week_open": 79.99,
-   "week_close": 79.99,
-   "typical_price_end": 99.11,
-   "prev_week_close": 79.99,
+   "week_low": 118.23,
+   "week_high": 118.23,
+   "week_open": null,
+   "week_close": 118.23,
+   "typical_price_end": 118.23,
+   "prev_week_close": 118.23,
    "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "days_in_stock": 6,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": "Walmart"
   },
   {
    "name": "Ryzen 5 5500",
@@ -8917,11 +8502,11 @@
    "week_high": 159.99,
    "week_open": 159.99,
    "week_close": 159.99,
-   "typical_price_end": 186.955,
+   "typical_price_end": 159.99,
    "prev_week_close": 159.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 3,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -8968,11 +8553,11 @@
    "week_high": 194.95,
    "week_open": 194.95,
    "week_close": 194.95,
-   "typical_price_end": 197.47,
+   "typical_price_end": 194.95,
    "prev_week_close": 194.95,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 3,
    "lowest_store_end": "B&H Photo"
   },
@@ -8994,23 +8579,6 @@
    "lowest_store_end": "Newegg"
   },
   {
-   "name": "Ryzen 7 5700G",
-   "launch_price": 359.0,
-   "products_tracked": 4,
-   "products_in_stock_end": 1,
-   "week_low": 197.86,
-   "week_high": 197.86,
-   "week_open": 197.86,
-   "week_close": 197.86,
-   "typical_price_end": 273.925,
-   "prev_week_close": 197.86,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
-  },
-  {
    "name": "Ryzen 7 5700X",
    "launch_price": 299.0,
    "products_tracked": 2,
@@ -9023,7 +8591,7 @@
    "prev_week_close": 189.0,
    "change_vs_prev_week_pct": -0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon"
   },
@@ -9031,18 +8599,18 @@
    "name": "Ryzen 7 5800X",
    "launch_price": 449.0,
    "products_tracked": 3,
-   "products_in_stock_end": 1,
+   "products_in_stock_end": 0,
    "week_low": 249.99,
    "week_high": 249.99,
    "week_open": 249.99,
-   "week_close": 249.99,
-   "typical_price_end": 249.99,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": 249.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 3,
+   "retailers_in_stock_end": 0,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": null
   },
   {
    "name": "Ryzen 7 5800X3D",
@@ -9053,7 +8621,7 @@
    "week_high": 319.99,
    "week_open": 319.99,
    "week_close": 319.99,
-   "typical_price_end": 344.475,
+   "typical_price_end": 339.95,
    "prev_week_close": 319.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -9111,40 +8679,6 @@
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 5,
    "lowest_store_end": "Micro Center (in store)"
-  },
-  {
-   "name": "Ryzen 7 8700G",
-   "launch_price": 329.0,
-   "products_tracked": 1,
-   "products_in_stock_end": 1,
-   "week_low": 329.99,
-   "week_high": 329.99,
-   "week_open": 329.99,
-   "week_close": 329.99,
-   "typical_price_end": 329.99,
-   "prev_week_close": 329.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)"
-  },
-  {
-   "name": "Ryzen 7 9700F",
-   "launch_price": null,
-   "products_tracked": 1,
-   "products_in_stock_end": 1,
-   "week_low": 249.99,
-   "week_high": 249.99,
-   "week_open": 249.99,
-   "week_close": 249.99,
-   "typical_price_end": 249.99,
-   "prev_week_close": 249.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)"
   },
   {
    "name": "Ryzen 9 5900XT",
@@ -9223,11 +8757,11 @@
    "week_high": 549.99,
    "week_open": 549.99,
    "week_close": 549.99,
-   "typical_price_end": 644.99,
+   "typical_price_end": 549.99,
    "prev_week_close": 549.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 2,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -9240,7 +8774,7 @@
    "week_high": 319.99,
    "week_open": 309.99,
    "week_close": 319.99,
-   "typical_price_end": 379.0,
+   "typical_price_end": 363.705,
    "prev_week_close": 309.99,
    "change_vs_prev_week_pct": 3.2,
    "days_in_stock": 7,
@@ -9325,11 +8859,11 @@
    "week_high": 1399.99,
    "week_open": 1399.99,
    "week_close": 1399.99,
-   "typical_price_end": 1435.3,
+   "typical_price_end": 1417.99,
    "prev_week_close": 1399.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 27,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -9433,7 +8967,7 @@
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Walmart"
+   "lowest_store_end": "Amazon"
   },
   {
    "name": "Ryzen Threadripper PRO 7955WX",
@@ -9529,11 +9063,11 @@
    "week_high": 1499.99,
    "week_open": 1499.99,
    "week_close": 1499.99,
-   "typical_price_end": 1591.64,
+   "typical_price_end": 1574.99,
    "prev_week_close": 1499.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 31,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -9546,11 +9080,11 @@
    "week_high": 2799.99,
    "week_open": 2794.0,
    "week_close": 2699.99,
-   "typical_price_end": 2846.995,
+   "typical_price_end": 2794.0,
    "prev_week_close": 2794.0,
    "change_vs_prev_week_pct": -3.4,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 25,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -9607,7 +9141,7 @@
   },
   {
    "name": "Xeon 634",
-   "launch_price": 549.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 659.0,
@@ -9624,7 +9158,7 @@
   },
   {
    "name": "Xeon 6353P",
-   "launch_price": 477.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 899.0,
@@ -9641,7 +9175,7 @@
   },
   {
    "name": "Xeon 636",
-   "launch_price": 704.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 789.0,
@@ -9658,7 +9192,7 @@
   },
   {
    "name": "Xeon 638",
-   "launch_price": 989.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 1100.0,
@@ -9675,12 +9209,12 @@
   },
   {
    "name": "Xeon 6511P",
-   "launch_price": 978.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 1036.0,
    "week_high": 1036.0,
-   "week_open": 1036.0,
+   "week_open": null,
    "week_close": 1036.0,
    "typical_price_end": 1036.0,
    "prev_week_close": null,
@@ -9692,16 +9226,16 @@
   },
   {
    "name": "Xeon 6520P",
-   "launch_price": 1554.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 1495.99,
    "week_high": 1495.99,
-   "week_open": 1495.99,
+   "week_open": null,
    "week_close": 1495.99,
    "typical_price_end": 1495.99,
-   "prev_week_close": 1495.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 6,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -9709,7 +9243,7 @@
   },
   {
    "name": "Xeon 6530P",
-   "launch_price": 2502.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 4099.99,
@@ -9726,7 +9260,7 @@
   },
   {
    "name": "Xeon 656",
-   "launch_price": 1539.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 1759.0,
@@ -9743,7 +9277,7 @@
   },
   {
    "name": "Xeon 674X",
-   "launch_price": 2419.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 2701.2,
@@ -9760,7 +9294,7 @@
   },
   {
    "name": "Xeon 6781P",
-   "launch_price": 10035.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 8015.99,
@@ -9777,7 +9311,7 @@
   },
   {
    "name": "Xeon 6960P",
-   "launch_price": 10780.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 5400.0,
@@ -9794,7 +9328,7 @@
   },
   {
    "name": "Xeon 6972P",
-   "launch_price": 11446.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 5750.99,
@@ -9811,7 +9345,7 @@
   },
   {
    "name": "Xeon 698X",
-   "launch_price": 8469.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 9999.99,
@@ -9828,7 +9362,7 @@
   },
   {
    "name": "Xeon E-2414",
-   "launch_price": 249.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 279.99,
@@ -9862,7 +9396,7 @@
   },
   {
    "name": "Xeon Gold 5218",
-   "launch_price": 1493.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 1929.99,
@@ -9879,7 +9413,7 @@
   },
   {
    "name": "Xeon Gold 5520+",
-   "launch_price": 1847.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 1501.99,
@@ -9896,7 +9430,7 @@
   },
   {
    "name": "Xeon Gold 6538Y+",
-   "launch_price": 3518.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 2798.99,
@@ -9913,7 +9447,7 @@
   },
   {
    "name": "Xeon Gold 6554S",
-   "launch_price": 3536.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 2548.99,
@@ -9930,7 +9464,7 @@
   },
   {
    "name": "Xeon Platinum 8558P",
-   "launch_price": 7570.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 5999.99,
@@ -9947,7 +9481,7 @@
   },
   {
    "name": "Xeon Silver 4210R",
-   "launch_price": 574.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 569.95,
@@ -9964,7 +9498,7 @@
   },
   {
    "name": "Xeon Silver 4509Y",
-   "launch_price": 676.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 709.0,
@@ -9981,7 +9515,7 @@
   },
   {
    "name": "Xeon Silver 4514Y",
-   "launch_price": 946.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 899.99,
@@ -9998,7 +9532,7 @@
   },
   {
    "name": "Xeon W5-3435X",
-   "launch_price": 1758.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 1279.99,
@@ -10015,7 +9549,7 @@
   },
   {
    "name": "Xeon W5-3535X",
-   "launch_price": 1868.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 2299.99,
@@ -10032,7 +9566,7 @@
   },
   {
    "name": "Xeon W7-2495X",
-   "launch_price": 2418.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 2499.99,
@@ -10049,7 +9583,7 @@
   },
   {
    "name": "Xeon W7-2595X",
-   "launch_price": 2253.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 2699.0,
@@ -10066,7 +9600,7 @@
   },
   {
    "name": "Xeon w3-2525",
-   "launch_price": 670.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 749.99,
@@ -10083,12 +9617,12 @@
   },
   {
    "name": "Xeon w5-2565X",
-   "launch_price": 1483.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 1579.0,
    "week_high": 1579.0,
-   "week_open": 1579.0,
+   "week_open": null,
    "week_close": 1579.0,
    "typical_price_end": 1579.0,
    "prev_week_close": null,
@@ -10100,7 +9634,7 @@
   },
   {
    "name": "Xeon w5-3425",
-   "launch_price": 1308.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 1399.0,
@@ -10117,7 +9651,7 @@
   },
   {
    "name": "Xeon w5-3525",
-   "launch_price": 1468.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 1799.0,
@@ -10134,7 +9668,7 @@
   },
   {
    "name": "Xeon w7-3545",
-   "launch_price": 2243.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 2699.0,
@@ -10151,7 +9685,7 @@
   },
   {
    "name": "Xeon w9-3495X",
-   "launch_price": 6478.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 6899.0,
@@ -10168,7 +9702,7 @@
   },
   {
    "name": "Xeon w9-3575X",
-   "launch_price": 4178.0,
+   "launch_price": null,
    "products_tracked": 2,
    "products_in_stock_end": 1,
    "week_low": 4450.0,
@@ -10185,7 +9719,7 @@
   },
   {
    "name": "Xeon w9-3595X",
-   "launch_price": 6478.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 1,
    "week_low": 6999.0,
@@ -10236,7 +9770,7 @@
   },
   {
    "name": "EPYC 9655P",
-   "launch_price": 7958.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 0,
    "week_low": 5837.99,
@@ -10253,7 +9787,7 @@
   },
   {
    "name": "EPYC 9965",
-   "launch_price": 11988.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 0,
    "week_low": 8899.99,
@@ -10287,12 +9821,12 @@
   },
   {
    "name": "Xeon 6760P",
-   "launch_price": 8739.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 0,
    "week_low": 6848.99,
    "week_high": 6848.99,
-   "week_open": 6848.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
    "prev_week_close": null,
@@ -10304,7 +9838,7 @@
   },
   {
    "name": "Xeon 6767P",
-   "launch_price": 10746.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 0,
    "week_low": 8999.0,
@@ -10321,7 +9855,7 @@
   },
   {
    "name": "Xeon 6768P",
-   "launch_price": 17920.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 0,
    "week_low": 16000.0,
@@ -10338,7 +9872,7 @@
   },
   {
    "name": "Xeon Silver 4310",
-   "launch_price": 574.0,
+   "launch_price": null,
    "products_tracked": 3,
    "products_in_stock_end": 0,
    "week_low": 632.99,
@@ -10355,7 +9889,7 @@
   },
   {
    "name": "Xeon w5-2445",
-   "launch_price": 923.0,
+   "launch_price": null,
    "products_tracked": 1,
    "products_in_stock_end": 0,
    "week_low": 1099.0,

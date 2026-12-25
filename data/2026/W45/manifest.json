@@ -3,7 +3,7 @@
  "week": "2026-W45",
  "from": "2026-11-02",
  "to": "2026-11-08",
- "generated": "2026-11-09T06:22:14Z",
+ "generated": "2026-12-25T12:13:04Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
@@ -28,23 +28,23 @@
    "groups": 27
   },
   "cpu.live": {
-   "products": 100,
-   "groups": 175
+   "products": 97,
+   "groups": 170
   },
   "ssd.live": {
-   "products": 100,
-   "groups": 8
+   "products": 99,
+   "groups": 7
   },
   "hdd.live": {
-   "products": 100,
+   "products": 99,
    "groups": 8
   },
   "rams.live": {
-   "products": 100,
+   "products": 99,
    "groups": 9
   },
   "psu.live": {
-   "products": 100,
+   "products": 95,
    "groups": 7
   }
  }

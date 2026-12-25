@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-19T06:08:02Z",
+ "generated": "2026-12-25T12:12:59Z",
  "products": [
   {
    "rank": 1,
@@ -95,65 +95,65 @@
    "upc": "763649185377",
    "launch_price": null,
    "week_low": 509.99,
-   "week_high": 509.99,
+   "week_high": 559.99,
    "week_open": 509.99,
-   "week_close": 509.99,
+   "week_close": 559.99,
    "typical_price_end": 559.99,
    "prev_week_close": 509.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 9.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Seagate Store",
    "url": "https://hdd.live/drives/seagate-one-touch-16tb-external-hard-drive",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 4,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 4,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
      "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 4,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
-     "low": 509.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 559.99,
+     "low_store": "Seagate Store",
+     "retailers_in_stock": 4,
      "shops_in_stock": 0
     }
    ]
@@ -176,7 +176,7 @@
    "prev_week_close": 649.99,
    "change_vs_prev_week_pct": -4.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 4,
    "lowest_store_end": "B&H Photo",
    "url": "https://hdd.live/drives/seagate-one-touch-20tb-external-hard-drive",
@@ -185,49 +185,49 @@
      "date": "2026-10-12",
      "low": 649.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-13",
      "low": 649.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-14",
      "low": 649.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-15",
      "low": 649.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-16",
      "low": 621.85,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-17",
      "low": 621.85,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-18",
      "low": 621.85,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     }
    ]
@@ -259,35 +259,35 @@
      "date": "2026-10-12",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-13",
      "low": 241.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-14",
-     "low": 241.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-15",
-     "low": 241.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-16",
-     "low": 241.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 21
     },
     {
@@ -348,7 +348,7 @@
      "low": 329.99,
      "low_store": "Newegg",
      "retailers_in_stock": 3,
-     "shops_in_stock": 17
+     "shops_in_stock": 16
     },
     {
      "date": "2026-10-15",
@@ -472,7 +472,7 @@
    "prev_week_close": 244.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 13,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-wd-red-pro-4tb-35-7200-rpm-sata",
@@ -481,49 +481,49 @@
      "date": "2026-10-12",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 17
     },
     {
      "date": "2026-10-13",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 15
     },
     {
      "date": "2026-10-14",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 15
     },
     {
      "date": "2026-10-15",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 14
     },
     {
      "date": "2026-10-16",
      "low": 244.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 14
     },
     {
      "date": "2026-10-17",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 13
     },
     {
      "date": "2026-10-18",
      "low": 244.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 13
     }
    ]
@@ -613,16 +613,16 @@
    "upc": "763649094402",
    "launch_price": null,
    "week_low": 149.99,
-   "week_high": 149.99,
+   "week_high": 159.99,
    "week_open": 149.99,
-   "week_close": 149.99,
+   "week_close": 159.99,
    "typical_price_end": 159.99,
    "prev_week_close": 149.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 6.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 28,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Newegg",
    "url": "https://hdd.live/drives/seagate-barracuda-4tb-35-5400-rpm-sata",
    "daily": [
     {
@@ -635,7 +635,7 @@
     {
      "date": "2026-10-13",
      "low": 149.99,
-     "low_store": "Micro Center (in store)",
+     "low_store": "Amazon",
      "retailers_in_stock": 6,
      "shops_in_stock": 25
     },
@@ -643,35 +643,35 @@
      "date": "2026-10-14",
      "low": 149.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-15",
      "low": 149.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-16",
      "low": 149.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-17",
      "low": 149.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-18",
-     "low": 149.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "low": 159.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 5,
      "shops_in_stock": 28
     }
    ]
@@ -777,42 +777,42 @@
      "date": "2026-10-12",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 9,
+     "retailers_in_stock": 8,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-13",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 9,
+     "retailers_in_stock": 8,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-14",
      "low": 354.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 9,
+     "retailers_in_stock": 8,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-15",
      "low": 354.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 9,
+     "retailers_in_stock": 8,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-16",
      "low": 354.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 9,
+     "retailers_in_stock": 8,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-17",
      "low": 354.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 9,
+     "retailers_in_stock": 8,
      "shops_in_stock": 31
     },
     {
@@ -990,7 +990,7 @@
    "prev_week_close": 329.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://hdd.live/drives/western-digital-wd-black-8tb-35-7200-rpm-sata",
@@ -999,49 +999,49 @@
      "date": "2026-10-12",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-14",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-15",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
-     "shops_in_stock": 34
+     "retailers_in_stock": 6,
+     "shops_in_stock": 33
     },
     {
      "date": "2026-10-16",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-17",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-18",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     }
    ]
@@ -1155,14 +1155,14 @@
      "low": 329.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 6,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-14",
      "low": 329.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 6,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-15",
@@ -1960,14 +1960,14 @@
     {
      "date": "2026-10-12",
      "low": 179.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 179.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
@@ -2109,21 +2109,21 @@
      "date": "2026-10-12",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 15
     },
     {
      "date": "2026-10-13",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 14
     },
     {
      "date": "2026-10-14",
      "low": 199.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 14
     },
     {
@@ -2870,7 +2870,7 @@
      "date": "2026-10-15",
      "low": 459.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 22
     },
     {
@@ -2981,8 +2981,8 @@
    "upc": "718037889245",
    "launch_price": null,
    "week_low": 354.99,
-   "week_high": 374.99,
-   "week_open": 354.99,
+   "week_high": 379.99,
+   "week_open": 379.99,
    "week_close": 374.99,
    "typical_price_end": 374.99,
    "prev_week_close": 354.99,
@@ -2995,30 +2995,30 @@
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 354.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 379.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-13",
      "low": 354.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 11
     },
     {
      "date": "2026-10-14",
-     "low": 354.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 374.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-15",
-     "low": 354.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 374.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 24
     },
     {
@@ -3032,7 +3032,7 @@
      "date": "2026-10-17",
      "low": 374.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 18
     },
     {
@@ -3654,7 +3654,7 @@
    "prev_week_close": 194.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-wd-purple-surveillance-4tb-35-5400-rpm-sata-2",
@@ -3662,14 +3662,14 @@
     {
      "date": "2026-10-12",
      "low": 194.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 5,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-13",
      "low": 194.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 7,
      "shops_in_stock": 4
     },
@@ -3684,28 +3684,28 @@
      "date": "2026-10-15",
      "low": 194.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-16",
      "low": 194.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-17",
      "low": 194.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-18",
      "low": 194.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 28
     }
    ]
@@ -3845,7 +3845,7 @@
     {
      "date": "2026-10-17",
      "low": 329.99,
-     "low_store": "Micro Center (in store)",
+     "low_store": "Amazon",
      "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
@@ -3871,14 +3871,14 @@
    "week_low": 310.34,
    "week_high": 314.99,
    "week_open": 314.99,
-   "week_close": 310.34,
+   "week_close": 314.99,
    "typical_price_end": 314.99,
    "prev_week_close": 314.99,
-   "change_vs_prev_week_pct": -1.5,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Newegg",
    "url": "https://hdd.live/drives/western-digital-wd-gold-6tb-35-7200-rpm-sata",
    "daily": [
     {
@@ -3906,7 +3906,7 @@
      "date": "2026-10-15",
      "low": 314.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
@@ -3918,16 +3918,16 @@
     },
     {
      "date": "2026-10-17",
-     "low": 310.34,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 314.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
-     "low": 310.34,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 314.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     }
    ]
@@ -4016,13 +4016,13 @@
    "part_number": "STGX4000400",
    "upc": "763649127315",
    "launch_price": null,
-   "week_low": 157.73,
+   "week_low": 189.99,
    "week_high": 189.99,
-   "week_open": 157.73,
+   "week_open": 189.99,
    "week_close": 189.99,
    "typical_price_end": 189.99,
-   "prev_week_close": 157.73,
-   "change_vs_prev_week_pct": 20.5,
+   "prev_week_close": 189.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 29,
@@ -4031,30 +4031,30 @@
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 157.73,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-13",
-     "low": 157.73,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-14",
-     "low": 157.73,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-15",
-     "low": 157.73,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 189.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 20
     },
     {
@@ -4720,14 +4720,14 @@
      "date": "2026-10-15",
      "low": 1059.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 14
     },
     {
      "date": "2026-10-16",
      "low": 1149.0,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 14
     },
     {
@@ -4757,65 +4757,65 @@
    "upc": "718037850764",
    "launch_price": null,
    "week_low": 329.99,
-   "week_high": 329.99,
+   "week_high": 444.86,
    "week_open": 329.99,
-   "week_close": 329.99,
-   "typical_price_end": 434.99,
+   "week_close": 434.99,
+   "typical_price_end": 447.49,
    "prev_week_close": 329.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 31.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 4,
-   "lowest_store_end": "Walmart",
+   "lowest_store_end": "Amazon",
    "url": "https://hdd.live/drives/western-digital-my-book-8tb-external-hard-drive",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 329.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
-     "low": 329.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 4,
+     "low": 444.86,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
-     "low": 329.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 4,
+     "low": 434.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
-     "low": 329.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 5,
+     "low": 383.43,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-16",
-     "low": 329.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 5,
+     "low": 434.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-17",
-     "low": 329.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 5,
+     "low": 392.53,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-18",
-     "low": 329.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 5,
+     "low": 434.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     }
    ]
@@ -4979,14 +4979,14 @@
    "upc": "718037898339",
    "launch_price": null,
    "week_low": 284.99,
-   "week_high": 289.99,
+   "week_high": 296.98,
    "week_open": 289.99,
    "week_close": 284.99,
-   "typical_price_end": 296.98,
+   "typical_price_end": 298.485,
    "prev_week_close": 289.99,
    "change_vs_prev_week_pct": -1.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 1,
    "lowest_store_end": "B&H Photo",
    "url": "https://hdd.live/drives/western-digital-wd-purple-6tb-35-5400-rpm-sata",
@@ -4995,49 +4995,49 @@
      "date": "2026-10-12",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-13",
-     "low": 288.98,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 293.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-14",
      "low": 284.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-15",
      "low": 284.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-16",
      "low": 284.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-17",
-     "low": 288.98,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 296.98,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-18",
      "low": 284.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     }
    ]
@@ -5291,7 +5291,7 @@
      "date": "2026-10-12",
      "low": 219.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
@@ -5793,12 +5793,12 @@
    "upc": "718037855981",
    "launch_price": null,
    "week_low": 166.14,
-   "week_high": 166.14,
-   "week_open": 166.14,
+   "week_high": 239.99,
+   "week_open": 239.99,
    "week_close": 166.14,
    "typical_price_end": 239.99,
-   "prev_week_close": 166.14,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": 239.99,
+   "change_vs_prev_week_pct": -30.8,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 24,
@@ -5807,9 +5807,9 @@
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 166.14,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 239.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     },
     {
@@ -5948,7 +5948,7 @@
    "prev_week_close": 149.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Adorama",
    "url": "https://hdd.live/drives/toshiba-canvio-flex-2tb-external-hard-drive",
@@ -5964,42 +5964,42 @@
      "date": "2026-10-13",
      "low": 149.99,
      "low_store": "Adorama",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-14",
      "low": 149.99,
      "low_store": "Adorama",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
      "low": 149.99,
      "low_store": "Adorama",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 149.99,
      "low_store": "Adorama",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 149.99,
      "low_store": "Adorama",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 149.99,
      "low_store": "Adorama",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     }
    ]
@@ -6401,21 +6401,21 @@
      "date": "2026-10-12",
      "low": 149.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 149.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 149.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6792,7 +6792,7 @@
      "date": "2026-10-15",
      "low": 259.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
@@ -6836,7 +6836,7 @@
    "prev_week_close": 251.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 7,
    "lowest_store_end": "Best Buy",
    "url": "https://hdd.live/drives/western-digital-wd_black-6tb-35-7200-rpm-sata",
@@ -6845,49 +6845,49 @@
      "date": "2026-10-12",
      "low": 314.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-13",
      "low": 251.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-14",
      "low": 251.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-15",
      "low": 251.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-16",
      "low": 251.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-17",
      "low": 251.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-18",
      "low": 251.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 7
     }
    ]
@@ -6903,16 +6903,16 @@
    "upc": "718037901299",
    "launch_price": null,
    "week_low": 529.99,
-   "week_high": 529.99,
+   "week_high": 594.99,
    "week_open": 529.99,
-   "week_close": 529.99,
+   "week_close": 594.99,
    "typical_price_end": 594.99,
    "prev_week_close": 529.0,
-   "change_vs_prev_week_pct": 0.2,
+   "change_vs_prev_week_pct": 12.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 21,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-wd-purple-pro-12tb-35-7200-rpm-sata",
    "daily": [
     {
@@ -6926,42 +6926,42 @@
      "date": "2026-10-13",
      "low": 529.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-14",
-     "low": 529.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 594.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-15",
-     "low": 529.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 594.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-16",
-     "low": 529.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 594.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-17",
-     "low": 529.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 594.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-18",
-     "low": 529.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 594.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     }
    ]
@@ -7068,28 +7068,28 @@
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-13",
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-14",
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-15",
      "low": 284.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-16",
@@ -7426,7 +7426,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7443,7 +7443,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7451,13 +7451,13 @@
    "launch_price": null,
    "products_tracked": 69,
    "products_in_stock_end": 44,
-   "week_low": 157.73,
-   "week_high": 166.14,
-   "week_open": 157.73,
+   "week_low": 166.14,
+   "week_high": 179.99,
+   "week_open": 179.99,
    "week_close": 166.14,
    "typical_price_end": 189.99,
-   "prev_week_close": 157.73,
-   "change_vs_prev_week_pct": 5.3,
+   "prev_week_close": 179.99,
+   "change_vs_prev_week_pct": -7.7,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
    "shops_in_stock_end": 35,
@@ -7486,16 +7486,16 @@
    "products_tracked": 213,
    "products_in_stock_end": 23,
    "week_low": 149.99,
-   "week_high": 149.99,
+   "week_high": 159.99,
    "week_open": 149.99,
-   "week_close": 149.99,
-   "typical_price_end": 164.99,
+   "week_close": 159.99,
+   "typical_price_end": 172.49,
    "prev_week_close": 149.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 6.7,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Amazon"
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg"
   },
   {
    "name": "12TB",
@@ -7511,7 +7511,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)"
   },
   {
@@ -7528,14 +7528,14 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
   {
    "name": "16TB",
    "launch_price": null,
    "products_tracked": 74,
-   "products_in_stock_end": 17,
+   "products_in_stock_end": 16,
    "week_low": 539.99,
    "week_high": 571.99,
    "week_open": 559.99,
@@ -7545,7 +7545,7 @@
    "change_vs_prev_week_pct": 2.1,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   }
  ]

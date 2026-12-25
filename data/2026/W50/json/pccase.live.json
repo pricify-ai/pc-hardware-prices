@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-14T06:45:07Z",
+ "generated": "2026-12-25T12:13:14Z",
  "products": [
   {
    "rank": 1,
@@ -21,8 +21,8 @@
    "upc": "810074843508",
    "launch_price": null,
    "week_low": 59.99,
-   "week_high": 69.99,
-   "week_open": 69.99,
+   "week_high": 59.99,
+   "week_open": null,
    "week_close": 59.99,
    "typical_price_end": 59.99,
    "prev_week_close": 59.99,
@@ -35,15 +35,15 @@
    "daily": [
     {
      "date": "2026-12-07",
-     "low": 69.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-12-08",
-     "low": 69.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
@@ -1282,7 +1282,7 @@
    "week_high": 237.99,
    "week_open": 237.99,
    "week_close": 237.99,
-   "typical_price_end": 249.99,
+   "typical_price_end": 243.99,
    "prev_week_close": 237.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -2019,8 +2019,8 @@
    "upc": "815671019493",
    "launch_price": null,
    "week_low": 109.99,
-   "week_high": 135.99,
-   "week_open": 135.99,
+   "week_high": 109.99,
+   "week_open": null,
    "week_close": 109.99,
    "typical_price_end": 109.99,
    "prev_week_close": 89.99,
@@ -2033,15 +2033,15 @@
    "daily": [
     {
      "date": "2026-12-07",
-     "low": 135.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 13
     },
     {
      "date": "2026-12-08",
-     "low": 135.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 6,
      "shops_in_stock": 13
     },
@@ -2833,12 +2833,12 @@
    "upc": "199291559639",
    "launch_price": null,
    "week_low": 131.99,
-   "week_high": 148.99,
-   "week_open": 148.99,
+   "week_high": 131.99,
+   "week_open": null,
    "week_close": 131.99,
    "typical_price_end": 148.99,
-   "prev_week_close": 148.99,
-   "change_vs_prev_week_pct": -11.4,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 31,
@@ -2847,29 +2847,29 @@
    "daily": [
     {
      "date": "2026-12-07",
-     "low": 148.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
      "date": "2026-12-08",
-     "low": 148.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
      "date": "2026-12-09",
-     "low": 148.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
      "date": "2026-12-10",
-     "low": 148.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
@@ -4747,80 +4747,6 @@
    ]
   },
   {
-   "rank": 65,
-   "product_id": 30717,
-   "name": "TRYX FLOVA F50 Mid Tower White",
-   "maker": "TRYX",
-   "model": null,
-   "category": "case",
-   "part_number": "C-F500F-FM1E-G0W",
-   "upc": "850066255667",
-   "launch_price": null,
-   "week_low": 86.68,
-   "week_high": 99.99,
-   "week_open": 99.99,
-   "week_close": 86.68,
-   "typical_price_end": 99.99,
-   "prev_week_close": 99.99,
-   "change_vs_prev_week_pct": -13.3,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 32,
-   "lowest_store_end": "Amazon",
-   "url": "https://pccase.live/cases/tryx-flova-f50-mid-tower-white",
-   "daily": [
-    {
-     "date": "2026-12-07",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-12-08",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-12-09",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-12-10",
-     "low": 91.78,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-12-11",
-     "low": 91.78,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-12-12",
-     "low": 91.78,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-12-13",
-     "low": 86.68,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 32
-    }
-   ]
-  },
-  {
    "rank": 66,
    "product_id": 30773,
    "name": "Corsair 3200D RS ARGB Mid Tower Black",
@@ -5349,8 +5275,8 @@
    "upc": "199291165038",
    "launch_price": null,
    "week_low": 89.99,
-   "week_high": 99.99,
-   "week_open": 99.99,
+   "week_high": 89.99,
+   "week_open": null,
    "week_close": 89.99,
    "typical_price_end": 89.99,
    "prev_week_close": 89.99,
@@ -5363,29 +5289,29 @@
    "daily": [
     {
      "date": "2026-12-07",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 20
     },
     {
      "date": "2026-12-08",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 20
     },
     {
      "date": "2026-12-09",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 20
     },
     {
      "date": "2026-12-10",
-     "low": 99.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 2,
      "shops_in_stock": 20
     },
@@ -5571,12 +5497,12 @@
    "upc": "199291280595",
    "launch_price": null,
    "week_low": 379.99,
-   "week_high": 399.99,
-   "week_open": 399.99,
+   "week_high": 379.99,
+   "week_open": null,
    "week_close": 379.99,
    "typical_price_end": 389.99,
-   "prev_week_close": 399.99,
-   "change_vs_prev_week_pct": -5.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 24,
@@ -5585,29 +5511,29 @@
    "daily": [
     {
      "date": "2026-12-07",
-     "low": 399.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 26
     },
     {
      "date": "2026-12-08",
-     "low": 399.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 26
     },
     {
      "date": "2026-12-09",
-     "low": 399.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 26
     },
     {
      "date": "2026-12-10",
-     "low": 399.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 26
     },
@@ -6237,10 +6163,10 @@
    "upc": "810074844147",
    "launch_price": null,
    "week_low": 89.99,
-   "week_high": 99.99,
-   "week_open": 99.99,
+   "week_high": 89.99,
+   "week_open": null,
    "week_close": 89.99,
-   "typical_price_end": 98.485,
+   "typical_price_end": 96.98,
    "prev_week_close": 79.99,
    "change_vs_prev_week_pct": 12.5,
    "days_in_stock": 7,
@@ -6251,15 +6177,15 @@
    "daily": [
     {
      "date": "2026-12-07",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 7
     },
     {
      "date": "2026-12-08",
-     "low": 99.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 7
     },
@@ -6758,7 +6684,7 @@
    "week_high": 79.99,
    "week_open": 79.99,
    "week_close": 79.99,
-   "typical_price_end": 119.99,
+   "typical_price_end": 79.99,
    "prev_week_close": 79.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7418,12 +7344,12 @@
    "products_tracked": 749,
    "products_in_stock_end": 555,
    "week_low": 32.99,
-   "week_high": 36.99,
-   "week_open": 36.99,
+   "week_high": 33.97,
+   "week_open": null,
    "week_close": 32.99,
    "typical_price_end": 49.99,
-   "prev_week_close": 35.98,
-   "change_vs_prev_week_pct": -8.3,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
    "shops_in_stock_end": 35,

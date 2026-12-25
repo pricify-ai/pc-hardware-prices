@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-19T06:08:02Z",
+ "generated": "2026-12-25T12:12:59Z",
  "products": [
   {
    "rank": 1,
@@ -25,10 +25,10 @@
    "week_open": 169.99,
    "week_close": 169.99,
    "typical_price_end": 169.99,
-   "prev_week_close": 179.99,
-   "change_vs_prev_week_pct": -5.6,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-rmx-1000w-80-gold-fully-modular-atx-31",
@@ -37,49 +37,49 @@
      "date": "2026-10-12",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-14",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-15",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 35
     }
    ]
@@ -102,7 +102,7 @@
    "prev_week_close": 349.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 26,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-hx1500i-1500w-80-platinum-fully-modular-atx-31",
@@ -111,49 +111,49 @@
      "date": "2026-10-12",
      "low": 349.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-13",
      "low": 349.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-14",
      "low": 349.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-15",
      "low": 349.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-16",
      "low": 349.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-17",
      "low": 349.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-18",
      "low": 349.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 26
     }
    ]
@@ -172,11 +172,11 @@
    "week_high": 239.97,
    "week_open": 239.97,
    "week_close": 239.97,
-   "typical_price_end": 239.98,
+   "typical_price_end": 239.99,
    "prev_week_close": 239.99,
    "change_vs_prev_week_pct": -0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-sf-1000w-80-platinum-fully-modular-sfx",
@@ -185,49 +185,49 @@
      "date": "2026-10-12",
      "low": 239.97,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 239.97,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-14",
      "low": 239.97,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-15",
      "low": 239.97,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 239.97,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-17",
      "low": 239.97,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-18",
      "low": 239.97,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     }
    ]
@@ -250,7 +250,7 @@
    "prev_week_close": 287.68,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 27,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-hx1200i-1200w-80-platinum-fully-modular-atx-31",
@@ -259,49 +259,49 @@
      "date": "2026-10-12",
      "low": 287.68,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-13",
      "low": 287.68,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-14",
      "low": 287.68,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-15",
      "low": 287.68,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-16",
      "low": 287.68,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-17",
      "low": 287.68,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-18",
      "low": 287.68,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 27
     }
    ]
@@ -324,7 +324,7 @@
    "prev_week_close": 234.99,
    "change_vs_prev_week_pct": -1.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Amazon",
    "url": "https://psu.live/psus/corsair-hx1000i-fully-modular-ultra-low-1000w-80-platinum-fully-modular-atx-31",
@@ -333,49 +333,49 @@
      "date": "2026-10-12",
      "low": 234.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-13",
      "low": 234.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-14",
      "low": 234.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-15",
      "low": 239.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-16",
      "low": 231.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-17",
      "low": 231.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-18",
      "low": 231.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     }
    ]
@@ -398,7 +398,7 @@
    "prev_week_close": 199.99,
    "change_vs_prev_week_pct": -12.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 25,
    "lowest_store_end": "Amazon",
    "url": "https://psu.live/psus/corsair-sf-850w-80-platinum-fully-modular-sfx",
@@ -407,49 +407,49 @@
      "date": "2026-10-12",
      "low": 199.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-13",
      "low": 199.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-14",
      "low": 199.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-15",
      "low": 199.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-16",
      "low": 199.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-17",
      "low": 184.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-18",
      "low": 174.34,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 25
     }
    ]
@@ -472,7 +472,7 @@
    "prev_week_close": 174.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-sf-750w-80-platinum-fully-modular-sfx",
@@ -481,49 +481,49 @@
      "date": "2026-10-12",
      "low": 174.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-13",
      "low": 174.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-14",
      "low": 174.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
      "low": 174.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 174.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 174.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 174.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     }
    ]
@@ -546,7 +546,7 @@
    "prev_week_close": 79.0,
    "change_vs_prev_week_pct": -8.9,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Amazon",
    "url": "https://psu.live/psus/corsair-cx650m-650w-80-bronze-semi-modular-atx-31",
@@ -555,49 +555,49 @@
      "date": "2026-10-12",
      "low": 79.0,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-13",
      "low": 79.49,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-14",
      "low": 79.49,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
      "low": 79.49,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 71.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 71.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 71.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     }
    ]
@@ -616,11 +616,11 @@
    "week_high": 79.95,
    "week_open": 79.95,
    "week_close": 79.95,
-   "typical_price_end": 84.99,
+   "typical_price_end": 82.47,
    "prev_week_close": 79.95,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-cx750m-750w-80-bronze-semi-modular-atx-31",
@@ -629,49 +629,49 @@
      "date": "2026-10-12",
      "low": 79.95,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-13",
      "low": 79.95,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-14",
      "low": 79.95,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
      "low": 79.95,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 79.95,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 79.95,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 79.95,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     }
    ]
@@ -761,65 +761,65 @@
    "upc": "840006691365",
    "launch_price": null,
    "week_low": 132.99,
-   "week_high": 151.99,
-   "week_open": 151.99,
+   "week_high": 132.99,
+   "week_open": null,
    "week_close": 132.99,
-   "typical_price_end": 151.99,
+   "typical_price_end": 139.99,
    "prev_week_close": 132.98,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 23,
    "lowest_store_end": "Amazon",
    "url": "https://psu.live/psus/corsair-rme-1000w-80-gold-fully-modular",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 151.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 4,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-13",
      "low": 132.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-14",
      "low": 132.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-15",
      "low": 132.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-16",
      "low": 132.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-17",
      "low": 132.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-18",
      "low": 132.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 23
     }
    ]
@@ -842,7 +842,7 @@
    "prev_week_close": 109.99,
    "change_vs_prev_week_pct": -13.6,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 32,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://psu.live/psus/msi-mag-a850gl-850w-80-gold-atx-31",
@@ -851,35 +851,35 @@
      "date": "2026-10-12",
      "low": 109.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-13",
      "low": 109.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-14",
      "low": 109.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-15",
      "low": 109.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-16",
      "low": 109.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 32
     },
     {
@@ -893,7 +893,7 @@
      "date": "2026-10-18",
      "low": 94.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 32
     }
    ]
@@ -916,7 +916,7 @@
    "prev_week_close": 559.99,
    "change_vs_prev_week_pct": 12.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-ws3000-atx-31-fully-3000w-80-platinum-fully-modular-atx-31",
@@ -925,49 +925,49 @@
      "date": "2026-10-12",
      "low": 559.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 559.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-14",
      "low": 569.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-15",
      "low": 629.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 629.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
      "low": 629.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
      "low": 629.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     }
    ]
@@ -986,11 +986,11 @@
    "week_high": 139.99,
    "week_open": 139.99,
    "week_close": 139.99,
-   "typical_price_end": 155.99,
+   "typical_price_end": 151.99,
    "prev_week_close": 139.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-rm1000e-fully-modular-low-noise-1000w-80-gold-fully-modular-atx-31",
@@ -999,49 +999,49 @@
      "date": "2026-10-12",
      "low": 139.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 139.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-14",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-15",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-16",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 35
     }
    ]
@@ -1064,7 +1064,7 @@
    "prev_week_close": 151.99,
    "change_vs_prev_week_pct": -14.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Amazon",
    "url": "https://psu.live/psus/corsair-rmx-shift-850w-80-gold-fully-modular-atx-31",
@@ -1073,49 +1073,49 @@
      "date": "2026-10-12",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-13",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-14",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-15",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-16",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-17",
      "low": 139.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 129.52,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     }
    ]
@@ -1138,7 +1138,7 @@
    "prev_week_close": 169.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 29,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-rmx-shift-1000w-80-gold-fully-modular-atx-31",
@@ -1147,49 +1147,49 @@
      "date": "2026-10-12",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-13",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-14",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-15",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-16",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-17",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-18",
      "low": 169.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 29
     }
    ]
@@ -1208,11 +1208,11 @@
    "week_high": 123.99,
    "week_open": 123.99,
    "week_close": 123.99,
-   "typical_price_end": 124.99,
+   "typical_price_end": 124.49,
    "prev_week_close": 99.99,
    "change_vs_prev_week_pct": 24.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 28,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-rm850e-850w-80-gold-fully-modular-atx-31",
@@ -1221,49 +1221,49 @@
      "date": "2026-10-12",
      "low": 123.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-13",
      "low": 123.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-14",
      "low": 123.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-15",
      "low": 123.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-16",
      "low": 123.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-17",
      "low": 123.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-18",
      "low": 123.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 28
     }
    ]
@@ -1487,80 +1487,6 @@
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 4,
      "shops_in_stock": 15
-    }
-   ]
-  },
-  {
-   "rank": 21,
-   "product_id": 23281,
-   "name": "Lian Li RB 550W 80+ Bronze ATX 3.1",
-   "maker": "Lian Li",
-   "model": "RB",
-   "category": "psu",
-   "part_number": "RB0550B",
-   "upc": "840353050075",
-   "launch_price": null,
-   "week_low": 49.99,
-   "week_high": 49.99,
-   "week_open": 49.99,
-   "week_close": 49.99,
-   "typical_price_end": 51.99,
-   "prev_week_close": 49.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 31,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://psu.live/psus/lian-li-rb-550w-80-bronze-atx-31",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-10-13",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-10-14",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-10-15",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-10-16",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-10-17",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-10-18",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 31
     }
    ]
   },
@@ -1804,7 +1730,7 @@
    "prev_week_close": 79.99,
    "change_vs_prev_week_pct": -0.6,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 5,
    "lowest_store_end": "Amazon",
    "url": "https://psu.live/psus/corsair-cx-750w-80-bronze",
@@ -1813,49 +1739,49 @@
      "date": "2026-10-12",
      "low": 59.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-13",
      "low": 59.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-14",
      "low": 79.49,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-15",
      "low": 79.49,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-16",
      "low": 79.49,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-17",
      "low": 79.49,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-18",
      "low": 79.49,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 5
     }
    ]
@@ -1874,11 +1800,11 @@
    "week_high": 129.99,
    "week_open": 129.99,
    "week_close": 129.99,
-   "typical_price_end": 134.99,
+   "typical_price_end": 129.99,
    "prev_week_close": 139.99,
    "change_vs_prev_week_pct": -7.1,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/msi-mag-a1000gls-1000w-80-gold-fully-modular-atx-31",
@@ -1887,49 +1813,49 @@
      "date": "2026-10-12",
      "low": 129.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-13",
      "low": 129.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-14",
      "low": 129.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
      "low": 129.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 129.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 129.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 129.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     }
    ]
@@ -2019,12 +1945,12 @@
    "upc": "195553722049",
    "launch_price": null,
    "week_low": 264.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
+   "week_high": 264.99,
+   "week_open": null,
    "week_close": 264.99,
-   "typical_price_end": 272.49,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": -5.4,
+   "typical_price_end": 264.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 34,
@@ -2033,15 +1959,15 @@
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 279.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-13",
-     "low": 279.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
@@ -2278,7 +2204,7 @@
      "date": "2026-10-15",
      "low": 469.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 12
     },
     {
@@ -2322,7 +2248,7 @@
    "prev_week_close": 179.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 24,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://psu.live/psus/lian-li-sp1000p-1000w-80-platinum-fully-modular-sfx",
@@ -2332,48 +2258,48 @@
      "low": 179.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-13",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-14",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-15",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-16",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-17",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-18",
      "low": 179.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 24
     }
    ]
@@ -2967,80 +2893,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
      "shops_in_stock": 13
-    }
-   ]
-  },
-  {
-   "rank": 41,
-   "product_id": 22238,
-   "name": "Corsair RMx 850W 80+ Gold Fully Modular ATX 3.1",
-   "maker": "Corsair",
-   "model": "RMx",
-   "category": "psu",
-   "part_number": "CP-9020270-NA",
-   "upc": "840006667506",
-   "launch_price": null,
-   "week_low": 139.95,
-   "week_high": 139.99,
-   "week_open": 139.99,
-   "week_close": 139.95,
-   "typical_price_end": 139.99,
-   "prev_week_close": 139.99,
-   "change_vs_prev_week_pct": -0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
-   "shops_in_stock_end": 34,
-   "lowest_store_end": "Amazon",
-   "url": "https://psu.live/psus/corsair-rmx-850w-80-gold-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-10-13",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-10-14",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-10-15",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-10-16",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-10-17",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 34
-    },
-    {
-     "date": "2026-10-18",
-     "low": 139.95,
-     "low_store": "Amazon",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 34
     }
    ]
   },
@@ -4024,7 +3876,7 @@
    "prev_week_close": 122.99,
    "change_vs_prev_week_pct": 9.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/corsair-rmx-750w-80-gold-fully-modular-atx-31",
@@ -4033,49 +3885,49 @@
      "date": "2026-10-12",
      "low": 122.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-13",
      "low": 122.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-14",
      "low": 134.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-15",
      "low": 134.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-16",
      "low": 134.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-17",
      "low": 134.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-18",
      "low": 134.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 34
     }
    ]
@@ -4225,80 +4077,6 @@
      "low_store": "Amazon",
      "retailers_in_stock": 4,
      "shops_in_stock": 33
-    }
-   ]
-  },
-  {
-   "rank": 58,
-   "product_id": 22483,
-   "name": "NZXT 1200W 80+ Gold Fully Modular ATX 3.1 (PA-2G2BB-US)",
-   "maker": "NZXT",
-   "model": null,
-   "category": "psu",
-   "part_number": "PA-2G2BB-US",
-   "upc": "810074844697",
-   "launch_price": null,
-   "week_low": 124.99,
-   "week_high": 124.99,
-   "week_open": 124.99,
-   "week_close": 124.99,
-   "typical_price_end": 124.99,
-   "prev_week_close": 124.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 16,
-   "lowest_store_end": "Newegg",
-   "url": "https://psu.live/psus/nzxt-atx-31-1200w-80-gold-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 28
-    },
-    {
-     "date": "2026-10-13",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 26
-    },
-    {
-     "date": "2026-10-14",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 27
-    },
-    {
-     "date": "2026-10-15",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 24
-    },
-    {
-     "date": "2026-10-16",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 23
-    },
-    {
-     "date": "2026-10-17",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 18
-    },
-    {
-     "date": "2026-10-18",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 16
     }
    ]
   },
@@ -4573,14 +4351,14 @@
      "low": 139.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 13
+     "shops_in_stock": 12
     },
     {
      "date": "2026-10-16",
      "low": 139.99,
      "low_store": "Central Computers (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 15
+     "shops_in_stock": 14
     },
     {
      "date": "2026-10-17",
@@ -4686,11 +4464,11 @@
    "week_high": 71.19,
    "week_open": 71.19,
    "week_close": 71.19,
-   "typical_price_end": 74.09,
+   "typical_price_end": 71.19,
    "prev_week_close": 71.19,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Amazon",
    "url": "https://psu.live/psus/corsair-cx-650w-80-bronze",
@@ -4699,49 +4477,49 @@
      "date": "2026-10-12",
      "low": 71.19,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 71.19,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 71.19,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 71.19,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 71.19,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
      "low": 71.19,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
      "low": 71.19,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -6864,9 +6642,9 @@
     },
     {
      "date": "2026-10-15",
-     "low": 56.09,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 109.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 29
     },
     {
@@ -7202,13 +6980,13 @@
    "week_high": 77.99,
    "week_open": 77.99,
    "week_close": 77.99,
-   "typical_price_end": 97.49,
+   "typical_price_end": 116.99,
    "prev_week_close": 77.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Best Buy",
    "url": "https://psu.live/psus/nzxt-c750-gold-core-80plus-750w-80-gold-fully-modular-atx-31",
    "daily": [
     {
@@ -7221,43 +6999,43 @@
     {
      "date": "2026-10-13",
      "low": 77.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 77.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 77.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 77.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
      "low": 77.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
      "low": 77.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -7418,16 +7196,16 @@
    "products_tracked": 120,
    "products_in_stock_end": 73,
    "week_low": 56.09,
-   "week_high": 64.99,
+   "week_high": 59.99,
    "week_open": 56.09,
-   "week_close": 64.99,
+   "week_close": null,
    "typical_price_end": 79.99,
-   "prev_week_close": 64.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
+   "retailers_in_stock_end": 8,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)"
+   "lowest_store_end": null
   },
   {
    "name": "1000W Gold",
@@ -7438,30 +7216,13 @@
    "week_high": 98.99,
    "week_open": 98.99,
    "week_close": 89.99,
-   "typical_price_end": 149.99,
+   "typical_price_end": 104.99,
    "prev_week_close": 99.99,
    "change_vs_prev_week_pct": -10.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Amazon"
-  },
-  {
-   "name": "750W Gold",
-   "launch_price": null,
-   "products_tracked": 74,
-   "products_in_stock_end": 50,
-   "week_low": 50.16,
-   "week_high": 54.99,
-   "week_open": 50.16,
-   "week_close": 54.99,
-   "typical_price_end": 81.49,
-   "prev_week_close": 54.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Newegg"
   },
   {
    "name": "1000W Platinum",
@@ -7472,11 +7233,11 @@
    "week_high": 79.99,
    "week_open": 79.99,
    "week_close": 79.99,
-   "typical_price_end": 154.99,
+   "typical_price_end": 149.99,
    "prev_week_close": 79.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 8,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
@@ -7493,7 +7254,7 @@
    "prev_week_close": 99.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 8,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
@@ -7510,26 +7271,9 @@
    "prev_week_close": 99.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
-  },
-  {
-   "name": "650W Gold",
-   "launch_price": null,
-   "products_tracked": 38,
-   "products_in_stock_end": 14,
-   "week_low": 47.97,
-   "week_high": 47.97,
-   "week_open": 47.97,
-   "week_close": 47.97,
-   "typical_price_end": 49.99,
-   "prev_week_close": 47.97,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 33,
-   "lowest_store_end": "Amazon"
   }
  ]
 }

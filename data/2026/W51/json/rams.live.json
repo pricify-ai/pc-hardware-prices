@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-21T06:49:28Z",
+ "generated": "2026-12-25T12:13:15Z",
  "products": [
   {
    "rank": 1,
@@ -761,8 +761,8 @@
    "upc": "840440417026",
    "launch_price": null,
    "week_low": 999.99,
-   "week_high": 1049.99,
-   "week_open": 1049.99,
+   "week_high": 999.99,
+   "week_open": null,
    "week_close": 999.99,
    "typical_price_end": 1079.99,
    "prev_week_close": 999.99,
@@ -775,29 +775,29 @@
    "daily": [
     {
      "date": "2026-12-14",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-12-15",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-12-16",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-12-17",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
@@ -1357,8 +1357,8 @@
    "week_open": 489.99,
    "week_close": 489.99,
    "typical_price_end": 489.99,
-   "prev_week_close": 529.99,
-   "change_vs_prev_week_pct": -7.5,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 1,

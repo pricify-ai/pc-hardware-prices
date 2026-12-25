@@ -28,6 +28,7 @@ Prices are the ones stores ask themselves for new products; marketplace sellers 
 | `latest/pricify-latest.xlsx` | The newest week: a tab per site, a tab of its models, chipsets, types or sizes, a Daily tab |
 | `latest/json/<site>.json` | The newest week, one JSON document per site |
 | `data/<year>/<week>/` | Every week as released; one released again is named in [CHANGELOG.md](CHANGELOG.md) |
+| [`products/changes.csv`](products/changes.csv) | Names, part numbers and UPCs corrected between releases, and products merged into one |
 | [`indices/`](indices/) | The Pricify price indices, every day since 2026-10-01 |
 | [`forecasts/`](forecasts/) | The forecast record: each day's sealed forecasts, their scores, a script that checks the seals |
 | [`quality/`](quality/README.md) | The data's quality, week by week: coverage per store and kind, freshness, gap days, spec fill, the monthly price checks |
@@ -52,7 +53,7 @@ doc = requests.get("https://raw.githubusercontent.com/pricify-ai/pc-hardware-pri
 cpus = pd.json_normalize(doc["products"])
 ```
 
-Each product carries a stable `product_id`, its part number and UPC, so weeks join to each other and to your own data.
+Each product carries a `product_id`, its part number and UPC, so weeks join to each other and to your own data; what we corrected about a product between two releases is in [products/changes.csv](products/changes.csv).
 
 ## License and credit
 

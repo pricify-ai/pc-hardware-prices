@@ -3,7 +3,7 @@
  "week": "2026-W42",
  "from": "2026-10-12",
  "to": "2026-10-18",
- "generated": "2026-10-19T06:08:02Z",
+ "generated": "2026-12-25T12:12:59Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
@@ -20,20 +20,20 @@
  },
  "sites": {
   "rtx.live": {
-   "products": 100,
-   "groups": 28
+   "products": 98,
+   "groups": 27
   },
   "vga.live": {
-   "products": 100,
-   "groups": 65
+   "products": 98,
+   "groups": 64
   },
   "cpu.live": {
-   "products": 100,
-   "groups": 174
+   "products": 96,
+   "groups": 164
   },
   "ssd.live": {
    "products": 100,
-   "groups": 8
+   "groups": 7
   },
   "hdd.live": {
    "products": 100,
@@ -44,8 +44,8 @@
    "groups": 10
   },
   "psu.live": {
-   "products": 100,
-   "groups": 7
+   "products": 97,
+   "groups": 5
   }
  }
 }

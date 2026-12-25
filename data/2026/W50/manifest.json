@@ -3,7 +3,7 @@
  "week": "2026-W50",
  "from": "2026-12-07",
  "to": "2026-12-13",
- "generated": "2026-12-14T06:45:07Z",
+ "generated": "2026-12-25T12:13:14Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
@@ -31,19 +31,19 @@
    "groups": 28
   },
   "cpu.live": {
-   "products": 100,
-   "groups": 231
+   "products": 99,
+   "groups": 229
   },
   "ssd.live": {
-   "products": 100,
-   "groups": 8
+   "products": 97,
+   "groups": 7
   },
   "hdd.live": {
-   "products": 100,
+   "products": 98,
    "groups": 8
   },
   "rams.live": {
-   "products": 100,
+   "products": 99,
    "groups": 10
   },
   "ecc.live": {
@@ -51,15 +51,15 @@
    "groups": 11
   },
   "motherboards.live": {
-   "products": 100,
-   "groups": 25
+   "products": 94,
+   "groups": 24
   },
   "pccase.live": {
-   "products": 100,
+   "products": 99,
    "groups": 7
   },
   "psu.live": {
-   "products": 100,
+   "products": 95,
    "groups": 4
   }
  }

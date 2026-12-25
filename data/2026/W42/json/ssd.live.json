@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-19T06:08:02Z",
+ "generated": "2026-12-25T12:12:59Z",
  "products": [
   {
    "rank": 1,
@@ -258,7 +258,7 @@
     {
      "date": "2026-10-12",
      "low": 799.99,
-     "low_store": "B&H Photo",
+     "low_store": "Best Buy",
      "retailers_in_stock": 5,
      "shops_in_stock": 24
     },
@@ -272,7 +272,7 @@
     {
      "date": "2026-10-14",
      "low": 799.99,
-     "low_store": "B&H Photo",
+     "low_store": "Best Buy",
      "retailers_in_stock": 5,
      "shops_in_stock": 23
     },
@@ -568,14 +568,14 @@
     {
      "date": "2026-10-14",
      "low": 249.99,
-     "low_store": "B&H Photo",
+     "low_store": "Best Buy",
      "retailers_in_stock": 5,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-15",
      "low": 249.99,
-     "low_store": "B&H Photo",
+     "low_store": "Best Buy",
      "retailers_in_stock": 6,
      "shops_in_stock": 29
     },
@@ -842,7 +842,7 @@
    "prev_week_close": 389.51,
    "change_vs_prev_week_pct": 1.2,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Amazon",
    "url": "https://ssd.live/ssds/samsung-t7-2tb-portable-ssd-2",
@@ -851,49 +851,49 @@
      "date": "2026-10-12",
      "low": 384.47,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-13",
      "low": 386.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-14",
      "low": 384.47,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 33
     },
     {
      "date": "2026-10-15",
      "low": 394.0,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-16",
      "low": 399.03,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-17",
      "low": 396.51,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-18",
      "low": 393.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     }
    ]
@@ -908,66 +908,66 @@
    "part_number": "MU-PE1T0S/AM",
    "upc": "887276543901",
    "launch_price": null,
-   "week_low": 129.99,
-   "week_high": 129.99,
-   "week_open": 129.99,
-   "week_close": 129.99,
+   "week_low": 261.21,
+   "week_high": 273.42,
+   "week_open": 273.42,
+   "week_close": 271.3,
    "typical_price_end": 287.99,
-   "prev_week_close": 129.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": 273.42,
+   "change_vs_prev_week_pct": -0.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 8,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 32,
-   "lowest_store_end": "Walmart",
+   "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/samsung-t7-shield-1tb-portable-ssd-2",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 129.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 273.42,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-13",
-     "low": 129.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 7,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-14",
-     "low": 129.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 7,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
-     "low": 129.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 7,
      "shops_in_stock": 31
     },
     {
      "date": "2026-10-16",
-     "low": 129.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 7,
      "shops_in_stock": 31
     },
     {
      "date": "2026-10-17",
-     "low": 129.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 261.21,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
      "shops_in_stock": 31
     },
     {
      "date": "2026-10-18",
-     "low": 129.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 271.3,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 7,
      "shops_in_stock": 32
     }
    ]
@@ -1278,66 +1278,66 @@
    "part_number": "MU-PE2T0S/AM",
    "upc": "887276545530",
    "launch_price": null,
-   "week_low": 289.99,
-   "week_high": 289.99,
-   "week_open": 289.99,
-   "week_close": 289.99,
-   "typical_price_end": 537.99,
-   "prev_week_close": 289.99,
-   "change_vs_prev_week_pct": 0.0,
+   "week_low": 524.57,
+   "week_high": 530.46,
+   "week_open": 530.46,
+   "week_close": 527.94,
+   "typical_price_end": 556.49,
+   "prev_week_close": 537.99,
+   "change_vs_prev_week_pct": -1.9,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 24,
-   "lowest_store_end": "Walmart",
+   "lowest_store_end": "Amazon",
    "url": "https://ssd.live/ssds/samsung-t7-shield-2tb-portable-ssd-3",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 289.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 530.46,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-13",
-     "low": 289.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 530.46,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-14",
-     "low": 289.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 530.13,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-15",
-     "low": 289.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 8,
+     "low": 530.45,
+     "low_store": "Amazon",
+     "retailers_in_stock": 7,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-16",
-     "low": 289.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 7,
+     "low": 530.45,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-17",
-     "low": 289.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 7,
+     "low": 524.57,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-18",
-     "low": 289.99,
-     "low_store": "Walmart",
-     "retailers_in_stock": 7,
+     "low": 527.94,
+     "low_store": "Amazon",
+     "retailers_in_stock": 6,
      "shops_in_stock": 24
     }
    ]
@@ -1508,7 +1508,7 @@
    "prev_week_close": 399.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 29,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/samsung-990-pro-2tb-m2-2280-nvme-pcie-40-with-heatsink",
@@ -1545,21 +1545,21 @@
      "date": "2026-10-16",
      "low": 399.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-17",
      "low": 399.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-18",
      "low": 399.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 29
     }
    ]
@@ -1656,7 +1656,7 @@
    "prev_week_close": 436.99,
    "change_vs_prev_week_pct": 12.1,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 32,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/samsung-t9-2tb-portable-ssd",
@@ -1686,28 +1686,28 @@
      "date": "2026-10-15",
      "low": 452.02,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 461.76,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 437.01,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 31
     },
     {
      "date": "2026-10-18",
      "low": 489.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 32
     }
    ]
@@ -1739,7 +1739,7 @@
      "date": "2026-10-12",
      "low": 159.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 21
     },
     {
@@ -2693,7 +2693,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 30,
+   "shops_in_stock_end": 29,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-4tb-m2-2280-nvme-pcie-40",
    "daily": [
@@ -2702,49 +2702,49 @@
      "low": 979.99,
      "low_store": "SanDisk Store",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     },
     {
      "date": "2026-10-13",
      "low": 979.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     },
     {
      "date": "2026-10-14",
      "low": 979.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
      "low": 979.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-10-18",
      "low": 979.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     }
    ]
   },
@@ -3129,65 +3129,65 @@
    "upc": "619659232504",
    "launch_price": null,
    "week_low": 289.99,
-   "week_high": 289.99,
+   "week_high": 299.99,
    "week_open": 289.99,
-   "week_close": 289.99,
+   "week_close": 299.99,
    "typical_price_end": 299.99,
    "prev_week_close": 289.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 3.4,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 20,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/sandisk-2tb-portable-ssd-sdssde31-2t00-g25",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 289.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-13",
      "low": 289.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-14",
      "low": 289.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-15",
      "low": 289.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 5,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-16",
      "low": 289.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 5,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-17",
      "low": 289.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 5,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-18",
-     "low": 289.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 299.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 20
     }
    ]
@@ -3280,11 +3280,11 @@
    "week_high": 949.99,
    "week_open": 949.99,
    "week_close": 949.99,
-   "typical_price_end": 1359.99,
+   "typical_price_end": 1319.495,
    "prev_week_close": 949.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/samsung-9100-pro-4tb-m2-2280-nvme",
@@ -3293,49 +3293,49 @@
      "date": "2026-10-12",
      "low": 949.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-13",
      "low": 949.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-14",
      "low": 949.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-15",
      "low": 949.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 949.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
      "low": 949.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
      "low": 949.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     }
    ]
@@ -3655,7 +3655,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 28,
+   "shops_in_stock_end": 27,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-1tb-m2-2280-nvme-pcie-50",
    "daily": [
@@ -3692,21 +3692,21 @@
      "low": 249.99,
      "low_store": "Newegg",
      "retailers_in_stock": 4,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-10-17",
      "low": 249.99,
      "low_store": "Newegg",
      "retailers_in_stock": 4,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-10-18",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     }
    ]
   },
@@ -4464,11 +4464,11 @@
    "week_high": 569.99,
    "week_open": 569.99,
    "week_close": 569.99,
-   "typical_price_end": 729.99,
+   "typical_price_end": 684.99,
    "prev_week_close": 569.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 7,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/sandisk-extreme-4tb-portable-ssd",
@@ -4484,42 +4484,42 @@
      "date": "2026-10-13",
      "low": 569.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-14",
      "low": 569.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-15",
      "low": 569.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-16",
      "low": 569.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-17",
      "low": 569.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-18",
      "low": 569.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 7
     }
    ]
@@ -4608,66 +4608,66 @@
    "part_number": "CT4000T710SSD8",
    "upc": "649528945921",
    "launch_price": null,
-   "week_low": 571.99,
-   "week_high": 571.99,
-   "week_open": 571.99,
-   "week_close": 571.99,
-   "typical_price_end": 699.99,
-   "prev_week_close": 571.99,
+   "week_low": 699.99,
+   "week_high": 699.99,
+   "week_open": 699.99,
+   "week_close": 699.99,
+   "typical_price_end": 749.99,
+   "prev_week_close": 699.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 23,
-   "lowest_store_end": "Crucial Store",
+   "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/crucial-t710-232l-micron-4tb-m2-2280-nvme-pcie-50",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 571.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-13",
-     "low": 571.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-14",
-     "low": 571.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-15",
-     "low": 571.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-16",
-     "low": 571.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-17",
-     "low": 571.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-18",
-     "low": 571.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 699.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 23
     }
    ]
@@ -4756,66 +4756,66 @@
    "part_number": "CT1000P310SSD5",
    "upc": "649528947284",
    "launch_price": null,
-   "week_low": 120.99,
-   "week_high": 120.99,
-   "week_open": 120.99,
-   "week_close": 120.99,
-   "typical_price_end": 189.99,
-   "prev_week_close": 120.99,
-   "change_vs_prev_week_pct": 0.0,
+   "week_low": 174.99,
+   "week_high": 189.99,
+   "week_open": 174.99,
+   "week_close": 189.99,
+   "typical_price_end": 202.49,
+   "prev_week_close": 174.99,
+   "change_vs_prev_week_pct": 8.6,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 28,
-   "lowest_store_end": "Crucial Store",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/crucial-p310-1tb-m2-2280-nvme-pcie-40",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 120.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 4,
+     "low": 174.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-13",
-     "low": 120.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 4,
+     "low": 174.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-14",
-     "low": 120.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-15",
-     "low": 120.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-16",
-     "low": 120.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-17",
-     "low": 120.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-18",
-     "low": 120.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 189.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 28
     }
    ]
@@ -5348,66 +5348,66 @@
    "part_number": "CT2000BX500SSD1",
    "upc": "649528821584",
    "launch_price": null,
-   "week_low": 190.99,
-   "week_high": 190.99,
-   "week_open": 190.99,
-   "week_close": 190.99,
-   "typical_price_end": 259.99,
-   "prev_week_close": 190.99,
+   "week_low": 249.99,
+   "week_high": 249.99,
+   "week_open": 249.99,
+   "week_close": 249.99,
+   "typical_price_end": 264.495,
+   "prev_week_close": 249.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 8,
-   "lowest_store_end": "Crucial Store",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/crucial-bx500-2tb-25-sata",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 190.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 9
     },
     {
      "date": "2026-10-13",
-     "low": 190.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-14",
-     "low": 190.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-15",
-     "low": 190.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-16",
-     "low": 190.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-17",
-     "low": 190.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-18",
-     "low": 190.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 249.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 8
     }
    ]
@@ -5430,7 +5430,7 @@
    "prev_week_close": 239.99,
    "change_vs_prev_week_pct": 4.2,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/samsung-990-pro-1tb-m2-2280-nvme-pcie-40",
@@ -5439,49 +5439,49 @@
      "date": "2026-10-12",
      "low": 249.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 249.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-14",
      "low": 249.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-15",
      "low": 249.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 6,
+     "retailers_in_stock": 5,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-16",
      "low": 249.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-17",
      "low": 249.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-18",
      "low": 249.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 34
     }
    ]
@@ -5796,11 +5796,11 @@
    "week_high": 499.99,
    "week_open": 499.99,
    "week_close": 499.99,
-   "typical_price_end": 557.52,
+   "typical_price_end": 528.755,
    "prev_week_close": 499.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 1,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/corsair-mp600-micro-2tb-m2-2242-nvme-pcie-40",
@@ -5809,49 +5809,49 @@
      "date": "2026-10-12",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-13",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-14",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-15",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-16",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-17",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-18",
      "low": 499.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 1
     }
    ]
@@ -5874,7 +5874,7 @@
    "prev_week_close": 277.93,
    "change_vs_prev_week_pct": 0.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 0,
    "lowest_store_end": "B&H Photo",
    "url": "https://ssd.live/ssds/pny-rp60-2tb-portable-ssd",
@@ -5883,49 +5883,49 @@
      "date": "2026-10-12",
      "low": 270.37,
      "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 279.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
      "low": 279.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
      "low": 279.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
      "low": 279.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
      "low": 279.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
      "low": 279.99,
      "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 0
     }
    ]
@@ -6105,42 +6105,42 @@
      "date": "2026-10-12",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-13",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-14",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-15",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 5
     },
     {
      "date": "2026-10-16",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-17",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
@@ -6236,66 +6236,66 @@
    "part_number": "CT1000T710SSD5-",
    "upc": "649528947154",
    "launch_price": null,
-   "week_low": 219.99,
-   "week_high": 219.99,
-   "week_open": 219.99,
-   "week_close": 219.99,
-   "typical_price_end": 229.99,
-   "prev_week_close": 219.99,
+   "week_low": 229.99,
+   "week_high": 229.99,
+   "week_open": 229.99,
+   "week_close": 229.99,
+   "typical_price_end": 264.99,
+   "prev_week_close": 229.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 21,
-   "lowest_store_end": "Crucial Store",
+   "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/crucial-t710-1tb-m2-2280-nvme-pcie-50-with-heatsink",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 219.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-13",
-     "low": 219.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-14",
-     "low": 219.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-15",
-     "low": 219.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-16",
-     "low": 219.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-17",
-     "low": 219.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-18",
-     "low": 219.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 3,
+     "low": 229.99,
+     "low_store": "Central Computers (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     }
    ]
@@ -6459,65 +6459,65 @@
    "upc": "649528938381",
    "launch_price": null,
    "week_low": 154.99,
-   "week_high": 161.99,
-   "week_open": 161.99,
-   "week_close": 161.99,
-   "typical_price_end": 180.99,
-   "prev_week_close": 161.99,
+   "week_high": 199.99,
+   "week_open": 199.99,
+   "week_close": 199.99,
+   "typical_price_end": 199.99,
+   "prev_week_close": 199.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 30,
-   "lowest_store_end": "Crucial Store",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/crucial-x10-pro-1tb-portable-ssd-2",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 161.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 2,
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-13",
-     "low": 161.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 2,
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-14",
      "low": 154.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 28
     },
     {
      "date": "2026-10-15",
      "low": 154.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
      "low": 154.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
-     "low": 161.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 2,
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
-     "low": 161.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 2,
+     "low": 199.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     }
    ]
@@ -6755,65 +6755,65 @@
    "upc": "843367143740",
    "launch_price": null,
    "week_low": 99.99,
-   "week_high": 121.0,
+   "week_high": 124.99,
    "week_open": 99.99,
-   "week_close": 121.0,
-   "typical_price_end": 122.995,
+   "week_close": 124.99,
+   "typical_price_end": 124.99,
    "prev_week_close": 99.99,
-   "change_vs_prev_week_pct": 21.0,
+   "change_vs_prev_week_pct": 25.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Walmart",
+   "lowest_store_end": "Amazon",
    "url": "https://ssd.live/ssds/lexar-jumpdrive-d500-512gb-portable-ssd",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 99.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-13",
      "low": 99.99,
      "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-14",
-     "low": 121.0,
-     "low_store": "Walmart",
-     "retailers_in_stock": 2,
+     "low": 124.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-15",
-     "low": 121.0,
-     "low_store": "Walmart",
-     "retailers_in_stock": 2,
+     "low": 124.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-16",
-     "low": 121.0,
-     "low_store": "Walmart",
-     "retailers_in_stock": 2,
+     "low": 124.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-17",
-     "low": 121.0,
-     "low_store": "Walmart",
-     "retailers_in_stock": 2,
+     "low": 124.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-18",
-     "low": 121.0,
-     "low_store": "Walmart",
-     "retailers_in_stock": 2,
+     "low": 124.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     }
    ]
@@ -6828,66 +6828,66 @@
    "part_number": "CT4000BX500SSD1",
    "upc": "649528939593",
    "launch_price": null,
-   "week_low": 351.99,
-   "week_high": 351.99,
-   "week_open": 351.99,
-   "week_close": 351.99,
-   "typical_price_end": 549.99,
-   "prev_week_close": 351.99,
+   "week_low": 399.99,
+   "week_high": 399.99,
+   "week_open": 399.99,
+   "week_close": 399.99,
+   "typical_price_end": 568.97,
+   "prev_week_close": 399.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 19,
-   "lowest_store_end": "Crucial Store",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://ssd.live/ssds/crucial-bx500-4tb-25-sata",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 351.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-13",
-     "low": 351.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-14",
-     "low": 351.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 4,
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 17
     },
     {
      "date": "2026-10-15",
-     "low": 351.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 4,
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-16",
-     "low": 351.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-17",
-     "low": 351.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-18",
-     "low": 351.99,
-     "low_store": "Crucial Store",
-     "retailers_in_stock": 5,
+     "low": 399.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 19
     }
    ]
@@ -7363,14 +7363,14 @@
      "date": "2026-10-12",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 11
     },
     {
      "date": "2026-10-13",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 11
     },
     {
@@ -7384,21 +7384,21 @@
      "date": "2026-10-15",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 11
     },
     {
      "date": "2026-10-16",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 11
     },
     {
      "date": "2026-10-17",
      "low": 249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 11
     },
     {
@@ -7413,55 +7413,38 @@
  ],
  "sizes": [
   {
-   "name": "PCIe 5.0",
-   "launch_price": null,
-   "products_tracked": 278,
-   "products_in_stock_end": 119,
-   "week_low": 139.99,
-   "week_high": 139.99,
-   "week_open": 139.99,
-   "week_close": 139.99,
-   "typical_price_end": 244.99,
-   "prev_week_close": 139.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 12,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Crucial Store"
-  },
-  {
    "name": "2TB NVMe",
    "launch_price": null,
    "products_tracked": 232,
    "products_in_stock_end": 102,
-   "week_low": 119.99,
-   "week_high": 119.99,
-   "week_open": 119.99,
-   "week_close": 119.99,
+   "week_low": 159.99,
+   "week_high": 239.99,
+   "week_open": 219.99,
+   "week_close": 159.99,
    "typical_price_end": 299.99,
-   "prev_week_close": 119.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": 219.99,
+   "change_vs_prev_week_pct": -27.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 13,
+   "retailers_in_stock_end": 11,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Crucial Store"
+   "lowest_store_end": "Samsung Store"
   },
   {
    "name": "1TB NVMe",
    "launch_price": null,
    "products_tracked": 229,
    "products_in_stock_end": 97,
-   "week_low": 59.99,
-   "week_high": 59.99,
-   "week_open": 59.99,
-   "week_close": 59.99,
-   "typical_price_end": 179.99,
-   "prev_week_close": 59.99,
-   "change_vs_prev_week_pct": 0.0,
+   "week_low": 141.98,
+   "week_high": 141.98,
+   "week_open": 141.98,
+   "week_close": 141.98,
+   "typical_price_end": 184.99,
+   "prev_week_close": 119.99,
+   "change_vs_prev_week_pct": 18.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 13,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Crucial Store"
+   "retailers_in_stock_end": 11,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Newegg"
   },
   {
    "name": "1TB Portable",
@@ -7476,7 +7459,7 @@
    "prev_week_close": 84.99,
    "change_vs_prev_week_pct": 5.9,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 11,
+   "retailers_in_stock_end": 10,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
@@ -7485,34 +7468,34 @@
    "launch_price": null,
    "products_tracked": 167,
    "products_in_stock_end": 81,
-   "week_low": 149.99,
-   "week_high": 149.99,
-   "week_open": 149.99,
-   "week_close": 149.99,
+   "week_low": 259.99,
+   "week_high": 269.99,
+   "week_open": 259.99,
+   "week_close": 269.99,
    "typical_price_end": 299.99,
-   "prev_week_close": 149.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": 259.99,
+   "change_vs_prev_week_pct": 3.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 13,
+   "retailers_in_stock_end": 11,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Crucial Store"
+   "lowest_store_end": "Newegg"
   },
   {
    "name": "4TB NVMe",
    "launch_price": null,
    "products_tracked": 118,
-   "products_in_stock_end": 72,
-   "week_low": 231.99,
-   "week_high": 231.99,
-   "week_open": 231.99,
-   "week_close": 231.99,
-   "typical_price_end": 599.99,
-   "prev_week_close": 231.99,
+   "products_in_stock_end": 64,
+   "week_low": 449.99,
+   "week_high": 449.99,
+   "week_open": 449.99,
+   "week_close": 449.99,
+   "typical_price_end": 584.99,
+   "prev_week_close": 449.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 13,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Crucial Store"
+   "retailers_in_stock_end": 10,
+   "shops_in_stock_end": 35,
+   "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "8TB NVMe",
@@ -7536,17 +7519,17 @@
    "launch_price": null,
    "products_tracked": 38,
    "products_in_stock_end": 14,
-   "week_low": 190.99,
-   "week_high": 190.99,
-   "week_open": 190.99,
-   "week_close": 190.99,
+   "week_low": 229.99,
+   "week_high": 234.99,
+   "week_open": 234.99,
+   "week_close": 234.99,
    "typical_price_end": 259.99,
-   "prev_week_close": 190.99,
+   "prev_week_close": 234.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 11,
+   "retailers_in_stock_end": 9,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Crucial Store"
+   "lowest_store_end": "B&H Photo"
   }
  ]
 }

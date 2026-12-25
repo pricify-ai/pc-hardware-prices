@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:06Z",
+ "generated": "2026-12-25T12:13:08Z",
  "products": [
   {
    "rank": 1,
@@ -747,80 +747,6 @@
      "low_store": "B&H Photo",
      "retailers_in_stock": 3,
      "shops_in_stock": 0
-    }
-   ]
-  },
-  {
-   "rank": 11,
-   "product_id": 6925,
-   "name": "Western Digital WD_BLACK SN850X 1TB M.2 2280 NVMe PCIe 4.0",
-   "maker": "Western Digital",
-   "model": "WD_BLACK SN850X",
-   "category": "ssd",
-   "part_number": "WDS100T2X0E",
-   "upc": "718037891392",
-   "launch_price": null,
-   "week_low": 239.99,
-   "week_high": 239.99,
-   "week_open": 239.99,
-   "week_close": 239.99,
-   "typical_price_end": 239.99,
-   "prev_week_close": 239.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://ssd.live/ssds/western-digital-wd_black-sn850x-1tb-m2-2280-nvme-pcie-40",
-   "daily": [
-    {
-     "date": "2026-11-16",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-17",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-18",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-19",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-20",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-21",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-22",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 5
     }
    ]
   },
@@ -1962,7 +1888,7 @@
      "low": 979.97,
      "low_store": "Amazon",
      "retailers_in_stock": 5,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-17",
@@ -7041,80 +6967,6 @@
    ]
   },
   {
-   "rank": 96,
-   "product_id": 2498,
-   "name": "Western Digital WD_BLACK SN7100 4TB M.2 2280 NVMe PCIe 4.0",
-   "maker": "Western Digital",
-   "model": "WD_BLACK SN7100",
-   "category": "ssd",
-   "part_number": "WDS400T4X0E-00CJA0",
-   "upc": "718037902982",
-   "launch_price": null,
-   "week_low": 599.99,
-   "week_high": 599.99,
-   "week_open": 599.99,
-   "week_close": 599.99,
-   "typical_price_end": 629.0,
-   "prev_week_close": 599.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://ssd.live/ssds/sandisk-wd_black-sn7100-4tb-m2-2280-nvme-pcie-40",
-   "daily": [
-    {
-     "date": "2026-11-16",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-17",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-18",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-19",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-20",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-21",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-22",
-     "low": 599.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
-    }
-   ]
-  },
-  {
    "rank": 97,
    "product_id": 4123,
    "name": "SanDisk 500GB Portable SSD (SDSSDE31-500G-G25)",
@@ -7413,23 +7265,6 @@
  ],
  "sizes": [
   {
-   "name": "PCIe 5.0",
-   "launch_price": null,
-   "products_tracked": 228,
-   "products_in_stock_end": 127,
-   "week_low": 179.99,
-   "week_high": 179.99,
-   "week_open": 179.99,
-   "week_close": 179.99,
-   "typical_price_end": 279.99,
-   "prev_week_close": 179.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 11,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Central Computers (in store)"
-  },
-  {
    "name": "1TB Portable",
    "launch_price": null,
    "products_tracked": 180,
@@ -7455,12 +7290,12 @@
    "week_high": 129.0,
    "week_open": 129.0,
    "week_close": 124.99,
-   "typical_price_end": 174.74,
+   "typical_price_end": 169.99,
    "prev_week_close": 129.0,
    "change_vs_prev_week_pct": -3.1,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
   {

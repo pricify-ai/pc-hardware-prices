@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-10-19T06:08:02Z",
+ "generated": "2026-12-25T12:12:59Z",
  "products": [
   {
    "rank": 1,
@@ -28,7 +28,7 @@
    "prev_week_close": 1640.01,
    "change_vs_prev_week_pct": 3.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 93,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/asus-geforce-rtx-5080-prime-evo-oc-triple-fan",
@@ -51,14 +51,14 @@
      "date": "2026-10-14",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 326
     },
     {
      "date": "2026-10-15",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 307
     },
     {
@@ -79,7 +79,7 @@
      "date": "2026-10-18",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 93
     }
    ]
@@ -98,11 +98,11 @@
    "week_high": 1599.99,
    "week_open": 1599.99,
    "week_close": 1599.99,
-   "typical_price_end": 1599.99,
+   "typical_price_end": 1624.99,
    "prev_week_close": 1599.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 15,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/asus-geforce-rtx-5080-prime-triple-fan-16gb-gddr7",
@@ -111,49 +111,49 @@
      "date": "2026-10-12",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-13",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-14",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-15",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-16",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-17",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-18",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 15
     }
    ]
@@ -176,7 +176,7 @@
    "prev_week_close": 2049.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 242,
    "lowest_store_end": "Central Computers (in store)",
    "url": "https://vga.live/cards/asus-geforce-rtx-5080-rog-astral-overclocked-quad-fan-16gb-gddr7",
@@ -192,7 +192,7 @@
      "date": "2026-10-13",
      "low": 2049.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 301
     },
     {
@@ -213,21 +213,21 @@
      "date": "2026-10-16",
      "low": 2049.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 264
     },
     {
      "date": "2026-10-17",
      "low": 2049.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 256
     },
     {
      "date": "2026-10-18",
      "low": 2049.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 242
     }
    ]
@@ -242,17 +242,17 @@
    "part_number": "TUF-RTX5080-O16G-BTF-GAMING",
    "upc": "199291609358",
    "launch_price": 999.0,
-   "week_low": 1884.0,
-   "week_high": 1891.41,
+   "week_low": 1889.99,
+   "week_high": 1899.99,
    "week_open": 1891.32,
-   "week_close": 1884.0,
-   "typical_price_end": 1891.995,
+   "week_close": 1899.99,
+   "typical_price_end": 1899.99,
    "prev_week_close": 1891.32,
-   "change_vs_prev_week_pct": -0.4,
+   "change_vs_prev_week_pct": 0.5,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 30,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/asus-geforce-rtx-5080-tuf-gaming-oc-triple-fan",
    "daily": [
     {
@@ -299,9 +299,9 @@
     },
     {
      "date": "2026-10-18",
-     "low": 1884.0,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1899.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     }
    ]
@@ -540,10 +540,10 @@
    "launch_price": 1999.0,
    "week_low": 5699.99,
    "week_high": 5699.99,
-   "week_open": 5699.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
-   "prev_week_close": 5699.99,
+   "prev_week_close": null,
    "change_vs_prev_week_pct": null,
    "days_in_stock": 1,
    "retailers_in_stock_end": 0,
@@ -615,14 +615,14 @@
    "week_low": 1635.78,
    "week_high": 1679.99,
    "week_open": 1679.99,
-   "week_close": 1636.11,
-   "typical_price_end": 1658.05,
+   "week_close": 1679.99,
+   "typical_price_end": 1679.99,
    "prev_week_close": 1679.99,
-   "change_vs_prev_week_pct": -2.6,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 2,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/msi-geforce-rtx-5080-ventus-3x-white-overclocked-triple-fan-16gb-gddr7",
    "daily": [
     {
@@ -669,9 +669,9 @@
     },
     {
      "date": "2026-10-18",
-     "low": 1636.11,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1679.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 2
     }
    ]
@@ -835,65 +835,65 @@
    "upc": "810012086578",
    "launch_price": 999.0,
    "week_low": 1499.99,
-   "week_high": 1599.99,
+   "week_high": 1699.99,
    "week_open": 1499.99,
-   "week_close": 1599.99,
-   "typical_price_end": 1649.99,
+   "week_close": 1699.99,
+   "typical_price_end": 1699.99,
    "prev_week_close": 1499.99,
-   "change_vs_prev_week_pct": 6.7,
+   "change_vs_prev_week_pct": 13.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 21,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/zotac-geforce-rtx-5080-solid-core-overclocked-triple-fan-16gb-gddr7",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 1499.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-13",
-     "low": 1599.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-14",
-     "low": 1599.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-15",
-     "low": 1599.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-16",
-     "low": 1599.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-17",
-     "low": 1599.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-18",
-     "low": 1599.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 1699.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 21
     }
    ]
@@ -909,16 +909,16 @@
    "upc": "889523048030",
    "launch_price": 999.0,
    "week_low": 1749.99,
-   "week_high": 1799.99,
+   "week_high": 1849.99,
    "week_open": 1749.99,
-   "week_close": 1749.99,
-   "typical_price_end": 1849.99,
+   "week_close": 1849.99,
+   "typical_price_end": 1874.99,
    "prev_week_close": 1749.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 5.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 21,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5080-aero-sff-overclocked-triple-fan-16gb-gddr7",
    "daily": [
     {
@@ -937,37 +937,37 @@
     },
     {
      "date": "2026-10-14",
-     "low": 1749.99,
-     "low_store": "Amazon",
+     "low": 1799.99,
+     "low_store": "Central Computers (in store)",
      "retailers_in_stock": 4,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-15",
-     "low": 1749.99,
-     "low_store": "Amazon",
+     "low": 1849.99,
+     "low_store": "Micro Center (in store)",
      "retailers_in_stock": 4,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-16",
-     "low": 1749.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 1849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 25
     },
     {
      "date": "2026-10-17",
-     "low": 1749.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 1849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-18",
-     "low": 1749.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 1849.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 21
     }
    ]
@@ -986,11 +986,11 @@
    "week_high": 1699.99,
    "week_open": 1499.99,
    "week_close": 1699.99,
-   "typical_price_end": 1749.99,
+   "typical_price_end": 1699.99,
    "prev_week_close": 1499.99,
    "change_vs_prev_week_pct": 13.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 1,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/pny-geforce-rtx-5080-slim-overclocked-dual-fan-16gb-gddr7",
@@ -1034,14 +1034,14 @@
      "date": "2026-10-17",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-18",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 1
     }
    ]
@@ -1279,16 +1279,16 @@
    "upc": "751492794242",
    "launch_price": 999.0,
    "week_low": 1784.99,
-   "week_high": 1784.99,
+   "week_high": 1799.99,
    "week_open": 1784.99,
-   "week_close": 1784.99,
+   "week_close": 1799.99,
    "typical_price_end": 1799.99,
    "prev_week_close": 1784.99,
-   "change_vs_prev_week_pct": 0.0,
+   "change_vs_prev_week_pct": 0.8,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 30,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/pny-geforce-rtx-5080-epic-x-rgb-overclocked-triple-fan-16gb-gddr7",
    "daily": [
     {
@@ -1308,36 +1308,36 @@
     {
      "date": "2026-10-14",
      "low": 1784.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-15",
-     "low": 1784.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 1799.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-16",
-     "low": 1784.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 1799.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
-     "low": 1784.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 1799.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
-     "low": 1784.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 1799.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     }
    ]
@@ -1360,7 +1360,7 @@
    "prev_week_close": 1949.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 4,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5080-aorus-infinity-oc-dual-fan",
@@ -1369,49 +1369,49 @@
      "date": "2026-10-12",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-13",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-14",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-15",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-16",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-17",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     },
     {
      "date": "2026-10-18",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 4
     }
    ]
@@ -1434,7 +1434,7 @@
    "prev_week_close": 1699.99,
    "change_vs_prev_week_pct": 5.9,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5080-gaming-overclocked-triple-fan-16gb-gddr7",
@@ -1449,8 +1449,8 @@
     {
      "date": "2026-10-13",
      "low": 1699.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 30
     },
     {
@@ -1471,21 +1471,21 @@
      "date": "2026-10-16",
      "low": 1799.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 1799.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 1799.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 30
     }
    ]
@@ -1578,11 +1578,11 @@
    "week_high": 1699.99,
    "week_open": 1699.99,
    "week_close": 1699.99,
-   "typical_price_end": 1699.99,
+   "typical_price_end": 1749.99,
    "prev_week_close": 1699.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 31,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/asus-geforce-rtx-5080-prime-overclocked-triple-fan-16gb-gddr7",
@@ -1591,49 +1591,49 @@
      "date": "2026-10-12",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-13",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-14",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-15",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-16",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-17",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 32
     },
     {
      "date": "2026-10-18",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 31
     }
    ]
@@ -1652,62 +1652,62 @@
    "week_high": 1799.99,
    "week_open": 1799.99,
    "week_close": 1799.99,
-   "typical_price_end": 1799.99,
+   "typical_price_end": 1814.99,
    "prev_week_close": 1799.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 192,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Best Buy (in store)",
    "url": "https://vga.live/cards/msi-geforce-rtx-5080-gaming-trio-overclocked-triple-fan-16gb-gddr7",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 274
     },
     {
      "date": "2026-10-13",
      "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 265
     },
     {
      "date": "2026-10-14",
      "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 252
     },
     {
      "date": "2026-10-15",
      "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 250
     },
     {
      "date": "2026-10-16",
      "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 231
     },
     {
      "date": "2026-10-17",
      "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 218
     },
     {
      "date": "2026-10-18",
      "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low_store": "Best Buy (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 192
     }
    ]
@@ -1799,14 +1799,14 @@
    "week_low": 1779.0,
    "week_high": 1779.99,
    "week_open": 1779.0,
-   "week_close": 1779.99,
-   "typical_price_end": 1779.99,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": 1779.0,
-   "change_vs_prev_week_pct": 0.1,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 6,
+   "retailers_in_stock_end": 0,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": null,
    "url": "https://vga.live/cards/msi-geforce-rtx-5080-16g-ventus-3x-oc-black",
    "daily": [
     {
@@ -1853,9 +1853,9 @@
     },
     {
      "date": "2026-10-18",
-     "low": 1779.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
      "shops_in_stock": 0
     }
    ]
@@ -1874,11 +1874,11 @@
    "week_high": 1149.99,
    "week_open": 1149.99,
    "week_close": 1129.99,
-   "typical_price_end": 1154.99,
+   "typical_price_end": 1129.99,
    "prev_week_close": 1149.99,
    "change_vs_prev_week_pct": -1.7,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 12,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5070-ti-eagle-ice-sff-overclocked-triple-fan-16gb-gddr7",
@@ -1901,35 +1901,35 @@
      "date": "2026-10-14",
      "low": 1149.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 13
     },
     {
      "date": "2026-10-15",
      "low": 1149.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 18
     },
     {
      "date": "2026-10-16",
      "low": 1129.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-17",
      "low": 1129.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-18",
      "low": 1129.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 12
     }
    ]
@@ -2170,11 +2170,11 @@
    "week_high": 1599.99,
    "week_open": 1599.99,
    "week_close": 1599.99,
-   "typical_price_end": 1779.99,
+   "typical_price_end": 1599.99,
    "prev_week_close": 1599.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 18,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-amd-radeon-ai-pro-r9700-top-single-fan-ai-workstation",
@@ -2183,49 +2183,49 @@
      "date": "2026-10-12",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-13",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-14",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-15",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-16",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-17",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-18",
      "low": 1599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 18
     }
    ]
@@ -2242,10 +2242,10 @@
    "launch_price": 999.0,
    "week_low": 1899.99,
    "week_high": 1899.99,
-   "week_open": 1899.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
-   "prev_week_close": 1799.99,
+   "prev_week_close": null,
    "change_vs_prev_week_pct": null,
    "days_in_stock": 1,
    "retailers_in_stock_end": 0,
@@ -2322,7 +2322,7 @@
    "prev_week_close": 1949.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 2,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5080-aorus-infinity-wood-oc-dual-fan",
@@ -2331,49 +2331,49 @@
      "date": "2026-10-12",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-13",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-14",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-15",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-16",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-17",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
     {
      "date": "2026-10-18",
      "low": 1949.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 2
     }
    ]
@@ -2540,11 +2540,11 @@
    "week_high": 429.99,
    "week_open": 429.99,
    "week_close": 389.99,
-   "typical_price_end": 489.99,
+   "typical_price_end": 474.99,
    "prev_week_close": 429.99,
    "change_vs_prev_week_pct": -9.3,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 21,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5060-windforce-overclocked-dual-fan-8gb-gddr7",
@@ -2553,49 +2553,49 @@
      "date": "2026-10-12",
      "low": 429.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-13",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-14",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-15",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-16",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-17",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-18",
      "low": 389.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 21
     }
    ]
@@ -2686,11 +2686,11 @@
    "launch_price": 999.0,
    "week_low": 1899.99,
    "week_high": 1899.99,
-   "week_open": 1899.99,
+   "week_open": null,
    "week_close": 1899.99,
    "typical_price_end": 1899.99,
-   "prev_week_close": 1899.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 3,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 2,
@@ -2762,11 +2762,11 @@
    "week_high": 759.99,
    "week_open": 759.99,
    "week_close": 759.99,
-   "typical_price_end": 769.495,
+   "typical_price_end": 759.99,
    "prev_week_close": 759.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 26,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/msi-geforce-rtx-5070-shadow-2x-oc-dual-fan-12gb-gddr7",
@@ -2775,49 +2775,49 @@
      "date": "2026-10-12",
      "low": 759.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 24
     },
     {
      "date": "2026-10-13",
      "low": 759.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 22
     },
     {
      "date": "2026-10-14",
      "low": 759.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-15",
      "low": 759.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-16",
      "low": 759.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-17",
      "low": 759.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 26
     },
     {
      "date": "2026-10-18",
      "low": 759.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 26
     }
    ]
@@ -3085,7 +3085,7 @@
      "date": "2026-10-14",
      "low": 1179.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 15
     },
     {
@@ -3106,7 +3106,7 @@
      "date": "2026-10-17",
      "low": 1179.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 11
     },
     {
@@ -3115,80 +3115,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
      "shops_in_stock": 12
-    }
-   ]
-  },
-  {
-   "rank": 43,
-   "product_id": 100,
-   "name": "Gigabyte GeForce RTX 5090 AORUS AI BOX 32GB GDDR7 External",
-   "maker": "Gigabyte",
-   "model": "GeForce RTX 5090",
-   "category": "gpu",
-   "part_number": "GV-N5090IXEB-32GD",
-   "upc": "889523052884",
-   "launch_price": 1999.0,
-   "week_low": 4499.99,
-   "week_high": 4499.99,
-   "week_open": 4499.99,
-   "week_close": 4499.99,
-   "typical_price_end": 4499.99,
-   "prev_week_close": 4499.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
-   "url": "https://vga.live/cards/gigabyte-geforce-rtx-5090-aorus-ai-box-32gb-gddr7-external-graphics-cards",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 4499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-13",
-     "low": 4499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-14",
-     "low": 4499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-15",
-     "low": 4499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-16",
-     "low": 4499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-17",
-     "low": 4499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-18",
-     "low": 4499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
     }
    ]
   },
@@ -3426,7 +3352,7 @@
    "launch_price": 999.0,
    "week_low": 1799.99,
    "week_high": 1799.99,
-   "week_open": 1799.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
    "prev_week_close": null,
@@ -3498,9 +3424,9 @@
    "part_number": "PRIME-RTX5070-12G",
    "upc": "197105870413",
    "launch_price": 549.0,
-   "week_low": 819.99,
+   "week_low": 869.99,
    "week_high": 869.99,
-   "week_open": 819.99,
+   "week_open": 869.99,
    "week_close": 869.99,
    "typical_price_end": 869.99,
    "prev_week_close": 819.99,
@@ -3513,9 +3439,9 @@
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 819.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 869.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 31
     },
     {
@@ -3536,14 +3462,14 @@
      "date": "2026-10-15",
      "low": 869.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 31
     },
     {
      "date": "2026-10-16",
      "low": 869.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 30
     },
     {
@@ -3832,7 +3758,7 @@
      "date": "2026-10-15",
      "low": 599.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 8
     },
     {
@@ -3987,14 +3913,14 @@
      "date": "2026-10-16",
      "low": 469.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 36
     },
     {
      "date": "2026-10-17",
      "low": 469.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
+     "retailers_in_stock": 4,
      "shops_in_stock": 54
     },
     {
@@ -4093,14 +4019,14 @@
    "week_low": 1199.99,
    "week_high": 1229.99,
    "week_open": 1229.99,
-   "week_close": 1199.99,
+   "week_close": 1229.99,
    "typical_price_end": 1299.99,
    "prev_week_close": 1229.99,
-   "change_vs_prev_week_pct": -2.4,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Newegg",
    "url": "https://vga.live/cards/asus-geforce-rtx-5070-ti-prime-overclocked-triple-fan-16gb-gddr7",
    "daily": [
     {
@@ -4134,22 +4060,22 @@
     {
      "date": "2026-10-16",
      "low": 1199.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 6,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 5,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
-     "low": 1199.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 1229.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-10-18",
-     "low": 1199.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 1229.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 4,
      "shops_in_stock": 35
     }
    ]
@@ -4181,28 +4107,28 @@
      "date": "2026-10-12",
      "low": 1249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 819
     },
     {
      "date": "2026-10-13",
      "low": 1249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 823
     },
     {
      "date": "2026-10-14",
      "low": 1249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 818
     },
     {
      "date": "2026-10-15",
      "low": 1249.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 812
     },
     {
@@ -4599,80 +4525,6 @@
    ]
   },
   {
-   "rank": 63,
-   "product_id": 551,
-   "name": "MSI GeForce RTX 5080 SUPRIM SOC 16GB GDDR7",
-   "maker": "MSI",
-   "model": "GeForce RTX 5080",
-   "category": "gpu",
-   "part_number": "RTX 5080 16G SUPRIM SOC",
-   "upc": "824142395752",
-   "launch_price": 999.0,
-   "week_low": 1799.99,
-   "week_high": 1799.99,
-   "week_open": 1799.99,
-   "week_close": 1799.99,
-   "typical_price_end": 1799.99,
-   "prev_week_close": 1799.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
-   "url": "https://vga.live/cards/msi-geforce-rtx-5080-suprim-soc",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-13",
-     "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-14",
-     "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-15",
-     "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-16",
-     "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-17",
-     "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-18",
-     "low": 1799.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    }
-   ]
-  },
-  {
    "rank": 64,
    "product_id": 1816,
    "name": "PowerColor AMD Radeon RX 9070 GRE Hellhound Overclocked Triple-Fan 12GB GDDR6",
@@ -4685,14 +4537,14 @@
    "week_low": 556.72,
    "week_high": 582.14,
    "week_open": 582.14,
-   "week_close": 557.13,
-   "typical_price_end": 563.56,
+   "week_close": 569.99,
+   "typical_price_end": 569.99,
    "prev_week_close": 569.99,
-   "change_vs_prev_week_pct": -2.3,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 22,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/powercolor-amd-radeon-rx-9070-gre-hellhound-overclocked-triple-fan",
    "daily": [
     {
@@ -4725,23 +4577,23 @@
     },
     {
      "date": "2026-10-16",
-     "low": 557.13,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 569.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-17",
-     "low": 557.13,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 569.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 19
     },
     {
      "date": "2026-10-18",
-     "low": 557.13,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 569.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 22
     }
    ]
@@ -4942,7 +4794,7 @@
      "date": "2026-10-15",
      "low": 889.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 29
     },
     {
@@ -4986,7 +4838,7 @@
    "prev_week_close": 1259.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 25,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5070-ti-aero-overclocked-triple-fan-16gb-gddr7",
@@ -5016,7 +4868,7 @@
      "date": "2026-10-15",
      "low": 1259.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     },
     {
@@ -5037,7 +4889,7 @@
      "date": "2026-10-18",
      "low": 1259.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 25
     }
    ]
@@ -5060,7 +4912,7 @@
    "prev_week_close": 799.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 9,
    "lowest_store_end": "Best Buy",
    "url": "https://vga.live/cards/gigabyte-geforce-rtx-5070-windforce-sff-oc-triple-fan-12gb-gddr7",
@@ -5069,49 +4921,49 @@
      "date": "2026-10-12",
      "low": 799.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-13",
      "low": 799.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-14",
      "low": 799.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-15",
      "low": 799.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 8
     },
     {
      "date": "2026-10-16",
      "low": 799.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 9
     },
     {
      "date": "2026-10-17",
      "low": 799.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 9
     },
     {
      "date": "2026-10-18",
      "low": 799.99,
      "low_store": "Best Buy",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 9
     }
    ]
@@ -5722,62 +5574,62 @@
    "week_high": 569.99,
    "week_open": 569.99,
    "week_close": 569.99,
-   "typical_price_end": 649.99,
+   "typical_price_end": 729.99,
    "prev_week_close": 569.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 2,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Best Buy",
    "url": "https://vga.live/cards/gigabyte-gaming-radeon-rx-9070-gre-12gb-gddr6",
    "daily": [
     {
      "date": "2026-10-12",
      "low": 569.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 4,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-13",
      "low": 569.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 4,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-14",
      "low": 569.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 4,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-15",
      "low": 569.99,
-     "low_store": "Amazon",
+     "low_store": "Best Buy",
      "retailers_in_stock": 4,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-16",
      "low": 569.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-17",
      "low": 569.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-18",
      "low": 569.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 2
     }
    ]
@@ -5941,16 +5793,16 @@
    "upc": "889523047569",
    "launch_price": 599.0,
    "week_low": 814.99,
-   "week_high": 899.99,
+   "week_high": 929.99,
    "week_open": 814.99,
-   "week_close": 899.99,
-   "typical_price_end": 989.99,
+   "week_close": 929.99,
+   "typical_price_end": 1049.99,
    "prev_week_close": 814.99,
-   "change_vs_prev_week_pct": 10.4,
+   "change_vs_prev_week_pct": 14.1,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 24,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Best Buy",
    "url": "https://vga.live/cards/gigabyte-amd-radeon-rx-9070-xt-gaming-overclocked-triple-fan-16gb-gddr6",
    "daily": [
     {
@@ -5983,23 +5835,23 @@
     },
     {
      "date": "2026-10-16",
-     "low": 814.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 929.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-17",
-     "low": 814.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 929.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 23
     },
     {
      "date": "2026-10-18",
-     "low": 899.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 929.99,
+     "low_store": "Best Buy",
+     "retailers_in_stock": 3,
      "shops_in_stock": 24
     }
    ]
@@ -6310,31 +6162,31 @@
    "part_number": "VCG50608DFXPB1-O",
    "upc": "751492797076",
    "launch_price": 299.0,
-   "week_low": 359.99,
+   "week_low": 369.99,
    "week_high": 369.99,
-   "week_open": 359.99,
+   "week_open": 369.99,
    "week_close": 369.99,
-   "typical_price_end": 399.03,
-   "prev_week_close": 359.99,
-   "change_vs_prev_week_pct": 2.8,
+   "typical_price_end": 409.99,
+   "prev_week_close": 369.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 856,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/pny-geforce-rtx-5060-overclocked-dual-fan-8gb-gddr7",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 359.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 369.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 839
     },
     {
      "date": "2026-10-13",
-     "low": 359.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 3,
+     "low": 369.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
      "shops_in_stock": 838
     },
     {
@@ -6348,28 +6200,28 @@
      "date": "2026-10-15",
      "low": 369.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 852
     },
     {
      "date": "2026-10-16",
      "low": 369.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 864
     },
     {
      "date": "2026-10-17",
      "low": 369.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 857
     },
     {
      "date": "2026-10-18",
      "low": 369.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 856
     }
    ]
@@ -6385,7 +6237,7 @@
    "upc": "810012086707",
    "launch_price": 299.0,
    "week_low": 487.33,
-   "week_high": 489.99,
+   "week_high": 499.99,
    "week_open": 489.99,
    "week_close": 487.33,
    "typical_price_end": 493.66,
@@ -6406,30 +6258,30 @@
     },
     {
      "date": "2026-10-13",
-     "low": 489.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-14",
-     "low": 489.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-15",
-     "low": 489.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-16",
-     "low": 489.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 2,
+     "low": 499.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 1,
      "shops_in_stock": 27
     },
     {
@@ -6466,7 +6318,7 @@
    "prev_week_close": 1699.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 9,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/asus-amd-radeon-ai-pro-r9700-turbo-single-fan-32gb-gddr6",
@@ -6475,49 +6327,49 @@
      "date": "2026-10-12",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 9
     },
     {
      "date": "2026-10-13",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 10
     },
     {
      "date": "2026-10-14",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 10
     },
     {
      "date": "2026-10-15",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 10
     },
     {
      "date": "2026-10-16",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 9
     },
     {
      "date": "2026-10-17",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 9
     },
     {
      "date": "2026-10-18",
      "low": 1699.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
+     "retailers_in_stock": 3,
      "shops_in_stock": 9
     }
    ]
@@ -6536,11 +6388,11 @@
    "week_high": 519.99,
    "week_open": 519.99,
    "week_close": 519.99,
-   "typical_price_end": 519.99,
+   "typical_price_end": 659.99,
    "prev_week_close": 519.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Newegg",
    "url": "https://vga.live/cards/sapphire-pulse-radeon-rx-9060-xt-16gb-gddr6",
@@ -6570,28 +6422,28 @@
      "date": "2026-10-15",
      "low": 519.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 27
     },
     {
      "date": "2026-10-16",
      "low": 519.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-17",
      "low": 519.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-18",
      "low": 519.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     }
    ]
@@ -6610,11 +6462,11 @@
    "week_high": 799.99,
    "week_open": 779.99,
    "week_close": 779.99,
-   "typical_price_end": 799.99,
+   "typical_price_end": 849.99,
    "prev_week_close": 779.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/powercolor-amd-radeon-rx-9070-xt-reaper-triple-fan-16gb-gddr6",
@@ -6651,21 +6503,21 @@
      "date": "2026-10-16",
      "low": 799.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-17",
      "low": 779.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     },
     {
      "date": "2026-10-18",
      "low": 779.99,
      "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
+     "retailers_in_stock": 2,
      "shops_in_stock": 30
     }
    ]
@@ -7124,66 +6976,66 @@
    "part_number": "RTX 3050 Ventus 2X XS 8G OC",
    "upc": "824142319192",
    "launch_price": 249.0,
-   "week_low": 259.99,
-   "week_high": 259.99,
-   "week_open": 259.99,
-   "week_close": 259.99,
-   "typical_price_end": 349.99,
-   "prev_week_close": 259.99,
+   "week_low": 349.99,
+   "week_high": 349.99,
+   "week_open": 349.99,
+   "week_close": 349.99,
+   "typical_price_end": 354.97,
+   "prev_week_close": 349.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 28,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://vga.live/cards/msi-geforce-rtx-3050-2x-xs-overclocked-dual-fan-8gb-gddr6",
    "daily": [
     {
      "date": "2026-10-12",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-13",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-14",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-15",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-16",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-17",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
     {
      "date": "2026-10-18",
-     "low": 259.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
+     "low": 349.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 4,
      "shops_in_stock": 28
     }
    ]
@@ -7416,18 +7268,18 @@
    "name": "GeForce RTX 5070 Ti",
    "launch_price": 749.0,
    "products_tracked": 63,
-   "products_in_stock_end": 27,
-   "week_low": 1119.99,
-   "week_high": 1119.99,
-   "week_open": 1119.99,
-   "week_close": 1119.99,
+   "products_in_stock_end": 26,
+   "week_low": 1129.99,
+   "week_high": 1129.99,
+   "week_open": 1129.99,
+   "week_close": 1129.99,
    "typical_price_end": 1194.99,
-   "prev_week_close": 1119.99,
+   "prev_week_close": 1129.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 6,
    "shops_in_stock_end": 824,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "GeForce RTX 5080",
@@ -7438,7 +7290,7 @@
    "week_high": 1599.99,
    "week_open": 1499.99,
    "week_close": 1599.99,
-   "typical_price_end": 1624.99,
+   "typical_price_end": 1759.725,
    "prev_week_close": 1499.99,
    "change_vs_prev_week_pct": 6.7,
    "days_in_stock": 7,
@@ -7455,11 +7307,11 @@
    "week_high": 759.99,
    "week_open": 759.99,
    "week_close": 759.99,
-   "typical_price_end": 829.99,
+   "typical_price_end": 839.495,
    "prev_week_close": 759.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 7,
+   "retailers_in_stock_end": 6,
    "shops_in_stock_end": 880,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7468,32 +7320,32 @@
    "launch_price": 599.0,
    "products_tracked": 46,
    "products_in_stock_end": 26,
-   "week_low": 749.99,
-   "week_high": 749.99,
-   "week_open": 749.99,
-   "week_close": 749.99,
+   "week_low": 779.99,
+   "week_high": 799.99,
+   "week_open": 779.99,
+   "week_close": 779.99,
    "typical_price_end": 899.99,
-   "prev_week_close": 749.99,
+   "prev_week_close": 779.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "GeForce RTX 5060",
    "launch_price": 299.0,
    "products_tracked": 61,
-   "products_in_stock_end": 22,
-   "week_low": 359.99,
+   "products_in_stock_end": 21,
+   "week_low": 369.99,
    "week_high": 369.99,
-   "week_open": 359.99,
+   "week_open": 369.99,
    "week_close": 369.99,
-   "typical_price_end": 464.99,
-   "prev_week_close": 359.99,
-   "change_vs_prev_week_pct": 2.8,
+   "typical_price_end": 459.99,
+   "prev_week_close": 369.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 8,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 918,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7501,7 +7353,7 @@
    "name": "GeForce RTX 5060 Ti 8GB",
    "launch_price": 379.0,
    "products_tracked": 44,
-   "products_in_stock_end": 22,
+   "products_in_stock_end": 21,
    "week_low": 439.99,
    "week_high": 449.99,
    "week_open": 449.99,
@@ -7523,7 +7375,7 @@
    "week_high": 499.99,
    "week_open": 499.99,
    "week_close": 499.99,
-   "typical_price_end": 524.99,
+   "typical_price_end": 536.49,
    "prev_week_close": 499.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7540,7 +7392,7 @@
    "week_high": 369.99,
    "week_open": 299.99,
    "week_close": 369.99,
-   "typical_price_end": 399.495,
+   "typical_price_end": 399.99,
    "prev_week_close": 299.99,
    "change_vs_prev_week_pct": 23.3,
    "days_in_stock": 7,
@@ -7557,7 +7409,7 @@
    "week_high": 549.99,
    "week_open": 539.99,
    "week_close": 549.99,
-   "typical_price_end": 574.99,
+   "typical_price_end": 579.99,
    "prev_week_close": 539.99,
    "change_vs_prev_week_pct": 1.9,
    "days_in_stock": 7,
@@ -7574,11 +7426,11 @@
    "week_high": 239.99,
    "week_open": 239.99,
    "week_close": 229.99,
-   "typical_price_end": 268.605,
+   "typical_price_end": 257.22,
    "prev_week_close": 239.99,
    "change_vs_prev_week_pct": -4.2,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 8,
+   "retailers_in_stock_end": 7,
    "shops_in_stock_end": 835,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7603,16 +7455,16 @@
    "name": "Radeon AI PRO R9700",
    "launch_price": 1299.0,
    "products_tracked": 6,
-   "products_in_stock_end": 6,
+   "products_in_stock_end": 5,
    "week_low": 1599.99,
    "week_high": 1599.99,
    "week_open": 1599.99,
    "week_close": 1599.99,
-   "typical_price_end": 1749.99,
+   "typical_price_end": 1799.99,
    "prev_week_close": 1599.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
+   "retailers_in_stock_end": 3,
    "shops_in_stock_end": 29,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7638,17 +7490,17 @@
    "launch_price": 1999.0,
    "products_tracked": 45,
    "products_in_stock_end": 4,
-   "week_low": 4499.99,
-   "week_high": 4499.99,
-   "week_open": 4499.99,
-   "week_close": 4499.99,
-   "typical_price_end": 4899.99,
-   "prev_week_close": 4499.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "week_low": 5299.99,
+   "week_high": 5699.99,
+   "week_open": 5299.99,
+   "week_close": 5299.99,
+   "typical_price_end": 5299.99,
+   "prev_week_close": 5099.99,
+   "change_vs_prev_week_pct": 3.9,
+   "days_in_stock": 4,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 23,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "Radeon RX 9060 XT 8GB",
@@ -7765,7 +7617,7 @@
    "prev_week_close": 649.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
+   "retailers_in_stock_end": 2,
    "shops_in_stock_end": 30,
    "lowest_store_end": "Micro Center (in store)"
   },
@@ -7790,16 +7642,16 @@
    "name": "GeForce RTX 2060",
    "launch_price": 349.0,
    "products_tracked": 47,
-   "products_in_stock_end": 2,
+   "products_in_stock_end": 1,
    "week_low": 279.99,
    "week_high": 279.99,
    "week_open": 279.99,
    "week_close": 279.99,
-   "typical_price_end": 384.495,
+   "typical_price_end": 279.99,
    "prev_week_close": 279.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 1,
    "lowest_store_end": "Central Computers (in store)"
   },
@@ -7807,14 +7659,14 @@
    "name": "GeForce RTX 3080 Ti",
    "launch_price": 1199.0,
    "products_tracked": 25,
-   "products_in_stock_end": 2,
-   "week_low": 1286.42,
-   "week_high": 1286.42,
-   "week_open": 1286.42,
-   "week_close": 1286.42,
-   "typical_price_end": 1286.42,
-   "prev_week_close": 1286.42,
-   "change_vs_prev_week_pct": 0.0,
+   "products_in_stock_end": 1,
+   "week_low": 1689.5,
+   "week_high": 1689.5,
+   "week_open": 1689.5,
+   "week_close": 1689.5,
+   "typical_price_end": 1689.5,
+   "prev_week_close": 1687.64,
+   "change_vs_prev_week_pct": 0.1,
    "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -8114,17 +7966,17 @@
    "launch_price": 249.0,
    "products_tracked": 22,
    "products_in_stock_end": 1,
-   "week_low": 259.99,
-   "week_high": 259.99,
-   "week_open": 259.99,
-   "week_close": 259.99,
-   "typical_price_end": 349.99,
-   "prev_week_close": 259.99,
+   "week_low": 349.99,
+   "week_high": 349.99,
+   "week_open": 349.99,
+   "week_close": 349.99,
+   "typical_price_end": 354.97,
+   "prev_week_close": 349.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
+   "retailers_in_stock_end": 4,
    "shops_in_stock_end": 28,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": "Micro Center (in store)"
   },
   {
    "name": "GeForce RTX 3060 Ti",
@@ -8164,35 +8016,18 @@
    "name": "GeForce RTX 3080",
    "launch_price": 699.0,
    "products_tracked": 50,
-   "products_in_stock_end": 1,
+   "products_in_stock_end": 0,
    "week_low": 1025.23,
    "week_high": 1028.06,
-   "week_open": 1025.23,
-   "week_close": 1028.06,
-   "typical_price_end": 1028.06,
+   "week_open": null,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": null,
    "change_vs_prev_week_pct": null,
-   "days_in_stock": 4,
-   "retailers_in_stock_end": 1,
+   "days_in_stock": 2,
+   "retailers_in_stock_end": 0,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
-  },
-  {
-   "name": "GeForce RTX 4070 Ti",
-   "launch_price": 799.0,
-   "products_tracked": 49,
-   "products_in_stock_end": 1,
-   "week_low": 1259.99,
-   "week_high": 1259.99,
-   "week_open": 1259.99,
-   "week_close": 1259.99,
-   "typical_price_end": 1259.99,
-   "prev_week_close": 1259.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": null
   },
   {
    "name": "Instinct MI210",
@@ -8453,18 +8288,18 @@
    "name": "Radeon RX 6700 XT",
    "launch_price": 479.0,
    "products_tracked": 7,
-   "products_in_stock_end": 1,
+   "products_in_stock_end": 0,
    "week_low": 903.7,
    "week_high": 959.99,
    "week_open": 959.99,
-   "week_close": 903.7,
-   "typical_price_end": 903.7,
+   "week_close": null,
+   "typical_price_end": null,
    "prev_week_close": 959.99,
-   "change_vs_prev_week_pct": -5.9,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 2,
+   "retailers_in_stock_end": 0,
    "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon"
+   "lowest_store_end": null
   },
   {
    "name": "Radeon RX 9060",
@@ -8490,7 +8325,7 @@
    "products_in_stock_end": 0,
    "week_low": 199.99,
    "week_high": 199.99,
-   "week_open": 199.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
    "prev_week_close": null,

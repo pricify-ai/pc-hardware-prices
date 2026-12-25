@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T05:59:20Z",
+ "generated": "2026-12-25T12:13:06Z",
  "products": [
   {
    "rank": 1,
@@ -381,80 +381,6 @@
    ]
   },
   {
-   "rank": 6,
-   "product_id": 22236,
-   "name": "Corsair RMe 850W 80+ Gold Fully Modular",
-   "maker": "Corsair",
-   "model": "RMe",
-   "category": "psu",
-   "part_number": "CP-9020296-NA",
-   "upc": "840006691242",
-   "launch_price": null,
-   "week_low": 114.93,
-   "week_high": 114.93,
-   "week_open": 114.93,
-   "week_close": 114.93,
-   "typical_price_end": 114.97,
-   "prev_week_close": 114.93,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 22,
-   "lowest_store_end": "Newegg",
-   "url": "https://psu.live/psus/corsair-rme-850w-80-gold-fully-modular",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 114.93,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 22
-    },
-    {
-     "date": "2026-11-10",
-     "low": 114.93,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 22
-    },
-    {
-     "date": "2026-11-11",
-     "low": 114.93,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 22
-    },
-    {
-     "date": "2026-11-12",
-     "low": 114.93,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 22
-    },
-    {
-     "date": "2026-11-13",
-     "low": 114.93,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 22
-    },
-    {
-     "date": "2026-11-14",
-     "low": 114.93,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 22
-    },
-    {
-     "date": "2026-11-15",
-     "low": 114.93,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 22
-    }
-   ]
-  },
-  {
    "rank": 7,
    "product_id": 22247,
    "name": "Corsair CX750M 750W Semi-Modular ATX 3.1",
@@ -510,7 +436,7 @@
      "low": 78.27,
      "low_store": "Newegg",
      "retailers_in_stock": 4,
-     "shops_in_stock": 24
+     "shops_in_stock": 23
     },
     {
      "date": "2026-11-14",
@@ -819,80 +745,6 @@
      "date": "2026-11-15",
      "low": 469.99,
      "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 30
-    }
-   ]
-  },
-  {
-   "rank": 12,
-   "product_id": 22359,
-   "name": "ASUS ROG Strix 1000W 80+ Platinum Fully Modular ATX 3.1 (ROG-STRIX-1000P-GAMING-E)",
-   "maker": "ASUS",
-   "model": "ROG Strix",
-   "category": "psu",
-   "part_number": "ROG-STRIX-1000P-GAMING-E",
-   "upc": "199291451322",
-   "launch_price": null,
-   "week_low": 251.71,
-   "week_high": 252.99,
-   "week_open": 252.32,
-   "week_close": 252.99,
-   "typical_price_end": 259.99,
-   "prev_week_close": 259.99,
-   "change_vs_prev_week_pct": -2.7,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 30,
-   "lowest_store_end": "Newegg",
-   "url": "https://psu.live/psus/asus-rog-strix-1000w-platinum-1000w-80-platinum-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 252.32,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-11-10",
-     "low": 251.71,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-11",
-     "low": 252.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-12",
-     "low": 252.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-13",
-     "low": 252.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-14",
-     "low": 252.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-15",
-     "low": 252.99,
-     "low_store": "Newegg",
      "retailers_in_stock": 5,
      "shops_in_stock": 30
     }
@@ -1269,80 +1121,6 @@
    ]
   },
   {
-   "rank": 18,
-   "product_id": 22483,
-   "name": "NZXT 1200W 80+ Gold Fully Modular ATX 3.1 (PA-2G2BB-US)",
-   "maker": "NZXT",
-   "model": null,
-   "category": "psu",
-   "part_number": "PA-2G2BB-US",
-   "upc": "810074844697",
-   "launch_price": null,
-   "week_low": 124.99,
-   "week_high": 124.99,
-   "week_open": 124.99,
-   "week_close": 124.99,
-   "typical_price_end": 124.99,
-   "prev_week_close": 124.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 27,
-   "lowest_store_end": "Newegg",
-   "url": "https://psu.live/psus/nzxt-atx-31-1200w-80-gold-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 28
-    },
-    {
-     "date": "2026-11-10",
-     "low": 124.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-11",
-     "low": 124.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-12",
-     "low": 124.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-13",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-14",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-15",
-     "low": 124.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 27
-    }
-   ]
-  },
-  {
    "rank": 19,
    "product_id": 22519,
    "name": "ASUS Prime 750W 80+ Gold Fully Modular ATX 3.0",
@@ -1575,12 +1353,12 @@
    "upc": "195553722049",
    "launch_price": null,
    "week_low": 264.99,
-   "week_high": 279.99,
-   "week_open": 279.99,
+   "week_high": 264.99,
+   "week_open": null,
    "week_close": 264.99,
-   "typical_price_end": 272.49,
-   "prev_week_close": 279.99,
-   "change_vs_prev_week_pct": -5.4,
+   "typical_price_end": 264.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 34,
@@ -1589,29 +1367,29 @@
    "daily": [
     {
      "date": "2026-11-09",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-10",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-11",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-12",
-     "low": 279.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
@@ -2153,154 +1931,6 @@
      "low_store": "Newegg",
      "retailers_in_stock": 3,
      "shops_in_stock": 30
-    }
-   ]
-  },
-  {
-   "rank": 30,
-   "product_id": 23262,
-   "name": "Lian Li RB 650W 80+ Bronze ATX 3.1",
-   "maker": "Lian Li",
-   "model": "RB",
-   "category": "psu",
-   "part_number": "RB0650B",
-   "upc": "840353050273",
-   "launch_price": null,
-   "week_low": 59.99,
-   "week_high": 59.99,
-   "week_open": 59.99,
-   "week_close": 59.99,
-   "typical_price_end": 59.99,
-   "prev_week_close": 59.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 16,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://psu.live/psus/lian-li-rb-650w-80-bronze-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 59.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 20
-    },
-    {
-     "date": "2026-11-10",
-     "low": 59.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 23
-    },
-    {
-     "date": "2026-11-11",
-     "low": 59.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 23
-    },
-    {
-     "date": "2026-11-12",
-     "low": 59.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 22
-    },
-    {
-     "date": "2026-11-13",
-     "low": 59.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 17
-    },
-    {
-     "date": "2026-11-14",
-     "low": 59.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 16
-    },
-    {
-     "date": "2026-11-15",
-     "low": 59.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 16
-    }
-   ]
-  },
-  {
-   "rank": 31,
-   "product_id": 23281,
-   "name": "Lian Li RB 550W 80+ Bronze ATX 3.1",
-   "maker": "Lian Li",
-   "model": "RB",
-   "category": "psu",
-   "part_number": "RB0550B",
-   "upc": "840353050075",
-   "launch_price": null,
-   "week_low": 49.99,
-   "week_high": 49.99,
-   "week_open": 49.99,
-   "week_close": 49.99,
-   "typical_price_end": 49.99,
-   "prev_week_close": 49.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 29,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://psu.live/psus/lian-li-rb-550w-80-bronze-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-11-10",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-11",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-12",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 32
-    },
-    {
-     "date": "2026-11-13",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-14",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-15",
-     "low": 49.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 29
     }
    ]
   },
@@ -3341,80 +2971,6 @@
    ]
   },
   {
-   "rank": 46,
-   "product_id": 22238,
-   "name": "Corsair RMx 850W 80+ Gold Fully Modular ATX 3.1",
-   "maker": "Corsair",
-   "model": "RMx",
-   "category": "psu",
-   "part_number": "CP-9020270-NA",
-   "upc": "840006667506",
-   "launch_price": null,
-   "week_low": 139.99,
-   "week_high": 139.99,
-   "week_open": 139.99,
-   "week_close": 139.99,
-   "typical_price_end": 139.99,
-   "prev_week_close": 139.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Newegg",
-   "url": "https://psu.live/psus/corsair-rmx-850w-80-gold-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-10",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-11",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-12",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-13",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-14",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-15",
-     "low": 139.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    }
-   ]
-  },
-  {
    "rank": 47,
    "product_id": 22246,
    "name": "Corsair CX650M 650W Semi-Modular ATX 3.1",
@@ -3933,80 +3489,6 @@
    ]
   },
   {
-   "rank": 54,
-   "product_id": 23900,
-   "name": "Seasonic Prime TX-1600 1600W 80+ Titanium Fully Modular ATX 3.1",
-   "maker": "Seasonic",
-   "model": "PRIME TX",
-   "category": "psu",
-   "part_number": "SSR-1600TR2",
-   "upc": "4711173878018",
-   "launch_price": null,
-   "week_low": 548.99,
-   "week_high": 559.99,
-   "week_open": 559.99,
-   "week_close": 559.99,
-   "typical_price_end": 559.99,
-   "prev_week_close": 559.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 28,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://psu.live/psus/seasonic-prime-tx-1600-160w-80-titanium-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-10",
-     "low": 548.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-11",
-     "low": 548.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-12",
-     "low": 548.99,
-     "low_store": "Newegg",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-13",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-14",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-15",
-     "low": 559.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 28
-    }
-   ]
-  },
-  {
    "rank": 55,
    "product_id": 22541,
    "name": "Super Flower Combat FG 750W 80+ Gold Fully Modular ATX 3.1",
@@ -4077,80 +3559,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
      "shops_in_stock": 27
-    }
-   ]
-  },
-  {
-   "rank": 56,
-   "product_id": 25958,
-   "name": "ASUS TUF 1200W 80+ Platinum Fully Modular ATX 3.1",
-   "maker": "ASUS",
-   "model": "TUF",
-   "category": "psu",
-   "part_number": "TUF-GAMING-1200P",
-   "upc": "199291489677",
-   "launch_price": null,
-   "week_low": 219.99,
-   "week_high": 239.99,
-   "week_open": 239.99,
-   "week_close": 219.99,
-   "typical_price_end": 239.99,
-   "prev_week_close": 239.99,
-   "change_vs_prev_week_pct": -8.3,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "B&H Photo",
-   "url": "https://psu.live/psus/asus-tuf-1200w-80-platinum-fully-modular-atx-31",
-   "daily": [
-    {
-     "date": "2026-11-09",
-     "low": 239.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-10",
-     "low": 239.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-11",
-     "low": 239.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-12",
-     "low": 239.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-13",
-     "low": 239.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-14",
-     "low": 219.99,
-     "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-15",
-     "low": 219.99,
-     "low_store": "B&H Photo",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 5
     }
    ]
   },
@@ -5070,14 +4478,14 @@
      "low": 899.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-10",
      "low": 899.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 28
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-11",
@@ -5719,12 +5127,12 @@
    "upc": "199291489837",
    "launch_price": null,
    "week_low": 179.99,
-   "week_high": 199.99,
-   "week_open": 199.99,
+   "week_high": 179.99,
+   "week_open": null,
    "week_close": 179.99,
    "typical_price_end": 199.99,
-   "prev_week_close": 199.99,
-   "change_vs_prev_week_pct": -10.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 5,
@@ -5733,36 +5141,36 @@
    "daily": [
     {
      "date": "2026-11-09",
-     "low": 199.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 4
     },
     {
      "date": "2026-11-10",
-     "low": 199.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
      "date": "2026-11-11",
-     "low": 199.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
      "date": "2026-11-12",
-     "low": 199.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
     {
      "date": "2026-11-13",
-     "low": 199.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 5
     },
@@ -6388,7 +5796,7 @@
    "week_high": 54.99,
    "week_open": 54.99,
    "week_close": 54.99,
-   "typical_price_end": 64.99,
+   "typical_price_end": 59.99,
    "prev_week_close": 54.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -6615,7 +6023,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 32,
+   "shops_in_stock_end": 31,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://psu.live/psus/asus-rog-strix-1000w-platinum-1000w-80-platinum-fully-modular-atx-31-2",
    "daily": [
@@ -6659,14 +6067,14 @@
      "low": 239.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 33
+     "shops_in_stock": 32
     },
     {
      "date": "2026-11-15",
      "low": 239.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
-     "shops_in_stock": 32
+     "shops_in_stock": 31
     }
    ]
   },
@@ -7421,7 +6829,7 @@
    "week_high": 54.99,
    "week_open": 54.99,
    "week_close": 54.99,
-   "typical_price_end": 77.47,
+   "typical_price_end": 79.99,
    "prev_week_close": 54.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7438,7 +6846,7 @@
    "week_high": 69.99,
    "week_open": 69.99,
    "week_close": 69.99,
-   "typical_price_end": 134.99,
+   "typical_price_end": 121.89,
    "prev_week_close": 69.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7455,7 +6863,7 @@
    "week_high": 49.99,
    "week_open": 49.99,
    "week_close": 49.99,
-   "typical_price_end": 74.99,
+   "typical_price_end": 79.99,
    "prev_week_close": 49.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7477,7 +6885,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Newegg"
   },
   {
@@ -7523,7 +6931,7 @@
    "week_high": 44.99,
    "week_open": 44.99,
    "week_close": 44.99,
-   "typical_price_end": 69.99,
+   "typical_price_end": 79.99,
    "prev_week_close": 44.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,

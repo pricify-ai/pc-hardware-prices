@@ -6,6 +6,9 @@ Each day's forecasts are sealed when they are made: the SHA-256 of the day befor
 and the day, then one line per forecast, "target|horizon|base|p10|p50|p90" (four decimals), sorted by target and
 horizon. Each digest is in the next day's "previous", so changing any forecast after the fact breaks every digest
 from that day on. This script recomputes them all from the files and says whether the chain holds.
+
+Each method has a chain of its own. One that began with a statement of its rule carries it in its first day
+("statement"), and that day's "previous" is the statement's SHA-256: the rule can't be rewritten afterwards either.
 """
 
 import hashlib
@@ -27,14 +30,17 @@ def main(folder):
     batches.sort(key=lambda b: (b["method"], b["made_on"]))
     previous, broken = {}, 0
     for batch in batches:
-        method = batch["method"]
-        ok = batch["previous"] == previous.get(method, "") and seal(
+        method, statement = batch["method"], batch.get("statement", "")
+        begins = hashlib.sha256(statement.encode()).hexdigest() if statement else ""
+        ok = batch["previous"] == previous.get(method, begins) and seal(
             batch["previous"], batch["made_on"], method, batch["forecasts"]) == batch["digest"]
         broken += not ok
-        print(f"{batch['made_on']}  {method:8} {len(batch['forecasts']):5} forecasts  {batch['digest'][:16]}  "
-              f"{'holds' if ok else 'BROKEN'}")
+        print(f"{batch['made_on']}  {method:12} {len(batch['forecasts']):5} forecasts  {batch['digest'][:16]}  "
+              f"{'holds' if ok else 'BROKEN'}{'  its rule sealed with it' if statement else ''}")
         previous[method] = batch["digest"]
-    print(f"{len(batches)} days checked: " + ("every seal holds" if not broken else f"{broken} BROKEN"))
+    days = len({batch["made_on"] for batch in batches})
+    print(f"{days} days checked, {len(previous)} method{'s' if len(previous) != 1 else ''}: "
+          + ("every seal holds" if not broken else f"{broken} BROKEN"))
     return 1 if broken else 0
 
 

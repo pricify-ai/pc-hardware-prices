@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-09T06:22:14Z",
+ "generated": "2026-12-25T12:13:04Z",
  "products": [
   {
    "rank": 1,
@@ -688,7 +688,7 @@
    "launch_price": null,
    "week_low": 149.99,
    "week_high": 149.99,
-   "week_open": 149.99,
+   "week_open": null,
    "week_close": 149.99,
    "typical_price_end": 149.99,
    "prev_week_close": 149.99,
@@ -1303,7 +1303,7 @@
      "low": 509.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-11-04",
@@ -1657,7 +1657,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 30,
+   "shops_in_stock_end": 29,
    "lowest_store_end": "Newegg",
    "url": "https://ssd.live/ssds/sandisk-optimus-gx-pro-850x-4tb-m2-2280-nvme-pcie-40",
    "daily": [
@@ -1666,49 +1666,49 @@
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-03",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-04",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-05",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-06",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-07",
      "low": 979.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-08",
      "low": 979.99,
      "low_store": "Newegg",
      "retailers_in_stock": 5,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     }
    ]
   },
@@ -6375,80 +6375,6 @@
    ]
   },
   {
-   "rank": 87,
-   "product_id": 6925,
-   "name": "Western Digital WD_BLACK SN850X 1TB M.2 2280 NVMe PCIe 4.0",
-   "maker": "Western Digital",
-   "model": "WD_BLACK SN850X",
-   "category": "ssd",
-   "part_number": "WDS100T2X0E",
-   "upc": "718037891392",
-   "launch_price": null,
-   "week_low": 239.99,
-   "week_high": 239.99,
-   "week_open": 239.99,
-   "week_close": 239.99,
-   "typical_price_end": 249.99,
-   "prev_week_close": 239.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 5,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://ssd.live/ssds/western-digital-wd_black-sn850x-1tb-m2-2280-nvme-pcie-40",
-   "daily": [
-    {
-     "date": "2026-11-02",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-03",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-04",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-05",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-06",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-07",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    },
-    {
-     "date": "2026-11-08",
-     "low": 239.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 5
-    }
-   ]
-  },
-  {
    "rank": 88,
    "product_id": 23796,
    "name": "Verbatim 512GB Portable SSD (32282)",
@@ -7413,23 +7339,6 @@
  ],
  "sizes": [
   {
-   "name": "PCIe 5.0",
-   "launch_price": null,
-   "products_tracked": 221,
-   "products_in_stock_end": 102,
-   "week_low": 179.99,
-   "week_high": 179.99,
-   "week_open": 179.99,
-   "week_close": 179.99,
-   "typical_price_end": 229.99,
-   "prev_week_close": 179.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Central Computers (in store)"
-  },
-  {
    "name": "1TB NVMe",
    "launch_price": null,
    "products_tracked": 224,
@@ -7438,7 +7347,7 @@
    "week_high": 149.99,
    "week_open": 149.99,
    "week_close": 145.99,
-   "typical_price_end": 184.99,
+   "typical_price_end": 189.99,
    "prev_week_close": 149.99,
    "change_vs_prev_week_pct": -2.7,
    "days_in_stock": 7,
@@ -7511,7 +7420,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {

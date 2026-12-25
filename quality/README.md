@@ -93,7 +93,7 @@ Once a month a random sample of each store's prices on the dataset's latest day 
 
 | Month | Stores | Readable | On the page or moved | Rate | Mismatches | Unreadable |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 18 | 158 | 153 | 96.8% | 5 | 1 |
+| 2026-12 | 19 | 160 | 155 | 96.9% | 5 | 1 |
 | 2026-11 | 16 | 150 | 149 | 99.3% | 1 | 1 |
 
 ### 2026-12, store by store
@@ -116,6 +116,7 @@ Once a month a random sample of each store's prices on the dataset's latest day 
 | CDW | 2026-12-01 | 2026-11-30 | 6 | 6 | 0 | 0 | 0 | 100.0% | every price its product page states in its structured data |
 | ZOTAC Store | 2026-12-19 | 2026-12-18 | 6 | 6 | 0 | 0 | 0 | 100.0% | its buy box: the price charged beside the card's own number |
 | Sabrent Store | 2026-12-01 | 2026-11-30 | 5 | 5 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
+| visiontekstore | 2026-12-23 | 2026-12-22 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 | XPG Store | 2026-12-19 | 2026-12-18 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 | Zalman Store | 2026-12-01 | 2026-11-30 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 

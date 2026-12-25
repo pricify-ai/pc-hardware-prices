@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:07Z",
+ "generated": "2026-12-25T12:13:10Z",
  "products": [
   {
    "rank": 1,
@@ -835,12 +835,12 @@
    "upc": "763649138168",
    "launch_price": null,
    "week_low": 199.99,
-   "week_high": 219.99,
-   "week_open": 216.82,
+   "week_high": 199.99,
+   "week_open": null,
    "week_close": 199.99,
    "typical_price_end": 199.99,
-   "prev_week_close": 219.99,
-   "change_vs_prev_week_pct": -9.1,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 9,
@@ -849,22 +849,22 @@
    "daily": [
     {
      "date": "2026-11-23",
-     "low": 216.82,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 10
     },
     {
      "date": "2026-11-24",
-     "low": 218.75,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 10
     },
     {
      "date": "2026-11-25",
-     "low": 219.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 5,
      "shops_in_stock": 10
     },
@@ -4247,7 +4247,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 25,
+   "shops_in_stock_end": 24,
    "lowest_store_end": "Seagate Store",
    "url": "https://hdd.live/drives/seagate-one-touch-16tb-external-hard-drive",
    "daily": [
@@ -4277,28 +4277,28 @@
      "low": 499.99,
      "low_store": "Best Buy",
      "retailers_in_stock": 4,
-     "shops_in_stock": 23
+     "shops_in_stock": 22
     },
     {
      "date": "2026-11-27",
      "low": 499.99,
      "low_store": "Best Buy",
      "retailers_in_stock": 4,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     },
     {
      "date": "2026-11-28",
      "low": 559.99,
      "low_store": "Seagate Store",
      "retailers_in_stock": 3,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     },
     {
      "date": "2026-11-29",
      "low": 559.99,
      "low_store": "Seagate Store",
      "retailers_in_stock": 3,
-     "shops_in_stock": 25
+     "shops_in_stock": 24
     }
    ]
   },
@@ -7426,7 +7426,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 11,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Saitech"
   },
   {
@@ -7443,7 +7443,7 @@
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
@@ -7528,7 +7528,7 @@
    "change_vs_prev_week_pct": -3.6,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   },
   {
@@ -7545,7 +7545,7 @@
    "change_vs_prev_week_pct": -6.3,
    "days_in_stock": 7,
    "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
+   "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
   }
  ]

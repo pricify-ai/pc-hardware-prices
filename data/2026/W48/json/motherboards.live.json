@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:07Z",
+ "generated": "2026-12-25T12:13:10Z",
  "products": [
   {
    "rank": 1,
@@ -408,7 +408,7 @@
      "low": 169.99,
      "low_store": "Walmart",
      "retailers_in_stock": 5,
-     "shops_in_stock": 18
+     "shops_in_stock": 17
     },
     {
      "date": "2026-11-24",
@@ -542,7 +542,7 @@
    "week_high": 304.99,
    "week_open": 304.99,
    "week_close": 303.99,
-   "typical_price_end": 322.99,
+   "typical_price_end": 322.635,
    "prev_week_close": 304.99,
    "change_vs_prev_week_pct": -0.3,
    "days_in_stock": 7,
@@ -599,80 +599,6 @@
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
      "shops_in_stock": 20
-    }
-   ]
-  },
-  {
-   "rank": 9,
-   "product_id": 29941,
-   "name": "Gigabyte B850M GAMING X WIFI6E Micro-ATX AM5",
-   "maker": "Gigabyte",
-   "model": "GAMING X",
-   "category": "mobo",
-   "part_number": "B850M GAMING X WF6E",
-   "upc": "889523046166",
-   "launch_price": null,
-   "week_low": 148.99,
-   "week_high": 148.99,
-   "week_open": 148.99,
-   "week_close": 148.99,
-   "typical_price_end": 149.99,
-   "prev_week_close": 148.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 19,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://motherboards.live/motherboards/gigabyte-b850m-gaming-x-wifi6e-micro-atx-am5",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 148.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 27
-    },
-    {
-     "date": "2026-11-24",
-     "low": 148.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 27
-    },
-    {
-     "date": "2026-11-25",
-     "low": 148.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 28
-    },
-    {
-     "date": "2026-11-26",
-     "low": 148.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
-    },
-    {
-     "date": "2026-11-27",
-     "low": 148.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 21
-    },
-    {
-     "date": "2026-11-28",
-     "low": 148.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 20
-    },
-    {
-     "date": "2026-11-29",
-     "low": 148.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 19
     }
    ]
   },
@@ -969,80 +895,6 @@
      "low_store": "Amazon",
      "retailers_in_stock": 6,
      "shops_in_stock": 26
-    }
-   ]
-  },
-  {
-   "rank": 14,
-   "product_id": 31297,
-   "name": "MSI PRO X870-P WIFI ATX AM5",
-   "maker": "MSI",
-   "model": "PRO",
-   "category": "mobo",
-   "part_number": "PRO X870-P WIFI",
-   "upc": "824142380987",
-   "launch_price": null,
-   "week_low": 189.99,
-   "week_high": 189.99,
-   "week_open": 189.99,
-   "week_close": 189.99,
-   "typical_price_end": 229.95,
-   "prev_week_close": 189.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 29,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://motherboards.live/motherboards/msi-x870-p-pro-wifi-atx-am5",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 189.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-11-24",
-     "low": 189.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-11-25",
-     "low": 189.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-11-26",
-     "low": 189.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 33
-    },
-    {
-     "date": "2026-11-27",
-     "low": 189.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-28",
-     "low": 189.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 31
-    },
-    {
-     "date": "2026-11-29",
-     "low": 189.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 29
     }
    ]
   },
@@ -3058,7 +2910,7 @@
    "week_high": 172.99,
    "week_open": 172.99,
    "week_close": 172.99,
-   "typical_price_end": 200.78,
+   "typical_price_end": 186.885,
    "prev_week_close": 172.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -4229,80 +4081,6 @@
    ]
   },
   {
-   "rank": 58,
-   "product_id": 29981,
-   "name": "MSI MPG X870E CARBON WIFI ATX AM5",
-   "maker": "MSI",
-   "model": "MPG",
-   "category": "mobo",
-   "part_number": "MPG X870E CARBON WIFI",
-   "upc": "824142382219",
-   "launch_price": null,
-   "week_low": 368.99,
-   "week_high": 368.99,
-   "week_open": 368.99,
-   "week_close": 368.99,
-   "typical_price_end": 369.99,
-   "prev_week_close": 368.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 5,
-   "shops_in_stock_end": 23,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://motherboards.live/motherboards/msi-mpg-x870e-carbon-wifi-atx-am5",
-   "daily": [
-    {
-     "date": "2026-11-23",
-     "low": 368.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-24",
-     "low": 368.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-25",
-     "low": 368.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 6,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-26",
-     "low": 368.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 35
-    },
-    {
-     "date": "2026-11-27",
-     "low": 368.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-28",
-     "low": 368.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 28
-    },
-    {
-     "date": "2026-11-29",
-     "low": 368.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 5,
-     "shops_in_stock": 23
-    }
-   ]
-  },
-  {
    "rank": 59,
    "product_id": 29982,
    "name": "Gigabyte X870 AORUS ELITE WIFI7 ICE ATX AM5",
@@ -4996,7 +4774,7 @@
      "low": 159.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 5,
-     "shops_in_stock": 31
+     "shops_in_stock": 30
     },
     {
      "date": "2026-11-24",
@@ -5505,7 +5283,7 @@
    "change_vs_prev_week_pct": -9.9,
    "days_in_stock": 7,
    "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 29,
+   "shops_in_stock_end": 28,
    "lowest_store_end": "Micro Center (in store)",
    "url": "https://motherboards.live/motherboards/asrock-turin2d16-2t-sp5",
    "daily": [
@@ -5514,49 +5292,49 @@
      "low": 1109.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-24",
      "low": 1109.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-25",
      "low": 999.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-26",
      "low": 999.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 30
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-27",
      "low": 999.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-28",
      "low": 999.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-29",
      "low": 999.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     }
    ]
   },
@@ -6829,16 +6607,16 @@
    "upc": "197105723603",
    "launch_price": null,
    "week_low": 212.81,
-   "week_high": 237.0,
+   "week_high": 212.81,
    "week_open": 212.81,
-   "week_close": 237.0,
+   "week_close": null,
    "typical_price_end": 249.99,
    "prev_week_close": 209.99,
-   "change_vs_prev_week_pct": 12.9,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 34,
-   "lowest_store_end": "Amazon",
+   "lowest_store_end": null,
    "url": "https://motherboards.live/motherboards/asus-x870-plus-tuf-gaming-wifi-atx-am5",
    "daily": [
     {
@@ -6850,43 +6628,43 @@
     },
     {
      "date": "2026-11-24",
-     "low": 237.0,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-25",
-     "low": 237.0,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-26",
-     "low": 237.0,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-27",
-     "low": 237.0,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 35
     },
     {
      "date": "2026-11-28",
-     "low": 237.0,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 34
     },
     {
      "date": "2026-11-29",
-     "low": 237.0,
-     "low_store": "Amazon",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 34
     }
@@ -7506,7 +7284,7 @@
    "week_high": 58.99,
    "week_open": 58.99,
    "week_close": 58.99,
-   "typical_price_end": 89.99,
+   "typical_price_end": 79.99,
    "prev_week_close": 58.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
@@ -7520,16 +7298,16 @@
    "products_tracked": 73,
    "products_in_stock_end": 26,
    "week_low": 109.99,
-   "week_high": 129.99,
+   "week_high": 113.99,
    "week_open": 113.99,
-   "week_close": 129.99,
-   "typical_price_end": 149.99,
+   "week_close": null,
+   "typical_price_end": 139.99,
    "prev_week_close": 113.99,
-   "change_vs_prev_week_pct": 14.0,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 6,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)"
+   "lowest_store_end": null
   },
   {
    "name": "B760 (LGA1700)",
@@ -7598,23 +7376,6 @@
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 35,
    "lowest_store_end": "Micro Center (in store)"
-  },
-  {
-   "name": "B840 (AM5)",
-   "launch_price": null,
-   "products_tracked": 15,
-   "products_in_stock_end": 9,
-   "week_low": 129.99,
-   "week_high": 129.99,
-   "week_open": 129.99,
-   "week_close": 129.99,
-   "typical_price_end": 137.485,
-   "prev_week_close": 129.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Amazon"
   },
   {
    "name": "H810 (LGA1851)",

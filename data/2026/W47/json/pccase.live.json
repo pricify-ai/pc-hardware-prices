@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-12T16:03:06Z",
+ "generated": "2026-12-25T12:13:08Z",
  "products": [
   {
    "rank": 1,
@@ -1871,12 +1871,12 @@
    "upc": "199291559639",
    "launch_price": null,
    "week_low": 125.99,
-   "week_high": 146.99,
-   "week_open": 146.99,
+   "week_high": 125.99,
+   "week_open": null,
    "week_close": 125.99,
-   "typical_price_end": 130.49,
-   "prev_week_close": 146.99,
-   "change_vs_prev_week_pct": -14.3,
+   "typical_price_end": 125.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 33,
@@ -1885,22 +1885,22 @@
    "daily": [
     {
      "date": "2026-11-16",
-     "low": 146.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 33
     },
     {
      "date": "2026-11-17",
-     "low": 146.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 33
     },
     {
      "date": "2026-11-18",
-     "low": 146.99,
-     "low_store": "Newegg",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 33
     },
@@ -2171,8 +2171,8 @@
    "week_open": 79.99,
    "week_close": 79.99,
    "typical_price_end": 79.99,
-   "prev_week_close": 99.99,
-   "change_vs_prev_week_pct": -20.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 9,
@@ -2241,12 +2241,12 @@
    "upc": "197105338500",
    "launch_price": null,
    "week_low": 237.99,
-   "week_high": 259.99,
-   "week_open": 259.99,
+   "week_high": 237.99,
+   "week_open": null,
    "week_close": 237.99,
-   "typical_price_end": 243.99,
-   "prev_week_close": 259.99,
-   "change_vs_prev_week_pct": -8.5,
+   "typical_price_end": 237.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 4,
    "shops_in_stock_end": 29,
@@ -2255,22 +2255,22 @@
    "daily": [
     {
      "date": "2026-11-16",
-     "low": 259.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 28
     },
     {
      "date": "2026-11-17",
-     "low": 259.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 28
     },
     {
      "date": "2026-11-18",
-     "low": 259.99,
-     "low_store": "Micro Center (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 4,
      "shops_in_stock": 29
     },
@@ -4020,9 +4020,9 @@
    "week_high": 59.99,
    "week_open": 59.99,
    "week_close": 59.99,
-   "typical_price_end": 65.98,
-   "prev_week_close": 69.99,
-   "change_vs_prev_week_pct": -14.3,
+   "typical_price_end": 62.985,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 31,
@@ -5514,7 +5514,7 @@
      "low": 188.99,
      "low_store": "Amazon",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-17",
@@ -5884,21 +5884,21 @@
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 1,
-     "shops_in_stock": 22
+     "shops_in_stock": 21
     },
     {
      "date": "2026-11-17",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 21
+     "shops_in_stock": 20
     },
     {
      "date": "2026-11-18",
      "low": 99.99,
      "low_store": "Micro Center (in store)",
      "retailers_in_stock": 2,
-     "shops_in_stock": 21
+     "shops_in_stock": 20
     },
     {
      "date": "2026-11-19",
@@ -7412,23 +7412,6 @@
   }
  ],
  "types": [
-  {
-   "name": "Mid tower",
-   "launch_price": null,
-   "products_tracked": 702,
-   "products_in_stock_end": 534,
-   "week_low": 35.83,
-   "week_high": 35.98,
-   "week_open": 35.83,
-   "week_close": 35.98,
-   "typical_price_end": 49.99,
-   "prev_week_close": 35.83,
-   "change_vs_prev_week_pct": 0.4,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 9,
-   "shops_in_stock_end": 36,
-   "lowest_store_end": "Newegg"
-  },
   {
    "name": "Mini tower",
    "launch_price": null,

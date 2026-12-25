@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-11-09T06:22:14Z",
+ "generated": "2026-12-25T12:13:04Z",
  "products": [
   {
    "rank": 1,
@@ -1435,7 +1435,7 @@
    "change_vs_prev_week_pct": 15.4,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
-   "shops_in_stock_end": 29,
+   "shops_in_stock_end": 28,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/teamgroup-t-force-vulcan-z-16gb-2x8gb-ddr4-3200-cl16",
    "daily": [
@@ -1451,7 +1451,7 @@
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 24
+     "shops_in_stock": 23
     },
     {
      "date": "2026-11-04",
@@ -1472,21 +1472,21 @@
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-07",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     },
     {
      "date": "2026-11-08",
      "low": 149.99,
      "low_store": "Newegg",
      "retailers_in_stock": 2,
-     "shops_in_stock": 29
+     "shops_in_stock": 28
     }
    ]
   },
@@ -3500,11 +3500,11 @@
    "launch_price": null,
    "week_low": 499.99,
    "week_high": 499.99,
-   "week_open": 499.99,
+   "week_open": null,
    "week_close": 499.99,
    "typical_price_end": 499.99,
-   "prev_week_close": 499.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 5,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -4021,8 +4021,8 @@
    "week_open": 607.99,
    "week_close": 607.99,
    "typical_price_end": 607.99,
-   "prev_week_close": 607.99,
-   "change_vs_prev_week_pct": 0.0,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
@@ -4239,12 +4239,12 @@
    "upc": "840440438649",
    "launch_price": null,
    "week_low": 489.99,
-   "week_high": 529.99,
-   "week_open": 529.99,
+   "week_high": 489.99,
+   "week_open": null,
    "week_close": 489.99,
    "typical_price_end": 489.99,
-   "prev_week_close": 529.99,
-   "change_vs_prev_week_pct": -7.5,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
    "days_in_stock": 7,
    "retailers_in_stock_end": 3,
    "shops_in_stock_end": 2,
@@ -4253,15 +4253,15 @@
    "daily": [
     {
      "date": "2026-11-02",
-     "low": 529.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 1,
      "shops_in_stock": 2
     },
     {
      "date": "2026-11-03",
-     "low": 529.99,
-     "low_store": "Central Computers (in store)",
+     "low": null,
+     "low_store": null,
      "retailers_in_stock": 1,
      "shops_in_stock": 3
     },
@@ -6312,7 +6312,7 @@
    "launch_price": null,
    "week_low": 1419.99,
    "week_high": 1419.99,
-   "week_open": 1419.99,
+   "week_open": null,
    "week_close": null,
    "typical_price_end": null,
    "prev_week_close": 1419.99,
@@ -6893,80 +6893,6 @@
    ]
   },
   {
-   "rank": 94,
-   "product_id": 4606,
-   "name": "Corsair Vengeance RGB 64GB (2x32GB) DDR5-6000 CL40 Gray (CMH64GX5M2D6000Z40)",
-   "maker": "Corsair",
-   "model": "VENGEANCE RGB",
-   "category": "ram",
-   "part_number": "CMH64GX5M2D6000Z40",
-   "upc": "840440417026",
-   "launch_price": null,
-   "week_low": 1049.99,
-   "week_high": 1049.99,
-   "week_open": 1049.99,
-   "week_close": 1049.99,
-   "typical_price_end": 1059.99,
-   "prev_week_close": 1049.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 29,
-   "lowest_store_end": "Central Computers (in store)",
-   "url": "https://rams.live/memory/corsair-vengeance-rgb-64gb-2x32gb-ddr5-6000-cl40-2",
-   "daily": [
-    {
-     "date": "2026-11-02",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-03",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-04",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 2,
-     "shops_in_stock": 1
-    },
-    {
-     "date": "2026-11-05",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 3
-    },
-    {
-     "date": "2026-11-06",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 11
-    },
-    {
-     "date": "2026-11-07",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 27
-    },
-    {
-     "date": "2026-11-08",
-     "low": 1049.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 29
-    }
-   ]
-  },
-  {
    "rank": 95,
    "product_id": 5077,
    "name": "Patriot Signature 4GB DDR3-1600 CL11 (PSD34G160081)",
@@ -7460,7 +7386,7 @@
    "change_vs_prev_week_pct": -2.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
-   "shops_in_stock_end": 35,
+   "shops_in_stock_end": 34,
    "lowest_store_end": "Memory.NET"
   },
   {
