@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-26T00:01:15Z",
+ "generated": "2026-12-26T17:10:13Z",
  "products": [
   {
    "rank": 1,
@@ -3489,80 +3489,6 @@
    ]
   },
   {
-   "rank": 48,
-   "product_id": 13586,
-   "name": "Corsair VENGEANCE RGB 64GB (2x32GB) DDR5-5600 CL40 Gray",
-   "maker": "Corsair",
-   "model": "VENGEANCE RGB",
-   "category": "ram",
-   "part_number": "CMH64GX5M2B5600Z40K",
-   "upc": "840006600145",
-   "launch_price": null,
-   "week_low": 1029.99,
-   "week_high": 1029.99,
-   "week_open": 1029.99,
-   "week_close": 1029.99,
-   "typical_price_end": 1029.99,
-   "prev_week_close": 1029.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 30,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://rams.live/memory/corsair-vengeance-rgb-64gb-2x32gb-ddr5-5600-cl40-3",
-   "daily": [
-    {
-     "date": "2026-11-16",
-     "low": 1029.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-17",
-     "low": 1029.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-18",
-     "low": 1029.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-19",
-     "low": 1029.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-20",
-     "low": 1029.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-21",
-     "low": 1029.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-11-22",
-     "low": 1029.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    }
-   ]
-  },
-  {
    "rank": 49,
    "product_id": 1797,
    "name": "TEAMGROUP T-FORCE VULCAN Z 16GB (2x8GB) DDR4-3200 CL16 (TLZGD416G3200HC16FDC01)",
@@ -6532,15 +6458,15 @@
    "part_number": "CMH32GX5M2F6000Z36",
    "upc": "840006679653",
    "launch_price": null,
-   "week_low": 479.99,
+   "week_low": 597.99,
    "week_high": 597.99,
    "week_open": 597.99,
-   "week_close": 479.99,
-   "typical_price_end": 479.99,
-   "prev_week_close": 509.99,
-   "change_vs_prev_week_pct": -5.9,
+   "week_close": 597.99,
+   "typical_price_end": 597.99,
+   "prev_week_close": 597.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl36-3",
@@ -6549,49 +6475,49 @@
      "date": "2026-11-16",
      "low": 597.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-11-17",
      "low": 597.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-11-18",
      "low": 597.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-11-19",
-     "low": 479.99,
+     "low": 597.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-11-20",
-     "low": 479.99,
+     "low": 597.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-11-21",
-     "low": 479.99,
+     "low": 597.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-11-22",
-     "low": 479.99,
+     "low": 597.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     }
    ]

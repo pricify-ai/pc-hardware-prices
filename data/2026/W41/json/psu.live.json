@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-26T00:01:04Z",
+ "generated": "2026-12-26T17:10:03Z",
  "products": [
   {
    "rank": 1,
@@ -3202,67 +3202,67 @@
    "part_number": "SRP-FGX102-A5A32SF",
    "upc": "882016003592",
    "launch_price": null,
-   "week_low": 199.99,
-   "week_high": 199.99,
-   "week_open": 199.99,
-   "week_close": 199.99,
-   "typical_price_end": 219.99,
-   "prev_week_close": 199.99,
+   "week_low": 219.99,
+   "week_high": 219.99,
+   "week_open": 219.99,
+   "week_close": 219.99,
+   "typical_price_end": 224.99,
+   "prev_week_close": 219.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 32,
-   "lowest_store_end": "Central Computers (in store)",
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 27,
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://psu.live/psus/seasonic-focus-gx-1000-atx-31-1000w-80-gold-fully-modular-atx-31",
    "daily": [
     {
      "date": "2026-10-05",
-     "low": 199.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 33
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-06",
-     "low": 199.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 32
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
     },
     {
      "date": "2026-10-07",
-     "low": 199.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 33
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-08",
-     "low": 199.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 33
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 28
     },
     {
      "date": "2026-10-09",
-     "low": 199.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 32
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
     },
     {
      "date": "2026-10-10",
-     "low": 199.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 32
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
     },
     {
      "date": "2026-10-11",
-     "low": 199.99,
-     "low_store": "Central Computers (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 32
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
     }
    ]
   },
@@ -4756,66 +4756,66 @@
    "part_number": "CORE GX-650 ATX3",
    "upc": "4711173878452",
    "launch_price": null,
-   "week_low": 99.99,
+   "week_low": 103.99,
    "week_high": 103.99,
-   "week_open": 99.99,
+   "week_open": null,
    "week_close": 103.99,
-   "typical_price_end": 108.24,
-   "prev_week_close": 99.99,
-   "change_vs_prev_week_pct": 4.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 2,
+   "typical_price_end": 103.99,
+   "prev_week_close": null,
+   "change_vs_prev_week_pct": null,
+   "days_in_stock": 6,
+   "retailers_in_stock_end": 1,
    "shops_in_stock_end": 0,
    "lowest_store_end": "Newegg",
    "url": "https://psu.live/psus/seasonic-core-gx-650-650w-80-gold-fully-modular",
    "daily": [
     {
      "date": "2026-10-05",
-     "low": 99.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
+     "low": null,
+     "low_store": null,
+     "retailers_in_stock": 0,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-06",
      "low": 103.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-07",
      "low": 103.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-08",
      "low": 103.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-09",
      "low": 103.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-10",
      "low": 103.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-11",
      "low": 103.99,
      "low_store": "Newegg",
-     "retailers_in_stock": 2,
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     }
    ]

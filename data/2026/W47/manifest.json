@@ -3,7 +3,7 @@
  "week": "2026-W47",
  "from": "2026-11-16",
  "to": "2026-11-22",
- "generated": "2026-12-26T00:01:15Z",
+ "generated": "2026-12-26T17:10:13Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
@@ -22,17 +22,17 @@
   }
  },
  "sha256": {
-  "pricify-2026-W47.xlsx": "6ecb67fc55cd22f414b4e4469c2918a14d09e7dc61ce498181b37ac41f183779",
-  "json/cpu.live.json": "3d56fb68cd6791e3dd4cbbd59746895d66d60720c3dd12f78b7b18f50bb921f7",
-  "json/ecc.live.json": "7efe3b02e595dd31dc4783b93bc2da4183da398113d390fc0700d9ab96a41242",
-  "json/hdd.live.json": "beddf5cbcfc0fd39541982b967fabe281c8fd54be92fd023c61557083f13fc68",
-  "json/motherboards.live.json": "34d7fcf1a5e8f4149b2c2ea5113afbb727ae9638061c41d0dc2bd6da92c98561",
-  "json/pccase.live.json": "93f614fbb8edde800aeaaf41779df141484f66e49636d0d810b75dcb9fa51998",
-  "json/psu.live.json": "ab2592a6da365fc3f2b33e7265aa13b08089ab657899c406a8966ad2a9753f92",
-  "json/rams.live.json": "e2522022b7884363e60c3eb0c8f319d54facc1067f3066c2556adf9431dd7a3d",
-  "json/rtx.live.json": "57e4e599ab63769ac0a05f34fb5b4529e84338664cf1ed6c4a292b04be2f52c4",
-  "json/ssd.live.json": "5585cb73d66f2024e0a9a826a4ff8654a1194f0b3441a37c3036b2ca423955d1",
-  "json/vga.live.json": "9012f30c9a14962478157683ab7f4fbc7b2287c61967c08ca8e48eec078d920e"
+  "pricify-2026-W47.xlsx": "c4c41b9b0c52728d869f6671ba554812f233f1c82da8ec9c1cf83f4a8b92b0c2",
+  "json/cpu.live.json": "de2ba60c5129804ccf44917a4fef7519064bc2e3432e116a87bbcd050a892c13",
+  "json/ecc.live.json": "5aa24fda0b14595bb5a2da2398df8b0493ccb0820a893e0919c68158d97242e4",
+  "json/hdd.live.json": "378a622a8b164b4f248e9d1f977f767c52124949b7dbfcc0265a715419b09b0b",
+  "json/motherboards.live.json": "c1e94ffe72d9348a18b3db4fbe0e5f25c07d41599439f8ba2edc89463a63ced4",
+  "json/pccase.live.json": "9902d6c24b4b7389de3abb63e0970858599e0bb1ede98bb026c1a413279ce781",
+  "json/psu.live.json": "3e1e35ddc8578a7bc035b614294761ed201830553800effe010bbb791354da31",
+  "json/rams.live.json": "13d05ce3551765eef5b4af61126a1d47f8ea214b8aaf0511d6df1b27a72d417d",
+  "json/rtx.live.json": "441793ae59754abfb4b4d7b9258582a50963df37fa0d5f1fa037a360d596aa1e",
+  "json/ssd.live.json": "970720dccec70b54e85ba727255e5f4798fda1c88ff2b739958439524a86fb52",
+  "json/vga.live.json": "2d60100541fe1f2a25a8556fcb55002c34f3dfb1759b5f39fa32f5d5a0ba0aba"
  },
  "sites": {
   "rtx.live": {
@@ -56,7 +56,7 @@
    "groups": 8
   },
   "rams.live": {
-   "products": 99,
+   "products": 98,
    "groups": 9
   },
   "ecc.live": {

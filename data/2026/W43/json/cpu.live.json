@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-26T00:01:08Z",
+ "generated": "2026-12-26T17:10:06Z",
  "products": [
   {
    "rank": 1,
@@ -2610,67 +2610,67 @@
    "part_number": "100-100001582BOX",
    "upc": "730143317818",
    "launch_price": 249.0,
-   "week_low": 219.0,
-   "week_high": 219.0,
-   "week_open": 219.0,
-   "week_close": 219.0,
-   "typical_price_end": 219.99,
+   "week_low": 219.99,
+   "week_high": 219.99,
+   "week_open": 219.99,
+   "week_close": 219.99,
+   "typical_price_end": 234.99,
    "prev_week_close": 219.99,
-   "change_vs_prev_week_pct": -0.5,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 34,
-   "lowest_store_end": "Best Buy",
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 6,
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://cpu.live/cpus/amd-ryzen-7-5800xt",
    "daily": [
     {
      "date": "2026-10-19",
-     "low": 219.0,
-     "low_store": "Best Buy",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
     },
     {
      "date": "2026-10-20",
-     "low": 219.0,
-     "low_store": "Best Buy",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
     },
     {
      "date": "2026-10-21",
-     "low": 219.0,
-     "low_store": "Best Buy",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
     },
     {
      "date": "2026-10-22",
-     "low": 219.0,
-     "low_store": "Best Buy",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
     },
     {
      "date": "2026-10-23",
-     "low": 219.0,
-     "low_store": "Best Buy",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 3,
+     "shops_in_stock": 6
     },
     {
      "date": "2026-10-24",
-     "low": 219.0,
-     "low_store": "Best Buy",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
     },
     {
      "date": "2026-10-25",
-     "low": 219.0,
-     "low_store": "Best Buy",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 6
     }
    ]
   },

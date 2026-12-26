@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-26T00:01:04Z",
+ "generated": "2026-12-26T17:10:03Z",
  "products": [
   {
    "rank": 1,
@@ -760,67 +760,67 @@
    "part_number": "CMH32GX5M2B6000C30",
    "upc": "840006671343",
    "launch_price": null,
-   "week_low": 459.99,
-   "week_high": 459.99,
-   "week_open": 459.99,
-   "week_close": 459.99,
+   "week_low": 639.99,
+   "week_high": 639.99,
+   "week_open": 639.99,
+   "week_close": 639.99,
    "typical_price_end": 639.99,
-   "prev_week_close": 459.99,
+   "prev_week_close": 639.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 3,
-   "shops_in_stock_end": 4,
-   "lowest_store_end": "Micro Center (in store)",
+   "retailers_in_stock_end": 1,
+   "shops_in_stock_end": 0,
+   "lowest_store_end": "Newegg",
    "url": "https://rams.live/memory/corsair-vengeance-rgb-32gb-2x16gb-ddr5-6000-cl30",
    "daily": [
     {
      "date": "2026-10-05",
-     "low": 459.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 1
+     "low": 639.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
     },
     {
      "date": "2026-10-06",
-     "low": 459.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 3
+     "low": 639.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
     },
     {
      "date": "2026-10-07",
-     "low": 459.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 4
+     "low": 639.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
     },
     {
      "date": "2026-10-08",
-     "low": 459.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 6
+     "low": 639.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
     },
     {
      "date": "2026-10-09",
-     "low": 459.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 5
+     "low": 639.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
     },
     {
      "date": "2026-10-10",
-     "low": 459.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 4
+     "low": 639.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
     },
     {
      "date": "2026-10-11",
-     "low": 459.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 3,
-     "shops_in_stock": 4
+     "low": 639.99,
+     "low_store": "Newegg",
+     "retailers_in_stock": 1,
+     "shops_in_stock": 0
     }
    ]
   },

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-26T00:01:11Z",
+ "generated": "2026-12-26T17:10:10Z",
  "products": [
   {
    "rank": 1,
@@ -1426,67 +1426,67 @@
    "part_number": "SRP-FGX102-A5A32SF",
    "upc": "882016003592",
    "launch_price": null,
-   "week_low": 182.38,
-   "week_high": 189.9,
-   "week_open": 187.36,
-   "week_close": 189.9,
-   "typical_price_end": 209.99,
-   "prev_week_close": 187.36,
-   "change_vs_prev_week_pct": 1.4,
+   "week_low": 219.99,
+   "week_high": 219.99,
+   "week_open": 219.99,
+   "week_close": 219.99,
+   "typical_price_end": 220.99,
+   "prev_week_close": 219.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 4,
-   "shops_in_stock_end": 35,
-   "lowest_store_end": "Amazon",
+   "retailers_in_stock_end": 2,
+   "shops_in_stock_end": 30,
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://psu.live/psus/seasonic-focus-gx-1000-atx-31-1000w-80-gold-fully-modular-atx-31",
    "daily": [
     {
      "date": "2026-11-02",
-     "low": 187.36,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 31
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 26
     },
     {
      "date": "2026-11-03",
-     "low": 187.36,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 32
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-04",
-     "low": 182.45,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 32
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 27
     },
     {
      "date": "2026-11-05",
-     "low": 182.45,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 34
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 29
     },
     {
      "date": "2026-11-06",
-     "low": 182.41,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 35
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
     },
     {
      "date": "2026-11-07",
-     "low": 182.38,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 35
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
     },
     {
      "date": "2026-11-08",
-     "low": 189.9,
-     "low_store": "Amazon",
-     "retailers_in_stock": 4,
-     "shops_in_stock": 35
+     "low": 219.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 2,
+     "shops_in_stock": 30
     }
    ]
   },

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-26T00:01:21Z",
+ "generated": "2026-12-26T17:10:17Z",
  "products": [
   {
    "rank": 1,
@@ -7111,80 +7111,6 @@
      "low_store": "Amazon",
      "retailers_in_stock": 1,
      "shops_in_stock": 0
-    }
-   ]
-  },
-  {
-   "rank": 97,
-   "product_id": 13586,
-   "name": "Corsair VENGEANCE RGB 64GB (2x32GB) DDR5-5600 CL40 Gray",
-   "maker": "Corsair",
-   "model": "VENGEANCE RGB",
-   "category": "ram",
-   "part_number": "CMH64GX5M2B5600Z40K",
-   "upc": "840006600145",
-   "launch_price": null,
-   "week_low": 1299.99,
-   "week_high": 1299.99,
-   "week_open": 1299.99,
-   "week_close": 1299.99,
-   "typical_price_end": 1299.99,
-   "prev_week_close": 1299.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 30,
-   "lowest_store_end": "Micro Center (in store)",
-   "url": "https://rams.live/memory/corsair-vengeance-rgb-64gb-2x32gb-ddr5-5600-cl40-3",
-   "daily": [
-    {
-     "date": "2026-12-07",
-     "low": 1299.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-12-08",
-     "low": 1299.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-12-09",
-     "low": 1299.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-12-10",
-     "low": 1299.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-12-11",
-     "low": 1299.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-12-12",
-     "low": 1299.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
-    },
-    {
-     "date": "2026-12-13",
-     "low": 1299.99,
-     "low_store": "Micro Center (in store)",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 30
     }
    ]
   },

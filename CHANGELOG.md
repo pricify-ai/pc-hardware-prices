@@ -3,14 +3,14 @@
 One line per weekly release, newest first. Corrections to a released week are listed below the releases.
 
 - **2026-W51** (2026-12-14 to 2026-12-20): 10 sites, 994 products, 370 models, chipsets, case types and size classes.
-- **2026-W50** (2026-12-07 to 2026-12-13): 10 sites, 977 products, 364 models, chipsets, case types and size classes.
+- **2026-W50** (2026-12-07 to 2026-12-13): 10 sites, 976 products, 364 models, chipsets, case types and size classes.
 - **2026-W49** (2026-11-30 to 2026-12-06): 10 sites, 982 products, 371 models, chipsets, case types and size classes.
 - **2026-W48** (2026-11-23 to 2026-11-29): 10 sites, 986 products, 364 models, chipsets, case types and size classes.
-- **2026-W47** (2026-11-16 to 2026-11-22): 10 sites, 986 products, 360 models, chipsets, case types and size classes.
-- **2026-W46** (2026-11-09 to 2026-11-15): 10 sites, 984 products, 373 models, chipsets, case types and size classes.
-- **2026-W45** (2026-11-02 to 2026-11-08): 7 sites, 687 products, 259 models, chipsets, case types and size classes.
-- **2026-W44** (2026-10-26 to 2026-11-01): 7 sites, 692 products, 285 models, chipsets, case types and size classes.
-- **2026-W43** (2026-10-19 to 2026-10-25): 7 sites, 688 products, 283 models, chipsets, case types and size classes.
+- **2026-W47** (2026-11-16 to 2026-11-22): 10 sites, 985 products, 360 models, chipsets, case types and size classes.
+- **2026-W46** (2026-11-09 to 2026-11-15): 10 sites, 983 products, 373 models, chipsets, case types and size classes.
+- **2026-W45** (2026-11-02 to 2026-11-08): 7 sites, 686 products, 259 models, chipsets, case types and size classes.
+- **2026-W44** (2026-10-26 to 2026-11-01): 7 sites, 691 products, 285 models, chipsets, case types and size classes.
+- **2026-W43** (2026-10-19 to 2026-10-25): 7 sites, 687 products, 283 models, chipsets, case types and size classes.
 - **2026-W42** (2026-10-12 to 2026-10-18): 7 sites, 687 products, 285 models, chipsets, case types and size classes.
 - **2026-W41** (2026-10-05 to 2026-10-11): 7 sites, 693 products, 284 models, chipsets, case types and size classes.
 
@@ -49,3 +49,8 @@ The quality record (`quality/coverage.csv`) has a week's rows with each release 
   - **1000W Platinum** (W41, W42, W45 to W47) and **1200W Platinum** (W41 to W48). A supply sold without its cables was the lowest, at $79.99 and at $79.99 to $99.99; with cables the lowest closed the week at $119.99, and at $124.99 to $139.99.
   - **16GB DDR4** (W42 to W44). A server's ECC module, $38.49, was in this class of desktop memory. Without it the weeks close at $104.99, $99.99 and $99.99.
   - These rows are worked out again with the products as we classify them now, so their typical price and the products, retailers and shops at the week's end changed too. products_tracked and the other classes are kept as released.
+- **2026-12-26**: W41 to W48 and W50 were released again with 596 figures corrected, in 15 rows of 7 products and 24 rows of two graphics card models, and one product withdrawn:
+  - **Another product's price** (347 figures). A store's page had been taken for the product's and was another one's: another kit of the same maker, another colour, the plain version of a special edition. By product_id, the week's low: 3839, $639.99, not $459.99 (W41, W42); 3928, $579.99 to $597.99, not $479.99 to $509.99 (W43, W45 to W47); 4100, $509.99, not $499.99 (W43; in W46 only the store and the typical price); 22356, $219.99, not $199.99 and $182.38 (W41, W45); 23296, $103.99, not $99.99 (W41); 30297, $64.99, not $59.99 (W47); 3057, $219.99, not $219.00 (W43; in W44 and W45 mostly the store).
+  - **Withdrawn**: 13586, from rams.live's W43 to W47 and W50. Every price it was listed with, $899.99 to $1,299.99, was another kit's; no store had it in stock itself.
+  - **RTX A1000 and RTX A400** (rtx.live's W41 to W48, vga.live's W41 to W44; 249 figures). Three cards that stores had all along, sold in bulk or for PC makers, weren't on our record as these models until December 5. The RTX A1000's low is $519.99, not $540.00 to $549.99, and the RTX A400's $179.99, not $204.99 to $269.00.
+  - **Kept as released**: the other rows' ranks, products_tracked, the other models and size classes, and products one of whose own pages we matched later, where the price given was the product's and a lower one was missing. The indices are kept as published: these prices move none by more than 0.13%.
