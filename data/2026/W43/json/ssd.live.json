@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:13:00Z",
+ "generated": "2026-12-26T00:01:08Z",
  "products": [
   {
    "rank": 1,
@@ -3128,9 +3128,9 @@
    "part_number": "MU-PE4T0S/AM",
    "upc": "887276543918",
    "launch_price": null,
-   "week_low": 851.0,
+   "week_low": 1099.3,
    "week_high": 1100.0,
-   "week_open": 851.0,
+   "week_open": 1100.0,
    "week_close": 1100.0,
    "typical_price_end": 1100.0,
    "prev_week_close": 1086.79,
@@ -3143,8 +3143,8 @@
    "daily": [
     {
      "date": "2026-10-19",
-     "low": 851.0,
-     "low_store": "Adorama",
+     "low": 1100.0,
+     "low_store": "Amazon",
      "retailers_in_stock": 3,
      "shops_in_stock": 28
     },
@@ -4682,13 +4682,13 @@
    "part_number": "A2000PRO2",
    "upc": "691450003989",
    "launch_price": null,
-   "week_low": 531.0,
+   "week_low": 599.99,
    "week_high": 599.99,
    "week_open": 599.99,
-   "week_close": 531.0,
-   "typical_price_end": 565.495,
+   "week_close": 599.99,
+   "typical_price_end": 599.99,
    "prev_week_close": 599.99,
-   "change_vs_prev_week_pct": -11.5,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 2,
    "shops_in_stock_end": 0,
@@ -4739,7 +4739,7 @@
     },
     {
      "date": "2026-10-25",
-     "low": 531.0,
+     "low": 599.99,
      "low_store": "Adorama",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
@@ -5439,7 +5439,7 @@
      "date": "2026-10-19",
      "low": 522.53,
      "low_store": "Amazon",
-     "retailers_in_stock": 7,
+     "retailers_in_stock": 6,
      "shops_in_stock": 24
     },
     {

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:13:00Z",
+ "generated": "2026-12-26T00:01:08Z",
  "products": [
   {
    "rank": 1,
@@ -982,17 +982,17 @@
    "part_number": "WD64PURZ",
    "upc": "718037898339",
    "launch_price": null,
-   "week_low": 247.0,
+   "week_low": 284.99,
    "week_high": 284.99,
    "week_open": 284.99,
-   "week_close": 247.0,
-   "typical_price_end": 291.985,
+   "week_close": 284.99,
+   "typical_price_end": 293.98,
    "prev_week_close": 284.99,
-   "change_vs_prev_week_pct": -13.3,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 19,
-   "lowest_store_end": "Adorama",
+   "lowest_store_end": "Micro Center (in store)",
    "url": "https://hdd.live/drives/western-digital-wd-purple-6tb-35-5400-rpm-sata",
    "daily": [
     {
@@ -1004,44 +1004,44 @@
     },
     {
      "date": "2026-10-20",
-     "low": 247.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 5,
+     "low": 284.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 4,
      "shops_in_stock": 1
     },
     {
      "date": "2026-10-21",
-     "low": 247.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 284.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
      "shops_in_stock": 2
     },
     {
      "date": "2026-10-22",
-     "low": 247.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 284.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
      "shops_in_stock": 7
     },
     {
      "date": "2026-10-23",
-     "low": 247.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 284.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
      "shops_in_stock": 15
     },
     {
      "date": "2026-10-24",
-     "low": 247.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 284.99,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 5,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-25",
-     "low": 247.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 284.99,
+     "low_store": "Micro Center (in store)",
+     "retailers_in_stock": 5,
      "shops_in_stock": 19
     }
    ]
@@ -2092,66 +2092,66 @@
    "part_number": "WD23PURZ",
    "upc": "718037887975",
    "launch_price": null,
-   "week_low": 143.0,
-   "week_high": 143.0,
-   "week_open": 143.0,
-   "week_close": 143.0,
+   "week_low": 154.99,
+   "week_high": 154.99,
+   "week_open": 154.99,
+   "week_close": 154.99,
    "typical_price_end": 154.99,
-   "prev_week_close": 148.0,
-   "change_vs_prev_week_pct": -3.4,
+   "prev_week_close": 154.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 6,
+   "retailers_in_stock_end": 5,
    "shops_in_stock_end": 16,
-   "lowest_store_end": "Adorama",
+   "lowest_store_end": "Amazon",
    "url": "https://hdd.live/drives/western-digital-wd-purple-surveillance-2tb-35-5400-rpm-sata-2",
    "daily": [
     {
      "date": "2026-10-19",
-     "low": 143.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 154.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
      "shops_in_stock": 21
     },
     {
      "date": "2026-10-20",
-     "low": 143.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 154.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-21",
-     "low": 143.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 154.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-22",
-     "low": 143.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 154.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
      "shops_in_stock": 20
     },
     {
      "date": "2026-10-23",
-     "low": 143.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 154.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
      "shops_in_stock": 18
     },
     {
      "date": "2026-10-24",
-     "low": 143.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 154.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
      "shops_in_stock": 16
     },
     {
      "date": "2026-10-25",
-     "low": 143.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 6,
+     "low": 154.99,
+     "low_store": "Amazon",
+     "retailers_in_stock": 5,
      "shops_in_stock": 16
     }
    ]
@@ -4756,9 +4756,9 @@
    "part_number": "ST20000NM007H",
    "upc": "763649175149",
    "launch_price": null,
-   "week_low": 877.0,
-   "week_high": 959.99,
-   "week_open": 877.0,
+   "week_low": 959.99,
+   "week_high": 999.0,
+   "week_open": 999.0,
    "week_close": 959.99,
    "typical_price_end": 979.495,
    "prev_week_close": 999.0,
@@ -4771,9 +4771,9 @@
    "daily": [
     {
      "date": "2026-10-19",
-     "low": 877.0,
-     "low_store": "Adorama",
-     "retailers_in_stock": 2,
+     "low": 999.0,
+     "low_store": "B&H Photo",
+     "retailers_in_stock": 1,
      "shops_in_stock": 0
     },
     {
@@ -4799,14 +4799,14 @@
     },
     {
      "date": "2026-10-23",
-     "low": 877.0,
+     "low": 959.99,
      "low_store": "Adorama",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
     },
     {
      "date": "2026-10-24",
-     "low": 877.0,
+     "low": 959.99,
      "low_store": "Adorama",
      "retailers_in_stock": 2,
      "shops_in_stock": 0
@@ -7359,18 +7359,18 @@
    "name": "NAS",
    "launch_price": null,
    "products_tracked": 123,
-   "products_in_stock_end": 53,
-   "week_low": 99.99,
-   "week_high": 99.99,
-   "week_open": 99.99,
-   "week_close": 99.99,
-   "typical_price_end": 155.985,
-   "prev_week_close": 99.99,
+   "products_in_stock_end": 64,
+   "week_low": 143.98,
+   "week_high": 143.98,
+   "week_open": 143.98,
+   "week_close": 143.98,
+   "typical_price_end": 157.49,
+   "prev_week_close": 143.98,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Central Computers (in store)"
+   "lowest_store_end": "Newegg"
   },
   {
    "name": "4TB External",
@@ -7449,7 +7449,7 @@
    "week_high": 709.99,
    "week_open": 709.99,
    "week_close": 709.99,
-   "typical_price_end": 864.99,
+   "typical_price_end": 874.99,
    "prev_week_close": 709.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,

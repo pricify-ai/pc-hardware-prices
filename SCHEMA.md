@@ -75,6 +75,51 @@ that group the site tracks, whichever store sells it (METHODOLOGY.md says what e
 - `Daily`: one row per product and day, across all sites.
 - `Held back`: the rows the checks held, by name, with why (from `2026-W52`).
 
+`UPC`, `Part number` and `Product ID` are what weeks are joined by. UPC and part number are text in the workbook; a
+reader that guesses types makes a number of a UPC and drops its leading zeros (pandas:
+`dtype={"UPC": str, "Part number": str}`). The headings, and the fields they are:
+
+| Heading | Field |
+|---|---|
+| Rank | `rank` |
+| Product ID | `product_id` |
+| Product | `name` |
+| Maker | `maker` |
+| Model / series | `model` |
+| Category | `category` |
+| Part number | `part_number` |
+| UPC | `upc` |
+| Launch price | `launch_price` |
+| Maker's list price | `list_price` |
+| Week low, Week high, Week open, Week close | `week_low`, `week_high`, `week_open`, `week_close` |
+| Typical price (end) | `typical_price_end` |
+| Last week close | `prev_week_close` |
+| Change vs last week % | `change_vs_prev_week_pct` |
+| Days in stock | `days_in_stock` |
+| Retailers in stock (end) | `retailers_in_stock_end` |
+| Shops in stock (end) | `shops_in_stock_end` |
+| Lowest at (end) | `lowest_store_end` |
+| 30-day low, 30-day high | `low_30d`, `high_30d` |
+| Days in stock, of 30 | `days_in_stock_30d` |
+| Days at this price (end) | `days_at_close` |
+| Link | `url` |
+| Model / size (the groups' tabs; also a chipset or a case type) | `name` |
+| Products tracked | `products_tracked` |
+| Products in stock (end) | `products_in_stock_end` |
+| Site, Date, Lowest price, Lowest at, Retailers in stock, Shops in stock (`Daily`) | `site`, `date`, `low`, `low_store`, `retailers_in_stock`, `shops_in_stock` |
+| Site, Table, Name, Why (`Held back`) | `site`, and of `held`: `table`, `name`, `held_for` |
+
+## The week's files (`manifest.json`)
+
+Beside each week's workbook and `json/`, and in `latest/`.
+
+| Field | Meaning |
+|---|---|
+| `week`, `from`, `to`, `generated` | As in the JSON documents; a week released again has a later `generated` |
+| `files` | The workbook's name, and each site's JSON document (in `latest/` the workbook is `pricify-latest.xlsx`) |
+| `sites` | Each site's number of products and of groups |
+| `sha256` | The SHA-256 of the workbook and of each JSON document, by its path in the week's folder (weeks written from 2026-12-26 on) |
+
 motherboards.live, pccase.live and ecc.live are in the releases from 2026-W46, their first whole week.
 
 ## Changes to products (`products/changes.csv`)
@@ -91,7 +136,8 @@ release from the weeks as they stand.
 
 ## Makers (`makers.csv`)
 
-Who stands behind a `maker`: the company and its stock listing, where it has one.
+Who stands behind a `maker`: the company and its stock listing, where it has one. A maker without a row is one we
+have not looked up, not one without a listing.
 
 | Field | Meaning |
 |---|---|
@@ -112,11 +158,11 @@ their seal only (`index`, `first_day`, `through`, `days`, `sha256`); the indices
 |---|---|
 | `value` | The chained index, 100 on 2026-10-01; empty for `gpu-launch`, which is a level only |
 | `level` | The day's middle figure in `unit`; empty for `gpu` and `cpu` |
-| `measured` | The products in stock that day it was read from (for `gpu-launch`, models) |
+| `measured` | The products in stock that day it was read from (for `gpu-launch`, models). It jumps when a store is first read or products are classified again, and `level` can move with it; `value` does not (the indices README) |
 
 ## Forecasts (`forecasts/`)
 
-`<year>/W<nn>.json`: a week's sealed batches, each forecast as `target`, `horizon_days`, `base`, `p10`, `p50`, `p90`
+`<year>/W<nn>.json` (the ISO week and its year, as in `data/`): a week's sealed batches, each forecast as `target`, `horizon_days`, `base`, `p10`, `p50`, `p90`
 (the file's `columns`). `scores.csv`: every forecast whose day has come.
 
 | Field | Meaning |
@@ -142,8 +188,8 @@ measure. `listed` and `spec_fill_pct` are read from the catalog as it stood when
 | `week` | The release's week, `2026-W46` |
 | `measured_at` | When the week was measured, US Eastern (`2026-11-17T06:00-05:00`) |
 | `scope` | `all` (every product), `store`, `kind` or `field` |
-| `key` | `all`; the store (`newegg`, `memorynet` ...); the kind, as a product's `category` (`ssd`), or its enterprise or workstation part (`ssd.enterprise`, `gpu.workstation`); for a field, the kind and the field (`ssd.capacity`, `ssd.enterprise.endurance`) |
-| `name` | The same in words (`Memory.NET`, `SSDs (enterprise)`, `SSDs: capacity`) |
+| `key` | `all`; the store (`newegg`, `memorynet` ...); the kind, as a product's `category` (`ssd`), or its enterprise or workstation part (`ssd.enterprise`, `gpu.workstation`); for a field, the kind and the field (`ssd.capacity`, `ssd.enterprise.endurance`). Two kinds the sites have are in no release yet: `cool` (CPU coolers) and `fan` (case fans), counted from `2026-W47` |
+| `name` | The same in words (`Memory.NET`, `SSDs (enterprise)`, `SSDs: capacity`); until `2026-W51` coolers and case fans are only `cool` and `fan` here |
 | `listed` | Products of that kind on the sites when the week was measured (`all` and `kind` rows) |
 | `products` | Products priced by a store itself, new and in stock, on at least one day of the week (for a store: by that store; for a field: the products of that kind priced) |
 | `products_end` | The same on the week's last day |
@@ -162,10 +208,24 @@ The key fields: graphics cards, the GPU model and memory size; processors, the m
 interface (enterprise SSDs also an endurance figure or class); hard drives, capacity, form factor, interface and, for
 internal drives, rpm; memory, generation, module type, size and speed; power supplies, wattage, an efficiency rating
 (80 PLUS or Cybenetics), modularity and form factor; motherboards, socket, chipset, form factor and memory type;
-cases, case type and the largest board it takes.
+cases, case type and the largest board it takes. Coolers and case fans have none yet beyond the part number and UPC, and
+are left out of the `spec_fill_pct` of `all`.
 
 `prices_in_stock` to `prices_over_48h_pct` can only be read at the time: a week measured more than three days after it
 ended leaves them empty.
+
+## Stores (`quality/stores.csv`)
+
+When each store's own prices begin and end in the daily record everything here is read from (from `2026-W52`, made
+again with each release). A store that starts or stops changes which products a table, a class or an index has, and
+where a lowest price can be.
+
+| Field | Meaning |
+|---|---|
+| `store`, `name` | As `key` and `name` in `coverage.csv` |
+| `first_day`, `last_day` | The first and last day with a price of the store's own (the record begins on 2026-09-28) |
+| `days` | Days between them, both counted, with at least one |
+| `products_last_day` | Products it priced on its last day |
 
 ## Price checks (`quality/price-checks.csv`)
 
@@ -176,10 +236,10 @@ on the day its collector's lane gets to it.
 |---|---|
 | `checked_on` | The day the page was read |
 | `panel_day` | The day whose recorded price was checked (the dataset's latest day when the page was read) |
-| `store` | The store (`newegg`, `amazon`, `microcenter`, `bhphoto`, `bestbuy`, `centralcomputer`, `memorynet`, `owcstore`, `cdw`, `seagatestore`) |
+| `store` | The store, as `key` in `coverage.csv` |
 | `product_id`, `product` | As in the releases |
 | `panel_price` | The store's own price we recorded for that day |
-| `page_prices` | Prices the page stated at the check (up to four): at the stores with a reader of their own (Seagate's store, Best Buy, Micro Center, B&H, Amazon) the product's own price, then any the page gave as a marketplace seller's; elsewhere every price in the page's structured data |
+| `page_prices` | Prices the page stated at the check (up to four): at the stores with a reader of their own the product's own price, then any the page gave as a marketplace seller's; at Newegg, Central Computers, Memory.NET, OWC and CDW every price in the page's structured data, where a `match` is any of them (at Newegg one can be a marketplace seller's) |
 | `price_now` | The store's price as we held it at the check |
 | `outcome` | `match`, `moved` (the store changed it since, and we read the change), `mismatch` (neither, or the page gave the price as a marketplace seller's), `unreadable` (the page gave no price of the store's own) |
 | `page` | The page read (at Micro Center, the page of the shop that held the price) |

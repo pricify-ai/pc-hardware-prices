@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:12:59Z",
+ "generated": "2026-12-26T00:01:06Z",
  "products": [
   {
    "rank": 1,
@@ -1117,80 +1117,6 @@
      "low_store": "Amazon",
      "retailers_in_stock": 4,
      "shops_in_stock": 33
-    }
-   ]
-  },
-  {
-   "rank": 16,
-   "product_id": 54,
-   "name": "ASUS GeForce RTX 5090 ROG Astral Overclocked Quad Fan 32GB GDDR7",
-   "maker": "ASUS",
-   "model": "GeForce RTX 5090",
-   "category": "gpu",
-   "part_number": "ROG-ASTRAL-RTX5090-O32G-GAMING",
-   "upc": "197105890299",
-   "launch_price": 1999.0,
-   "week_low": 5499.99,
-   "week_high": 5499.99,
-   "week_open": 5499.99,
-   "week_close": 5499.99,
-   "typical_price_end": 5499.99,
-   "prev_week_close": 5499.99,
-   "change_vs_prev_week_pct": 0.0,
-   "days_in_stock": 7,
-   "retailers_in_stock_end": 1,
-   "shops_in_stock_end": 0,
-   "lowest_store_end": "Amazon",
-   "url": "https://rtx.live/cards/asus-geforce-rtx-5090-rog-astral-overclocked-quad-fan-32gb-gddr7",
-   "daily": [
-    {
-     "date": "2026-10-12",
-     "low": 5499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-13",
-     "low": 5499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-14",
-     "low": 5499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-15",
-     "low": 5499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-16",
-     "low": 5499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-17",
-     "low": 5499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
-    },
-    {
-     "date": "2026-10-18",
-     "low": 5499.99,
-     "low_store": "Amazon",
-     "retailers_in_stock": 1,
-     "shops_in_stock": 0
     }
    ]
   },

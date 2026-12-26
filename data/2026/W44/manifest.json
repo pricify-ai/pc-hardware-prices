@@ -3,7 +3,7 @@
  "week": "2026-W44",
  "from": "2026-10-26",
  "to": "2026-11-01",
- "generated": "2026-12-25T12:13:02Z",
+ "generated": "2026-12-26T00:01:10Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
@@ -17,6 +17,16 @@
    "rams.live": "json/rams.live.json",
    "psu.live": "json/psu.live.json"
   }
+ },
+ "sha256": {
+  "pricify-2026-W44.xlsx": "bc2b99c2f114749a2c688a1fc824b73e0579078c7888bf7e748e10f4c72a162e",
+  "json/cpu.live.json": "a6726a63242cb3ca4ea42e12386762aabd0d56bb8042d5b299673ac59c9cc100",
+  "json/hdd.live.json": "470e0cb05534ea5c0fe08a025823d6af279421e11b818c18c776a999e32bf052",
+  "json/psu.live.json": "6c698ac0ef7d3c09b34f5f74cf857b53d571c23f22537874cadb619d59eebd08",
+  "json/rams.live.json": "683b32ca7e9cfdc981a3fef64e2016fb9017236e308f5c3aaf0e33707eecd98f",
+  "json/rtx.live.json": "5a3994054f82bde80d7f66a79412e819f451c3dbd83a37a40e56f44441aa9136",
+  "json/ssd.live.json": "df1945f81c72ebff6ff120c06c325d00e0ef8f92c3a31e4b7db536469700af2f",
+  "json/vga.live.json": "3265211912083d328463d46ed43c0d14cff5c1771de6735dd65676f2baf35d45"
  },
  "sites": {
   "rtx.live": {

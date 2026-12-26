@@ -30,7 +30,7 @@ From the 7 days of the week the dataset holds (a store's own new price, in stock
 | Zalman Store | 4 | 4 | 0.0% | 0 | 4 | 0.6 | 0.0% | 0.0% | 100.0% of 2 |
 | XPG Store | 2 | 2 | 50.0% | 0 | 2 | 0.6 | 0.0% | 0.0% | 100.0% of 2 |
 
-By kind. `Listed`: the products of that kind on the sites when the week was measured. `Key fields`: of the products priced in the week, those with every key field of their kind that applies to them (below), a part number and a UPC.
+By kind. `Listed`: the products of that kind on the sites when the week was measured. `Key fields`: of the products priced in the week, those with every key field of their kind that applies to them (below), a part number and a UPC (for all products: of the kinds with key fields, so without coolers and fans).
 
 | Kind | Listed | Products | At the end | At 2+ stores | Gap days | Median age (h) | Over 48 h | Key fields |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -53,10 +53,10 @@ By kind. `Listed`: the products of that kind on the sites when the week was meas
 | Motherboards (enterprise) | 9 | 6 | 6 | 33.3% | 0 | 0.9 | 0.0% | 33.3% |
 | Motherboards (workstation) | 36 | 17 | 16 | 56.2% | 0 | 0.9 | 0.0% | 88.2% |
 | PC cases | 1285 | 882 | 864 | 63.0% | 0 | 3.1 | 0.7% | 89.0% |
-| cool | 559 | 499 | 485 | 37.7% | 0 | 0.6 | 0.0% | 85.4% |
-| cool (enterprise) | 16 | 16 | 16 | 62.5% | 0 | 0.9 | 0.0% | 100.0% |
-| cool (workstation) | 12 | 11 | 11 | 54.5% | 0 | 0.9 | 0.0% | 90.9% |
-| fan | 645 | 588 | 562 | 32.4% | 0 | 0.9 | 0.0% | 74.5% |
+| CPU coolers | 559 | 499 | 485 | 37.7% | 0 | 0.6 | 0.0% | 85.4% |
+| CPU coolers (enterprise) | 16 | 16 | 16 | 62.5% | 0 | 0.9 | 0.0% | 100.0% |
+| CPU coolers (workstation) | 12 | 11 | 11 | 54.5% | 0 | 0.9 | 0.0% | 90.9% |
+| Case fans | 645 | 588 | 562 | 32.4% | 0 | 0.9 | 0.0% | 74.5% |
 
 Each key field alone, of the products priced in the week it applies to:
 
@@ -71,8 +71,8 @@ Each key field alone, of the products priced in the week it applies to:
 | Power supplies | wattage 100.0%, efficiency rating 97.1%, modularity 98.4%, form factor 99.4%, part number 100.0%, UPC 98.8% |
 | Motherboards | socket 100.0%, chipset 99.0%, form factor 99.3%, memory type 100.0%, part number 100.0%, UPC 98.8% |
 | PC cases | case type 93.2%, largest board 98.0%, part number 100.0%, UPC 96.6% |
-| cool | part number 100.0%, UPC 85.4% |
-| fan | part number 100.0%, UPC 74.5% |
+| CPU coolers | part number 100.0%, UPC 85.4% |
+| Case fans | part number 100.0%, UPC 74.5% |
 
 Week by week, all products:
 
@@ -85,11 +85,11 @@ Week by week, all products:
 | 2026-W47 | 7 | 7462 | 34.6% | 0 | 2.6 | 0.4% | 79.5% |
 | 2026-W46 | 7 | 6303 | 37.0% | 0 | 2.4 | 0.5% | 80.1% |
 
-Every figure, every week: `coverage.csv` ([SCHEMA.md](../SCHEMA.md) gives its columns).
+Every figure, every week: `coverage.csv`. The first and last day of each store's prices: `stores.csv`. [SCHEMA.md](../SCHEMA.md) gives their columns.
 
 ## Price checks
 
-Once a month a random sample of each store's prices on the dataset's latest day is read again on the store's own product page, by another route than its collector, through a reader that takes the product's own price only (one product of a page that shows several, the store's own offer, the shop that held the price). `match`: the recorded price is on the page. `moved`: it isn't, but the price we hold now is (the store changed it since, and the change was read). `mismatch`: neither is, or the page gives the price as a marketplace seller's. `unreadable`: the page gave no price of the store's own, and `note` says why. The rate is matches and moves over the readable checks. Each store is checked once a month, on the day its collector's lane gets to it.
+Once a month a random sample of each store's prices on the dataset's latest day is read again on the store's own product page, by another route than its collector, through a reader that takes the product's own price only (one product of a page that shows several, the store's own offer, the shop that held the price); where the last column below says "every price", any price the page states counts. `match`: the recorded price is on the page. `moved`: it isn't, but the price we hold now is (the store changed it since, and the change was read). `mismatch`: neither is, or the page gives the price as a marketplace seller's. `unreadable`: the page gave no price of the store's own, and `note` says why. The rate is matches and moves over the readable checks. Each store is checked once a month, on the day its collector's lane gets to it.
 
 | Month | Stores | Readable | On the page or moved | Rate | Mismatches | Unreadable |
 |---|---:|---:|---:|---:|---:|---:|
@@ -116,7 +116,7 @@ Once a month a random sample of each store's prices on the dataset's latest day 
 | CDW | 2026-12-01 | 2026-11-30 | 6 | 6 | 0 | 0 | 0 | 100.0% | every price its product page states in its structured data |
 | ZOTAC Store | 2026-12-19 | 2026-12-18 | 6 | 6 | 0 | 0 | 0 | 100.0% | its buy box: the price charged beside the card's own number |
 | Sabrent Store | 2026-12-01 | 2026-11-30 | 5 | 5 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
-| visiontekstore | 2026-12-23 | 2026-12-22 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
+| VisionTek Store | 2026-12-23 | 2026-12-22 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 | XPG Store | 2026-12-19 | 2026-12-18 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 | Zalman Store | 2026-12-01 | 2026-11-30 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 

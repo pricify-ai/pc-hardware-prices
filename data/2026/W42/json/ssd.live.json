@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:12:59Z",
+ "generated": "2026-12-26T00:01:06Z",
  "products": [
   {
    "rank": 1,
@@ -1130,17 +1130,17 @@
    "part_number": "MU-PG1T0B/AM",
    "upc": "887276664545",
    "launch_price": null,
-   "week_low": 236.0,
+   "week_low": 239.99,
    "week_high": 239.99,
    "week_open": 239.99,
-   "week_close": 236.0,
-   "typical_price_end": 247.0,
+   "week_close": 239.99,
+   "typical_price_end": 259.99,
    "prev_week_close": 239.99,
-   "change_vs_prev_week_pct": -1.7,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 7,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Adorama",
+   "lowest_store_end": "Central Computers (in store)",
    "url": "https://ssd.live/ssds/samsung-t9-1tb-portable-ssd",
    "daily": [
     {
@@ -1173,22 +1173,22 @@
     },
     {
      "date": "2026-10-16",
-     "low": 236.0,
-     "low_store": "Adorama",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
      "retailers_in_stock": 7,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-17",
-     "low": 236.0,
-     "low_store": "Adorama",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
      "retailers_in_stock": 7,
      "shops_in_stock": 35
     },
     {
      "date": "2026-10-18",
-     "low": 236.0,
-     "low_store": "Adorama",
+     "low": 239.99,
+     "low_store": "Central Computers (in store)",
      "retailers_in_stock": 7,
      "shops_in_stock": 35
     }
@@ -3720,7 +3720,7 @@
    "part_number": "MU-PE4T0S/AM",
    "upc": "887276543918",
    "launch_price": null,
-   "week_low": 851.0,
+   "week_low": 1086.79,
    "week_high": 1125.99,
    "week_open": 1125.99,
    "week_close": 1086.79,
@@ -3756,8 +3756,8 @@
     },
     {
      "date": "2026-10-15",
-     "low": 851.0,
-     "low_store": "Adorama",
+     "low": 1125.99,
+     "low_store": "Micro Center (in store)",
      "retailers_in_stock": 3,
      "shops_in_stock": 27
     },

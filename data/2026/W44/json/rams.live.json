@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:13:02Z",
+ "generated": "2026-12-26T00:01:10Z",
  "products": [
   {
    "rank": 1,
@@ -7450,18 +7450,18 @@
    "name": "16GB DDR4",
    "launch_price": null,
    "products_tracked": 695,
-   "products_in_stock_end": 66,
-   "week_low": 38.49,
-   "week_high": 38.49,
-   "week_open": 38.49,
-   "week_close": 38.49,
-   "typical_price_end": 137.49,
-   "prev_week_close": 38.49,
+   "products_in_stock_end": 58,
+   "week_low": 51.99,
+   "week_high": 99.99,
+   "week_open": 99.99,
+   "week_close": 99.99,
+   "typical_price_end": 139.99,
+   "prev_week_close": 99.99,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 8,
    "shops_in_stock_end": 34,
-   "lowest_store_end": "Micro Center (in store)"
+   "lowest_store_end": "B&H Photo"
   },
   {
    "name": "16GB DDR5",

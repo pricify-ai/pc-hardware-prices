@@ -3,7 +3,7 @@
  "week": "2026-W48",
  "from": "2026-11-23",
  "to": "2026-11-29",
- "generated": "2026-12-25T12:13:10Z",
+ "generated": "2026-12-26T00:01:17Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
@@ -20,6 +20,19 @@
    "pccase.live": "json/pccase.live.json",
    "psu.live": "json/psu.live.json"
   }
+ },
+ "sha256": {
+  "pricify-2026-W48.xlsx": "79efa522f24de8b29956352803147f0302150748807c0c285ccc464c3a4e5459",
+  "json/cpu.live.json": "6b28f56e1782ec7c5bfe9ec3b1e7eb6e8bd2313e4d2facf9bece099f313dc8a9",
+  "json/ecc.live.json": "451f8a5668c496bb1a38ddb20131a8995998bd0f9cfd8568d81e9d07f7fc6e42",
+  "json/hdd.live.json": "1ea9fdc0c348dc0e12367b29751f228f1b923fac73f1d3a7f8cd28fadd87ebd9",
+  "json/motherboards.live.json": "e980931b2fd871072ed0f4dc276578cf0031406c6c6d07b2b80ae594feb36b89",
+  "json/pccase.live.json": "4497e78611e4752e935cde51ef46ba5569af014818bd00275909b6982bbdf010",
+  "json/psu.live.json": "5a6742d10e6d42f8ce77f9161eae3c7c9c8c3fd3ba95287a474a4ed01d94eafa",
+  "json/rams.live.json": "e85fab2a7ace49ad564b74d4cda9b4934005377357abf59fddba0c713480cbee",
+  "json/rtx.live.json": "d0b793b6169484f968cf14a6d02b24eafc94724accdcf3726d1c4ea79cc1e7c4",
+  "json/ssd.live.json": "22de5276794ad03c9a9a84ed8e404a52d4b9a5d97eb42c09488c12b09778ba01",
+  "json/vga.live.json": "1730837c8f4cf4c7af22594a05c36a126a5eab5587ab81324154b16116c341b8"
  },
  "sites": {
   "rtx.live": {

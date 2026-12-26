@@ -5,7 +5,9 @@ How each weekly release is made. The same rules decide what the Pricify sites sh
 ## The week
 
 An ISO week, Monday 00:00 to Sunday 24:00, US Eastern time. A release is named by its week: `2026-W41` is
-Monday October 5 to Sunday October 11, 2026.
+Monday October 5 to Sunday October 11, 2026. The year is the ISO year, the one that holds the week's Thursday: 2026
+has 53 weeks, `2026-W53` is December 28, 2026 to January 3, 2027 (in `data/2026/W53/`), and `2027-W01` begins on
+January 4.
 
 ## Which products
 
@@ -38,10 +40,14 @@ are the common ones, not every size there is, and their members are:
 
 - `1TB NVMe` to `8TB NVMe`: M.2 2280 drives; `2TB SATA`: 2.5" drives; `1TB Portable`, `2TB Portable`: external SSDs;
   `PCIe 5.0`: every PCIe 5.0 NVMe SSD, whatever its size.
-- `4TB` to `20TB`: internal 3.5" hard drives; `4TB External`: external ones; `NAS`: every NAS drive, whatever its size.
+- `4TB` to `20TB`: internal 3.5" hard drives, SATA and SAS; `4TB External`: external ones; `NAS`: every NAS drive,
+  whatever its size.
 - `16GB DDR5`, `32GB DDR4` ...: the kit's total, desktop modules (`laptop`: SO-DIMMs), one module or several;
-  `32GB DDR5 RDIMM` ...: server modules.
-- `850W Gold` ...: 80 PLUS ratings; a supply sold without its cables is left out.
+  `32GB DDR5 RDIMM` ...: server modules, one module (a kit of two 16GB is in no class).
+- `850W Gold` ...: 80 PLUS ratings; a supply sold without its cables is left out (from 2026-W52).
+
+A class has the products we have on record as such when the week is worked out, so a product classified again moves
+its class, not only its own row: compare a class's weeks with [CHANGELOG.md](CHANGELOG.md) at hand.
 
 `PCIe 5.0` and `NAS` have products of every size, so their lowest price is the smallest drive's as a rule: compare them
 with themselves, not with a size's row.
@@ -53,7 +59,11 @@ with themselves, not with a size's row.
 - **Confirmed.** An offer we could not read again for about three days is treated as not in stock, not as still
   available at its last price (72 hours; an offer read as sold out goes at once).
 - **Online and in shops.** An offer is a store's price online, or at one of its physical shops. Shops count toward
-  "shops in stock" (from 2026-W50, physical shops only: until W49 what Micro Center ships counted as one).
+  "shops in stock" (from 2026-W50, physical shops only: until W49 what Micro Center ships counted as one). So a lowest
+  price can be one shop's: a clearance price on the last units of one Micro Center is the product's lowest price.
+  From W41 to W51 the lowest price stood at a single shop on 3.4% of the days, and on 1.0% it was also over 10% under
+  every other price. `low_store` says "(in store)", not in how many shops; `typical_price_end` is the figure such a
+  price moves least.
 
 ## How a week is computed
 
@@ -145,7 +155,9 @@ number and a UPC: the fields a row is compared and joined by). A week's figures 
 Once a month a random sample of each store's prices on the latest day is read again on the store's own product page, by
 another route than the one that collected it, and only the product's own price counts: on a maker's page that shows a
 whole series, the price beside the product's part number; on a store with marketplace sellers, the store's own offer,
-never a seller's; at a chain, the page of the shop that held the price. Pages behind a bot wall are read in a browser,
+never a seller's; at a chain, the page of the shop that held the price. Five stores' pages (Newegg, Central Computers,
+Memory.NET, OWC, CDW) have no such reader yet: there any price in the page's structured data counts, which at Newegg
+can be a marketplace seller's. Pages behind a bot wall are read in a browser,
 each store in its own collector's lane. Each result, and each month's rate, is in [quality/](quality/README.md), which
 also names the stores a month left unchecked. A mismatch is listed by product and store, and looked into.
 

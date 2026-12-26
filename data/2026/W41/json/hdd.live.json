@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:12:57Z",
+ "generated": "2026-12-26T00:01:04Z",
  "products": [
   {
    "rank": 1,
@@ -7359,18 +7359,18 @@
    "name": "NAS",
    "launch_price": null,
    "products_tracked": 121,
-   "products_in_stock_end": 57,
-   "week_low": 99.99,
-   "week_high": 99.99,
-   "week_open": 99.99,
-   "week_close": 99.99,
-   "typical_price_end": 155.985,
-   "prev_week_close": 99.99,
+   "products_in_stock_end": 67,
+   "week_low": 143.98,
+   "week_high": 143.98,
+   "week_open": 143.98,
+   "week_close": 143.98,
+   "typical_price_end": 157.49,
+   "prev_week_close": 143.98,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 10,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Central Computers (in store)"
+   "lowest_store_end": "Newegg"
   },
   {
    "name": "4TB External",

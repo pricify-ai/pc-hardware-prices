@@ -1,0 +1,25 @@
+store,name,first_day,last_day,days,products_last_day
+amazon,Amazon,2026-09-28,2026-12-20,84,1687
+bestbuy,Best Buy,2026-09-28,2026-12-20,84,229
+bhphoto,B&H Photo,2026-09-28,2026-12-20,84,1149
+centralcomputer,Central Computers,2026-09-28,2026-12-20,84,1081
+microcenter,Micro Center,2026-09-28,2026-12-20,84,1983
+newegg,Newegg,2026-09-28,2026-12-20,84,2578
+walmart,Walmart,2026-09-28,2026-12-20,84,50
+crucialstore,Crucial Store,2026-09-29,2026-10-03,5,239
+sabrentstore,Sabrent Store,2026-09-29,2026-12-20,83,7
+samsungstore,Samsung Store,2026-09-29,2026-12-20,83,19
+sandiskstore,SanDisk Store,2026-09-29,2026-12-20,83,64
+seagatestore,Seagate Store,2026-09-29,2026-12-20,83,15
+wdstore,Western Digital Store,2026-09-29,2026-12-20,83,141
+adorama,Adorama,2026-10-01,2026-11-18,49,4
+cdw,CDW,2026-11-06,2026-12-20,45,309
+memorynet,Memory.NET,2026-11-06,2026-12-20,45,242
+nzxtstore,NZXT Store,2026-11-06,2026-11-12,7,5
+owcstore,OWC,2026-11-06,2026-12-20,45,1164
+phanteksstore,Phanteks Store,2026-11-06,2026-12-20,45,58
+thermaltakestore,Thermaltake Store,2026-11-06,2026-12-20,45,374
+zalmanstore,Zalman Store,2026-11-06,2026-12-20,45,4
+saitech,Saitech,2026-11-13,2026-12-20,38,458
+xpgstore,XPG Store,2026-12-18,2026-12-20,3,2
+zotacstore,ZOTAC Store,2026-12-18,2026-12-20,3,19

@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:13:08Z",
+ "generated": "2026-12-26T00:01:15Z",
  "products": [
   {
    "rank": 1,
@@ -7286,17 +7286,17 @@
    "launch_price": null,
    "products_tracked": 155,
    "products_in_stock_end": 64,
-   "week_low": 154.99,
-   "week_high": 154.99,
-   "week_open": 154.99,
-   "week_close": 154.99,
-   "typical_price_end": 177.49,
-   "prev_week_close": 154.99,
+   "week_low": 144.98,
+   "week_high": 144.98,
+   "week_open": 144.98,
+   "week_close": 144.98,
+   "typical_price_end": 159.99,
+   "prev_week_close": 144.98,
    "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
-   "retailers_in_stock_end": 10,
+   "retailers_in_stock_end": 9,
    "shops_in_stock_end": 35,
-   "lowest_store_end": "Micro Center (in store)"
+   "lowest_store_end": "Newegg"
   },
   {
    "name": "4TB External",

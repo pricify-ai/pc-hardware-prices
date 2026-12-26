@@ -8,7 +8,7 @@
  "currency": "USD",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
- "generated": "2026-12-25T12:13:04Z",
+ "generated": "2026-12-26T00:01:11Z",
  "products": [
   {
    "rank": 1,
@@ -2763,8 +2763,8 @@
    "week_open": 239.99,
    "week_close": 239.99,
    "typical_price_end": 259.99,
-   "prev_week_close": 209.0,
-   "change_vs_prev_week_pct": 14.8,
+   "prev_week_close": 239.99,
+   "change_vs_prev_week_pct": 0.0,
    "days_in_stock": 7,
    "retailers_in_stock_end": 6,
    "shops_in_stock_end": 34,
