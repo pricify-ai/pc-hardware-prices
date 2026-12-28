@@ -2,6 +2,7 @@
 
 One line per weekly release, newest first. Corrections to a released week are listed below the releases.
 
+- **2026-W52** (2026-12-21 to 2026-12-27): 10 sites, 1000 products, 378 models, chipsets, case types and size classes.
 - **2026-W51** (2026-12-14 to 2026-12-20): 10 sites, 994 products, 370 models, chipsets, case types and size classes.
 - **2026-W50** (2026-12-07 to 2026-12-13): 10 sites, 976 products, 364 models, chipsets, case types and size classes.
 - **2026-W49** (2026-11-30 to 2026-12-06): 10 sites, 982 products, 371 models, chipsets, case types and size classes.
@@ -24,6 +25,7 @@ The quality record (`quality/coverage.csv`) has a week's rows with each release 
 - **From 2026-W45**: rams.live's sizes count desktop and laptop memory without ECC only: until W44 server and ECC modules were in them too (16GB DDR4 tracked 695 products in W44, 342 in W45).
 - **From 2026-W46**: motherboards.live, pccase.live and ecc.live join. Server and ECC memory is ecc.live's.
 - **From 2026-W50**: shops_in_stock and shops_in_stock_end count physical shops only. Until W49 a product Micro Center ships (its "Shippable Items") counted one shop more than had it on a shelf.
+- **From 2026-W52**: New for products: low_30d, high_30d, days_in_stock_30d and days_at_close. New for products and models: list_price, the maker's list price of a processor whose launch price we do not have. launch_price is empty for those; as first released, W41 to W51 gave the list price there, for 132 processor models (Xeon, EPYC and others), and a later list price for 34 Intel desktop models. Rows the checks hold are named, with why (`held`), and a price two retailers ask about the same is no longer held: until W51 a row over three times its launch price, or 25% off the week before, was left out whoever asked it, so the largest real moves, Black Friday's among them, are missing from W41 to W51, and the GeForce RTX 5090 from W43 to W47 and W49 to W51. Of those weeks two retailers asked about its lowest price in W46 (low $6,199.99, close $6,599.99), W49 ($6,499.99, $6,999.99), W50 ($6,449.99, $7,099.99) and W51 ($6,899.99, $6,899.99). hdd.live's sizes no longer have "Lowest per TB", the lowest price of any 3.5" drive whatever its size, which said nothing per terabyte. psu.live's sizes no longer count a supply sold without its cables. products/changes.csv lists what was corrected about a product between releases, quality/stores.csv the first and last day of each store's prices, and each week's manifest.json the SHA-256 of its files.
 
 ## Corrections
 

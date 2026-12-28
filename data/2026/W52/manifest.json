@@ -1,0 +1,79 @@
+{
+ "dataset": "Pricify weekly PC hardware prices",
+ "week": "2026-W52",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
+ "generated": "2026-12-28T06:53:34Z",
+ "license": "CC BY 4.0",
+ "attribution": "Pricify (pricify.ai)",
+ "files": {
+  "excel": "pricify-2026-W52.xlsx",
+  "json": {
+   "rtx.live": "json/rtx.live.json",
+   "vga.live": "json/vga.live.json",
+   "cpu.live": "json/cpu.live.json",
+   "ssd.live": "json/ssd.live.json",
+   "hdd.live": "json/hdd.live.json",
+   "rams.live": "json/rams.live.json",
+   "ecc.live": "json/ecc.live.json",
+   "motherboards.live": "json/motherboards.live.json",
+   "pccase.live": "json/pccase.live.json",
+   "psu.live": "json/psu.live.json"
+  }
+ },
+ "sha256": {
+  "pricify-2026-W52.xlsx": "0b1e63b713064186fb9f5ff3cef20a3032798b8215fb9bbefc16fbac12c5942b",
+  "json/cpu.live.json": "c98dd3eaadc8668d11eeedb40f14875b9e7a3452cf03bb85426b0b7154641e52",
+  "json/ecc.live.json": "a2b697aea22f34e2e9bd585658a5a07f9736a8d3ad4b284e6deddbab7c2c801f",
+  "json/hdd.live.json": "8724188853dd7cafe4dd3c5294ec284618568e349001f9bba77266c51233dee7",
+  "json/motherboards.live.json": "1abea44db70d3e2acbffc2d48ebf774e979afe7f13f748f3d6afc37943da0f28",
+  "json/pccase.live.json": "301e1c8b6c3af6ce5a082f439f8fa835834316e357039fa4cad97fb5e5ebdfe0",
+  "json/psu.live.json": "d9e19f1c610d3707e02b2f9649281114cbee984c8617bbe0362f58f6feeef8bb",
+  "json/rams.live.json": "97bbe789f2d42bd37e736eac25ef114c18b3afce4e6ea6e53c21b2c5a281616e",
+  "json/rtx.live.json": "b1d392a086ff572bef790505a54e4edac5230673e6a023f5fe24d0907d798932",
+  "json/ssd.live.json": "215f7452f14ca7c42650b76144cd0b9500810a04ce4b4132e705d32415a729c7",
+  "json/vga.live.json": "6d164fc61c9de3f6a850fcabadc30731ed6f59a26263dc57dd042f36f4f3458d"
+ },
+ "sites": {
+  "rtx.live": {
+   "products": 100,
+   "groups": 39
+  },
+  "vga.live": {
+   "products": 100,
+   "groups": 29
+  },
+  "cpu.live": {
+   "products": 100,
+   "groups": 237
+  },
+  "ssd.live": {
+   "products": 100,
+   "groups": 8
+  },
+  "hdd.live": {
+   "products": 100,
+   "groups": 7
+  },
+  "rams.live": {
+   "products": 100,
+   "groups": 10
+  },
+  "ecc.live": {
+   "products": 100,
+   "groups": 11
+  },
+  "motherboards.live": {
+   "products": 100,
+   "groups": 23
+  },
+  "pccase.live": {
+   "products": 100,
+   "groups": 7
+  },
+  "psu.live": {
+   "products": 100,
+   "groups": 7
+  }
+ }
+}

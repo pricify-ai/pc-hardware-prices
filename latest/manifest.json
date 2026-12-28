@@ -1,13 +1,13 @@
 {
  "dataset": "Pricify weekly PC hardware prices",
- "week": "2026-W51",
- "from": "2026-12-14",
- "to": "2026-12-20",
- "generated": "2026-12-26T00:01:23Z",
+ "week": "2026-W52",
+ "from": "2026-12-21",
+ "to": "2026-12-27",
+ "generated": "2026-12-28T06:53:34Z",
  "license": "CC BY 4.0",
  "attribution": "Pricify (pricify.ai)",
  "files": {
-  "excel": "pricify-2026-W51.xlsx",
+  "excel": "pricify-2026-W52.xlsx",
   "json": {
    "rtx.live": "json/rtx.live.json",
    "vga.live": "json/vga.live.json",
@@ -22,38 +22,38 @@
   }
  },
  "sha256": {
-  "pricify-2026-W51.xlsx": "c039e201db80b6b3d792bea35b31028467da7715306524c56bf943a5753d5914",
-  "json/cpu.live.json": "b4108f82725b23bdb8df75d03696d8a45497b186c90d4145aecf9a7b4929f2dd",
-  "json/ecc.live.json": "75fbade1f0b8d93a92fc6c2fe1e22176abeab6920996462167c1266984c64d43",
-  "json/hdd.live.json": "9cbf84e8cd37c1510730d6f5c4ee34592777d208551943e4ede0d1034e76409b",
-  "json/motherboards.live.json": "d9d291a2f1c880e18c8e70da7a6bcc3868f91dd9cd461efc83e52e59863daefb",
-  "json/pccase.live.json": "60e9787bc0c15cbf8994a75ea6bdc1e3385bec1b44725dc244780a58b22089ad",
-  "json/psu.live.json": "50651905d372e0df914c4b6f1afd522b71bff4b38805ff33d7e07028befc6194",
-  "json/rams.live.json": "ad0e9a5073f4af82a6b6a95cb07e2dc608697c63ed14b8111fb3929c2dc70863",
-  "json/rtx.live.json": "2004c9fb40dd7b52fa906783233ea2dc27b9457e4d87ef98ad7d10a3a0ff5dfe",
-  "json/ssd.live.json": "d0ed4e27fe493a8292932993bda7e57bc9500d3676bf4a30da49ae0c68ff3260",
-  "json/vga.live.json": "ec29704fdaf343a1607c7b745530446f3a22e05132379b7e20ae855b722378cb"
+  "pricify-2026-W52.xlsx": "0b1e63b713064186fb9f5ff3cef20a3032798b8215fb9bbefc16fbac12c5942b",
+  "json/cpu.live.json": "c98dd3eaadc8668d11eeedb40f14875b9e7a3452cf03bb85426b0b7154641e52",
+  "json/ecc.live.json": "a2b697aea22f34e2e9bd585658a5a07f9736a8d3ad4b284e6deddbab7c2c801f",
+  "json/hdd.live.json": "8724188853dd7cafe4dd3c5294ec284618568e349001f9bba77266c51233dee7",
+  "json/motherboards.live.json": "1abea44db70d3e2acbffc2d48ebf774e979afe7f13f748f3d6afc37943da0f28",
+  "json/pccase.live.json": "301e1c8b6c3af6ce5a082f439f8fa835834316e357039fa4cad97fb5e5ebdfe0",
+  "json/psu.live.json": "d9e19f1c610d3707e02b2f9649281114cbee984c8617bbe0362f58f6feeef8bb",
+  "json/rams.live.json": "97bbe789f2d42bd37e736eac25ef114c18b3afce4e6ea6e53c21b2c5a281616e",
+  "json/rtx.live.json": "b1d392a086ff572bef790505a54e4edac5230673e6a023f5fe24d0907d798932",
+  "json/ssd.live.json": "215f7452f14ca7c42650b76144cd0b9500810a04ce4b4132e705d32415a729c7",
+  "json/vga.live.json": "6d164fc61c9de3f6a850fcabadc30731ed6f59a26263dc57dd042f36f4f3458d"
  },
  "sites": {
   "rtx.live": {
    "products": 100,
-   "groups": 35
+   "groups": 39
   },
   "vga.live": {
-   "products": 94,
-   "groups": 28
+   "products": 100,
+   "groups": 29
   },
   "cpu.live": {
    "products": 100,
-   "groups": 238
+   "groups": 237
   },
   "ssd.live": {
    "products": 100,
-   "groups": 6
+   "groups": 8
   },
   "hdd.live": {
    "products": 100,
-   "groups": 8
+   "groups": 7
   },
   "rams.live": {
    "products": 100,
@@ -61,11 +61,11 @@
   },
   "ecc.live": {
    "products": 100,
-   "groups": 10
+   "groups": 11
   },
   "motherboards.live": {
    "products": 100,
-   "groups": 24
+   "groups": 23
   },
   "pccase.live": {
    "products": 100,
@@ -73,7 +73,7 @@
   },
   "psu.live": {
    "products": 100,
-   "groups": 4
+   "groups": 7
   }
  }
 }

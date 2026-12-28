@@ -2,82 +2,86 @@
 
 What a buyer checks of a dataset, measured and kept here: how many products each store prices, how many two stores price, how fresh the prices are, the days a store's coverage fell, how complete the products' facts are, and whether the prices are the ones on the stores' own pages.
 
-## Coverage and freshness: 2026-W51
+## Coverage and freshness: 2026-W52
 
-From the 7 days of the week the dataset holds (a store's own new price, in stock, at the end of each day). `Products`: priced by the store itself on at least one day of the week. `At the end`: on its last day. `At 2+ stores`: of those, priced by another store the same day too. `Gap days`: days on which the products priced fell under 70% of the median day of the 28 days to the week's end. `Prices in stock`, `median age`, `over 24 h` and `over 48 h`: each store's own price for each product shown in stock, and how long since a read last confirmed it, measured 2026-12-21T01:49-05:00. No price stands more than 72 hours without a read: it is taken down until one confirms it.
+From the 7 days of the week the dataset holds (a store's own new price, in stock, at the end of each day). `Products`: priced by the store itself on at least one day of the week. `At the end`: on its last day. `At 2+ stores`: of those, priced by another store the same day too. `Gap days`: days on which the products priced fell under 70% of the median day of the 28 days to the week's end. `Prices in stock`, `median age`, `over 24 h` and `over 48 h`: each store's own price for each product shown in stock, and how long since a read last confirmed it, measured 2026-12-28T01:54-05:00. No price stands more than 72 hours without a read: it is taken down until one confirms it.
 
 | Store | Products | At the end | At 2+ stores | Gap days | Prices in stock | Median age (h) | Over 24 h | Over 48 h | Price check |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Newegg | 2911 | 2580 | 60.4% | 0 | 2574 | 2.5 | 0.0% | 0.0% | 86.7% of 15 |
-| Micro Center | 2062 | 1986 | 63.5% | 0 | 1985 | 0.2 | 0.0% | 0.0% | 80.0% of 15 |
-| Amazon | 1802 | 1690 | 70.5% | 0 | 1681 | 2.1 | 6.7% | 0.8% | not checked |
-| B&H Photo | 1268 | 1149 | 75.2% | 0 | 1149 | 5.2 | 0.0% | 0.0% | 100.0% of 12 |
-| OWC | 1167 | 1164 | 2.7% | 0 | 1164 | 3.2 | 0.0% | 0.0% | 100.0% of 10 |
-| Central Computers | 1105 | 1081 | 71.0% | 0 | 1081 | 0.9 | 0.0% | 0.0% | 100.0% of 12 |
-| Saitech | 486 | 459 | 45.3% | 0 | 456 | 0.7 | 0.2% | 0.2% | 100.0% of 8 |
-| Thermaltake Store | 387 | 374 | 64.7% | 0 | 374 | 0.6 | 0.0% | 0.0% | 100.0% of 12 |
-| CDW | 352 | 340 | 45.9% | 0 | 340 | 1.4 | 0.3% | 0.3% | 100.0% of 6 |
-| Best Buy | 266 | 230 | 87.8% | 0 | 234 | 6.3 | 0.0% | 0.0% | 100.0% of 10 |
-| Memory.NET | 245 | 244 | 6.6% | 0 | 244 | 2.3 | 0.0% | 0.0% | 100.0% of 12 |
-| Western Digital Store | 143 | 141 | 74.5% | 0 | 140 | 0.7 | 0.0% | 0.0% | not checked |
-| Phanteks Store | 67 | 58 | 94.8% | 0 | 58 | 0.6 | 0.0% | 0.0% | 100.0% of 8 |
-| SanDisk Store | 67 | 64 | 84.4% | 0 | 63 | 0.7 | 0.0% | 0.0% | not checked |
-| Walmart | 59 | 50 | 88.0% | 0 | 49 | 2.6 | 0.0% | 0.0% | 100.0% of 8 |
-| Seagate Store | 30 | 15 | 53.3% | 2 | 27 | 0.6 | 0.0% | 0.0% | 100.0% of 7 |
-| Samsung Store | 21 | 19 | 100.0% | 0 | 19 | 0.6 | 0.0% | 0.0% | 100.0% of 8 |
-| ZOTAC Store | 19 | 19 | 57.9% | 0 | 19 | 0.6 | 0.0% | 0.0% | 100.0% of 6 |
-| Sabrent Store | 7 | 7 | 14.3% | 0 | 7 | 0.6 | 0.0% | 0.0% | 100.0% of 5 |
-| Zalman Store | 4 | 4 | 0.0% | 0 | 4 | 0.6 | 0.0% | 0.0% | 100.0% of 2 |
-| XPG Store | 2 | 2 | 50.0% | 0 | 2 | 0.6 | 0.0% | 0.0% | 100.0% of 2 |
+| Newegg | 2734 | 2349 | 59.6% | 0 | 2348 | 0.9 | 1.1% | 0.0% | 86.7% of 15 |
+| Micro Center | 2019 | 1966 | 62.2% | 0 | 1966 | 0.3 | 0.0% | 0.0% | 80.0% of 15 |
+| Amazon | 1794 | 1417 | 74.9% | 0 | 1412 | 2.9 | 0.2% | 0.1% | not checked |
+| B&H Photo | 1304 | 1203 | 73.8% | 0 | 1203 | 7.6 | 0.0% | 0.0% | 100.0% of 12 |
+| Central Computers | 1194 | 1170 | 66.2% | 0 | 1170 | 0.2 | 0.0% | 0.0% | 100.0% of 12 |
+| OWC | 1171 | 1166 | 3.2% | 0 | 1166 | 3.2 | 0.0% | 0.0% | 100.0% of 10 |
+| Saitech | 511 | 493 | 44.0% | 0 | 493 | 0.4 | 2.8% | 0.0% | 100.0% of 8 |
+| Thermaltake Store | 371 | 365 | 46.0% | 0 | 365 | 11.3 | 0.0% | 0.0% | 100.0% of 12 |
+| CDW | 344 | 337 | 49.6% | 0 | 337 | 5.3 | 0.0% | 0.0% | 100.0% of 6 |
+| Best Buy | 289 | 264 | 85.6% | 0 | 266 | 7.3 | 5.3% | 0.0% | 100.0% of 10 |
+| Memory.NET | 246 | 245 | 7.3% | 0 | 245 | 2.2 | 0.0% | 0.0% | 100.0% of 12 |
+| Western Digital Store | 141 | 140 | 72.9% | 0 | 140 | 11.4 | 0.0% | 0.0% | not checked |
+| SanDisk Store | 73 | 67 | 85.1% | 0 | 67 | 11.4 | 0.0% | 0.0% | not checked |
+| Walmart | 72 | 50 | 88.0% | 0 | 51 | 1.5 | 0.0% | 0.0% | 100.0% of 8 |
+| Phanteks Store | 58 | 56 | 87.5% | 0 | 56 | 11.3 | 0.0% | 0.0% | 100.0% of 8 |
+| Apricorn Store | 57 | 57 | 93.0% | 0 | 57 | 11.3 | 0.0% | 0.0% | 100.0% of 3 |
+| HYTE Store | 29 | 29 | 86.2% | 0 | 29 | 11.3 | 0.0% | 0.0% | 100.0% of 3 |
+| Seagate Store | 27 | 14 | 50.0% | 2 | 14 | 11.3 | 0.0% | 0.0% | 100.0% of 7 |
+| Samsung Store | 23 | 22 | 100.0% | 0 | 22 | 11.3 | 0.0% | 0.0% | 100.0% of 8 |
+| ZOTAC Store | 21 | 21 | 57.1% | 0 | 21 | 11.3 | 0.0% | 0.0% | 100.0% of 6 |
+| Sabrent Store | 7 | 5 | 20.0% | 0 | 5 | 11.3 | 0.0% | 0.0% | 100.0% of 5 |
+| VisionTek Store | 6 | 6 | 16.7% | 3 | 6 | 11.3 | 0.0% | 0.0% | 100.0% of 2 |
+| XPG Store | 5 | 5 | 20.0% | 1 | 5 | 11.3 | 0.0% | 0.0% | 100.0% of 2 |
+| Zalman Store | 4 | 4 | 0.0% | 0 | 4 | 11.3 | 0.0% | 0.0% | 100.0% of 2 |
 
 By kind. `Listed`: the products of that kind on the sites when the week was measured. `Key fields`: of the products priced in the week, those with every key field of their kind that applies to them (below), a part number and a UPC (for all products: of the kinds with key fields, so without coolers and fans).
 
 | Kind | Listed | Products | At the end | At 2+ stores | Gap days | Median age (h) | Over 48 h | Key fields |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| All products | 25334 | 7681 | 7377 | 33.9% | 0 | 1.4 | 0.1% | 79.0% |
-| Graphics cards | 2547 | 334 | 317 | 49.2% | 0 | 0.5 | 0.0% | 94.9% |
-| Graphics cards (enterprise) | 63 | 5 | 4 | 25.0% | 0 | 2.8 | 0.0% | 20.0% |
-| Graphics cards (workstation) | 171 | 68 | 66 | 59.1% | 0 | 1.0 | 0.0% | 80.9% |
-| Processors | 1269 | 271 | 264 | 49.2% | 0 | 1.4 | 0.0% | 70.5% |
-| Processors (enterprise) | 571 | 116 | 111 | 36.0% | 0 | 3.2 | 0.0% | 54.3% |
-| Processors (workstation) | 111 | 60 | 60 | 60.0% | 0 | 0.8 | 0.0% | 66.7% |
-| SSDs | 3226 | 1025 | 968 | 32.0% | 0 | 1.8 | 0.1% | 93.5% |
-| SSDs (enterprise) | 1037 | 345 | 341 | 27.6% | 0 | 1.5 | 0.0% | 75.7% |
-| Hard drives | 3043 | 567 | 544 | 46.5% | 0 | 1.4 | 0.0% | 96.8% |
-| Hard drives (enterprise) | 1643 | 161 | 154 | 27.3% | 0 | 1.4 | 0.0% | 95.7% |
-| Memory | 10231 | 2584 | 2459 | 7.9% | 0 | 2.7 | 0.0% | 58.6% |
-| Memory (enterprise) | 4631 | 1310 | 1262 | 6.4% | 0 | 3.1 | 0.1% | 43.8% |
-| Power supplies | 983 | 511 | 504 | 56.2% | 0 | 1.1 | 0.0% | 94.7% |
-| Power supplies (enterprise) | 53 | 7 | 7 | 28.6% | 0 | 2.0 | 0.0% | 57.1% |
-| Motherboards | 1546 | 420 | 410 | 63.9% | 0 | 0.9 | 0.0% | 97.6% |
-| Motherboards (enterprise) | 9 | 6 | 6 | 33.3% | 0 | 0.9 | 0.0% | 33.3% |
-| Motherboards (workstation) | 36 | 17 | 16 | 56.2% | 0 | 0.9 | 0.0% | 88.2% |
-| PC cases | 1285 | 882 | 864 | 63.0% | 0 | 3.1 | 0.7% | 89.0% |
-| CPU coolers | 559 | 499 | 485 | 37.7% | 0 | 0.6 | 0.0% | 85.4% |
-| CPU coolers (enterprise) | 16 | 16 | 16 | 62.5% | 0 | 0.9 | 0.0% | 100.0% |
-| CPU coolers (workstation) | 12 | 11 | 11 | 54.5% | 0 | 0.9 | 0.0% | 90.9% |
-| Case fans | 645 | 588 | 562 | 32.4% | 0 | 0.9 | 0.0% | 74.5% |
+| All products | 22511 | 7740 | 7301 | 32.9% | 0 | 1.9 | 0.0% | 86.0% |
+| Graphics cards | 2568 | 344 | 324 | 43.5% | 0 | 0.3 | 0.0% | 93.9% |
+| Graphics cards (enterprise) | 68 | 6 | 6 | 16.7% | 0 | 2.3 | 0.0% | 33.3% |
+| Graphics cards (workstation) | 172 | 71 | 68 | 55.9% | 0 | 0.3 | 0.0% | 78.9% |
+| Processors | 1280 | 273 | 262 | 47.3% | 0 | 1.9 | 0.0% | 70.3% |
+| Processors (enterprise) | 581 | 119 | 110 | 34.5% | 0 | 3.7 | 0.0% | 53.8% |
+| Processors (workstation) | 112 | 60 | 60 | 60.0% | 0 | 0.9 | 0.0% | 66.7% |
+| SSDs | 3292 | 1030 | 891 | 35.9% | 0 | 3.4 | 0.0% | 94.0% |
+| SSDs (enterprise) | 1090 | 364 | 289 | 34.6% | 0 | 4.6 | 0.0% | 78.6% |
+| Hard drives | 2865 | 586 | 555 | 46.8% | 0 | 4.6 | 0.0% | 96.9% |
+| Hard drives (enterprise) | 1644 | 178 | 160 | 28.1% | 0 | 4.6 | 0.0% | 94.4% |
+| Memory | 7219 | 2501 | 2354 | 8.2% | 0 | 3.1 | 0.0% | 76.4% |
+| Memory (enterprise) | 3011 | 1248 | 1176 | 7.1% | 0 | 3.1 | 0.0% | 67.3% |
+| Power supplies | 992 | 515 | 505 | 55.4% | 0 | 1.9 | 0.0% | 95.0% |
+| Power supplies (enterprise) | 54 | 10 | 9 | 33.3% | 0 | 1.9 | 0.0% | 30.0% |
+| Motherboards | 1587 | 413 | 396 | 62.1% | 0 | 0.5 | 0.1% | 97.6% |
+| Motherboards (enterprise) | 11 | 6 | 6 | 33.3% | 0 | 0.1 | 0.0% | 33.3% |
+| Motherboards (workstation) | 41 | 16 | 16 | 56.2% | 0 | 0.5 | 0.0% | 87.5% |
+| PC cases | 1326 | 927 | 895 | 56.3% | 0 | 0.9 | 0.0% | 87.7% |
+| CPU coolers | 703 | 543 | 526 | 32.3% | 0 | 0.6 | 0.0% | 81.8% |
+| CPU coolers (enterprise) | 34 | 34 | 34 | 29.4% | 0 | 0.2 | 0.0% | 58.8% |
+| CPU coolers (workstation) | 16 | 14 | 14 | 42.9% | 0 | 0.2 | 0.0% | 71.4% |
+| Case fans | 679 | 608 | 593 | 27.7% | 0 | 1.6 | 0.0% | 74.8% |
 
 Each key field alone, of the products priced in the week it applies to:
 
 | Kind | Filled |
 |---|---|
-| Graphics cards | model 100.0%, memory 100.0%, part number 100.0%, UPC 94.9% |
-| Processors | model 100.0%, part number 100.0%, UPC 70.5% |
-| SSDs | capacity 100.0%, form factor 98.9%, interface 98.9%, part number 100.0%, UPC 94.9% |
-| SSDs (enterprise) | endurance 90.7% |
-| Hard drives | capacity 100.0%, form factor 99.3%, interface 99.1%, rpm (internal drives) 97.7%, part number 100.0%, UPC 98.9% |
-| Memory | generation 100.0%, module 99.8%, size 100.0%, speed 99.7%, part number 100.0%, UPC 59.1% |
-| Power supplies | wattage 100.0%, efficiency rating 97.1%, modularity 98.4%, form factor 99.4%, part number 100.0%, UPC 98.8% |
-| Motherboards | socket 100.0%, chipset 99.0%, form factor 99.3%, memory type 100.0%, part number 100.0%, UPC 98.8% |
-| PC cases | case type 93.2%, largest board 98.0%, part number 100.0%, UPC 96.6% |
-| CPU coolers | part number 100.0%, UPC 85.4% |
-| Case fans | part number 100.0%, UPC 74.5% |
+| Graphics cards | model 99.4%, memory 99.7%, part number 100.0%, UPC 94.5% |
+| Processors | model 100.0%, part number 100.0%, UPC 70.3% |
+| SSDs | capacity 100.0%, form factor 99.6%, interface 99.8%, part number 100.0%, UPC 94.5% |
+| SSDs (enterprise) | endurance 91.5% |
+| Hard drives | capacity 100.0%, form factor 99.5%, interface 99.8%, rpm (internal drives) 97.4%, part number 100.0%, UPC 98.3% |
+| Memory | generation 100.0%, module 100.0%, size 99.9%, speed 99.7%, part number 100.0%, UPC 76.8% |
+| Power supplies | wattage 100.0%, efficiency rating 97.5%, modularity 98.1%, form factor 100.0%, part number 100.0%, UPC 98.3% |
+| Motherboards | socket 100.0%, chipset 99.0%, form factor 99.5%, memory type 100.0%, part number 100.0%, UPC 98.8% |
+| PC cases | case type 92.3%, largest board 99.0%, part number 100.0%, UPC 94.1% |
+| CPU coolers | part number 100.0%, UPC 81.8% |
+| Case fans | part number 100.0%, UPC 74.8% |
 
 Week by week, all products:
 
 | Week | Days | Products | At 2+ stores (end) | Gap days | Median age (h) | Over 48 h | Key fields |
 |---|---:|---:|---:|---:|---:|---:|---:|
+| 2026-W52 | 7 | 7740 | 32.9% | 0 | 1.9 | 0.0% | 86.0% |
 | 2026-W51 | 7 | 7681 | 33.9% | 0 | 1.4 | 0.1% | 79.0% |
 | 2026-W50 | 7 | 7506 | 34.2% | 0 | 2.2 | 0.2% | 78.3% |
 | 2026-W49 | 7 | 7478 | 33.5% | 0 | 2.2 | 0.2% | 78.3% |
@@ -93,7 +97,7 @@ Once a month a random sample of each store's prices on the dataset's latest day 
 
 | Month | Stores | Readable | On the page or moved | Rate | Mismatches | Unreadable |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-12 | 19 | 160 | 155 | 96.9% | 5 | 1 |
+| 2026-12 | 21 | 166 | 161 | 97.0% | 5 | 1 |
 | 2026-11 | 16 | 150 | 149 | 99.3% | 1 | 1 |
 
 ### 2026-12, store by store
@@ -116,6 +120,8 @@ Once a month a random sample of each store's prices on the dataset's latest day 
 | CDW | 2026-12-01 | 2026-11-30 | 6 | 6 | 0 | 0 | 0 | 100.0% | every price its product page states in its structured data |
 | ZOTAC Store | 2026-12-19 | 2026-12-18 | 6 | 6 | 0 | 0 | 0 | 100.0% | its buy box: the price charged beside the card's own number |
 | Sabrent Store | 2026-12-01 | 2026-11-30 | 5 | 5 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
+| Apricorn Store | 2026-12-27 | 2026-12-25 | 3 | 3 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
+| HYTE Store | 2026-12-27 | 2026-12-25 | 3 | 3 | 0 | 0 | 0 | 100.0% | its product page's own data: its JSON-LD offer (one page a colour) |
 | VisionTek Store | 2026-12-23 | 2026-12-22 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 | XPG Store | 2026-12-19 | 2026-12-18 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
 | Zalman Store | 2026-12-01 | 2026-11-30 | 2 | 2 | 0 | 0 | 0 | 100.0% | its product page's own data: the price of the variant read (Shopify's page data, its JSON-LD offer) |
